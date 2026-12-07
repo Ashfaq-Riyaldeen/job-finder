@@ -1,0 +1,51 @@
+name: Refresh job data
+on:
+  schedule:
+    - cron: '47 1 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: production-job-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read existing data branch
+        uses: actions/checkout@v4
+        with:
+          ref: job-data
+          path: job-data
+          persist-credentials: false
+      - name: Collect and reconcile
+        id: collect
+        continue-on-error: true
+        run: node app/collector/refresh.mjs job-data
+      - name: Publish data branch only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          git -C job-data config --local credential.helper '!f() { echo "username=x-access-token"; echo "password=$GH_TOKEN"; }; f'
+          node app/collector/publish.mjs job-data
+      - name: Refresh summary
+        if: always()
+        shell: bash
+        run: |
+          if test -f job-data/status.json; then
+            node --input-type=module -e "import fs from 'node:fs'; const s=JSON.parse(fs.readFileSync('job-data/status.json','utf8')); fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, 'Outcome: '+s.outcome+'\n\n'+s.message+'\n\nLast attempt: '+s.lastAttemptAt+'\n');"
+          fi
+      - name: Report unsuccessful collection
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
