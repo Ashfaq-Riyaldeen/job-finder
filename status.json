@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "eight5",
-  "lastAttemptAt": "2026-12-07T11:47:37.016Z",
-  "outcome": "partial",
-  "message": "Refresh was incomplete. The last good feed has been preserved."
+  "lastAttemptAt": "2026-12-07T11:50:17.963Z",
+  "outcome": "success",
+  "message": "Complete source refresh published."
 }
