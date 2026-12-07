@@ -1,7 +1,7 @@
 name: Refresh job data
 on:
   schedule:
-    - cron: '47 1 * * *'
+    - cron: '30 6 * * *'
   workflow_dispatch:
 permissions: {}
 concurrency:

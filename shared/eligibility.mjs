@@ -1,7 +1,7 @@
 import { classifyRole } from './roles.mjs';
 const DAY = 86400000;
 const COLOMBO_OFFSET = 19800000;
-export const VISIBLE_ROLE_LABELS = { associate: 'Associate', junior: 'Junior', graduate: 'Graduate', regular: 'Software Engineer' };
+export const VISIBLE_ROLE_LABELS = { associate: 'Associate', junior: 'Junior', graduate: 'Graduate', regular: 'Regular' };
 /** @param {string[]} levels */
 export function eligibleLevels(levels) {
   return levels.filter(level => Object.hasOwn(VISIBLE_ROLE_LABELS, level));

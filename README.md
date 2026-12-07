@@ -1,6 +1,6 @@
 # Lanka Engineering Jobs
 
-A personal Sri Lankan software engineering job board built with React, Vite, and Node.js. Eight5 is the only configured source. No account, alert system, database, or paid service is needed.
+A personal Sri Lankan software engineering job board built with React, Vite, and Node.js. Eight5 is the only provider, collected through seven category URLs. No account, alert system, database, or paid service is needed.
 
 ## Current source status
 
@@ -36,7 +36,7 @@ The separate `job-data` branch contains `jobs.json`, `status.json`, `seen.json`,
 
 After release, open **Actions → Refresh job data → Run workflow**, select **main**, and inspect the summary and `job-data` commit. A complete collection reports `success` and publishes eligible real jobs. An incomplete collection preserves existing jobs and reports `partial`. Unexpected errors or incomplete collections fail the workflow after publishing safe status. No response bodies or credentials enter the feed.
 
-The workflow runs daily at `47 1 * * *` UTC, approximately **7:17 a.m. Sri Lanka time**, while your computer is off. GitHub may delay or drop scheduled runs; public-repository schedules can be disabled after 60 days without repository activity. Re-enable under Actions and run manually if disabled. A configured schedule is not evidence that a scheduled run occurred. See [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
+The workflow runs daily at `30 6 * * *` UTC, approximately **12:00 noon Sri Lanka time**, while your computer is off. GitHub may delay or drop scheduled runs; public-repository schedules can be disabled after 60 days without repository activity. Re-enable under Actions and run manually if disabled. A configured schedule is not evidence that a scheduled run occurred. See [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
 
 ## Releases and hosting
 
@@ -84,3 +84,11 @@ Permanent origin branches are **main**, **dev**, and **job-data**. Keep at most 
 This batch demonstrates the process: [date issue #7](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/7) → [PR #11](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/11); [role issue #8](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/8) → [PR #12](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/12); [link issue #9](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/9) → [PR #13](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/13). [Documentation issue #10](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/10) tracks this guide; its timeline links the documentation PR and final release evidence.
 
 A real defect found during final review is tracked as [bug #15](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/15): abbreviated senior specialization titles could bypass the senior-only exclusion. This contrasts with the enhancement issues, which change earlier requirements.
+
+## Grouped technology categories
+
+The four tabs combine software_engineering/fullstack, devops/cloud, ml_ai/data_science, and security. Related developer, infrastructure, data/BI and cybersecurity roles are included; senior-only, leadership, internship, teaching, sales and recruitment positions are excluded. Mixed senior/non-senior opportunities remain eligible. Plain titles marked Senior by structured metadata are excluded. Role filters use Associate, Junior, Graduate, and Regular across all groups.
+
+Schema version 2 adds group and source-category memberships, per-source refresh status, and feed updatedAt. lastSuccessfulRefreshAt means the last run where all seven categories completed. Complete categories replace their previous memberships; failed categories retain eligible last-good records. A post found in several categories has one canonical ID and one All-categories card. Detail pages are fetched once per run. If every source fails, jobs and discovery history remain unchanged. The browser still hides expired records. Version-1 software feeds remain readable during migration. No additional cache file or credentials are published.
+
+Daily collection now runs around noon Asia/Colombo (06:30 UTC). GitHub can delay schedules. This update uses PRs only at the owner's request; existing issues and the optional issue-learning guide remain intact. No SMS or alert feature is included.

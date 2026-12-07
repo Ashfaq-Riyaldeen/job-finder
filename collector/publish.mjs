@@ -11,7 +11,8 @@ if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_REF !== 'refs/he
 if (git('branch', '--show-current') !== 'job-data') throw new Error('Publishing requires job-data');
 validateFeed(JSON.parse(await readFile(resolve(directory, 'jobs.json'), 'utf8')));
 const status = validateStatus(JSON.parse(await readFile(resolve(directory, 'status.json'), 'utf8')));
-if (status.outcome !== 'success' && git('diff', 'HEAD', '--', 'jobs.json', 'seen.json')) throw new Error('Unsuccessful refresh must preserve last good data');
+const verifiedPartial=status.schemaVersion===2&&status.outcome==='partial'&&Object.values(status.categories).some(c=>c.outcome==='success');
+if (status.outcome !== 'success' && !verifiedPartial && git('diff', 'HEAD', '--', 'jobs.json', 'seen.json')) throw new Error('Unsuccessful refresh must preserve last good data');
 const ledger = JSON.parse(await readFile(resolve(directory, 'seen.json'), 'utf8'));
 if (!ledger || Object.values(ledger).some(value => !isoDate(value))) throw new Error('Invalid ledger');
 const config = JSON.parse(await readFile(resolve(directory, 'vercel.json'), 'utf8'));
