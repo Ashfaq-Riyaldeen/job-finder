@@ -1,11 +1,12 @@
-import { test, expect } from '@playwright/test';
+﻿import { test, expect } from '@playwright/test';
 
 const now = new Date().toISOString();
 // Synthetic records exist only in test interception, never in public/ or the app bundle.
 const job = (id: string, title: string, levels: string[]) => ({ id: `https://eight5.lk/jobs/${id}`, title, levels, company: 'Synthetic Test Company', location: 'Colombo', firstSeenAt: now, listingUrl: `https://eight5.lk/jobs/${id}` });
 async function mockFeed(page: import('@playwright/test').Page, jobs: object[] = [], outcome = 'success', refreshed: string | null = now) {
-  await page.route('**/data/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: refreshed, jobs } }));
-  await page.route('**/data/status.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastAttemptAt: now, outcome, message: 'Synthetic test state' } }));
+  await page.route('**/data/revision?*', route => route.fulfill({ json: { object: { sha: 'a'.repeat(40) } } }));
+  await page.route('**/data/*/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: refreshed, jobs } }));
+  await page.route('**/data/*/status.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastAttemptAt: now, outcome, message: 'Synthetic test state' } }));
 }
 test('renders unavailable source with no synthetic production fallback', async ({ page }) => {
   await mockFeed(page, [], 'source-unavailable', null);
@@ -43,18 +44,33 @@ test('distinguishes successful empty results, loading, and network failure', asy
   await mockFeed(page);
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'No open roles found' })).toBeVisible();
-  await page.unroute('**/data/jobs.json?*');
-  await page.route('**/data/jobs.json?*', async route => { await new Promise(resolve => setTimeout(resolve, 300)); await route.fulfill({ status: 503, body: '' }); });
+  await page.unroute('**/data/*/jobs.json?*');
+  await page.route('**/data/*/jobs.json?*', async route => { await new Promise(resolve => setTimeout(resolve, 300)); await route.fulfill({ status: 503, body: '' }); });
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'Checking the board…' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /^Checking the board/ })).toBeVisible();
   await expect(page.getByRole('alert')).toContainText('could not be loaded');
 });
 test('reads a fresh response on refresh without navigating or changing code', async ({ page }) => {
   await mockFeed(page);
   await page.goto('/');
   await expect(page.locator('article')).toHaveCount(0);
-  await page.unroute('**/data/jobs.json?*');
-  await page.route('**/data/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: now, jobs: [job('fresh', 'Graduate Software Engineer', ['graduate'])] } }));
+  await page.unroute('**/data/*/jobs.json?*');
+  await page.unroute('**/data/revision?*');
+  await page.route('**/data/revision?*', route => route.fulfill({ json: { object: { sha: 'b'.repeat(40) } } }));
+  await page.route('**/data/*/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: now, jobs: [job('fresh', 'Graduate Software Engineer', ['graduate'])] } }));
+  const snapshot = page.waitForRequest(request => request.url().includes(`/data/${'b'.repeat(40)}/jobs.json`));
   await page.getByRole('button', { name: 'Refresh feed' }).click();
+  await snapshot;
+  await expect(page.locator('article')).toHaveCount(1);
+});
+
+test('invalid or rate-limited revision lookup preserves previously loaded results', async ({ page }) => {
+  await mockFeed(page, [job('retained', 'Software Engineer', ['regular'])]);
+  await page.goto('/');
+  await expect(page.locator('article')).toHaveCount(1);
+  await page.unroute('**/data/revision?*');
+  await page.route('**/data/revision?*', route => route.fulfill({ status: 403, json: { message: 'Rate limit' } }));
+  await page.getByRole('button', { name: 'Refresh feed' }).click();
+  await expect(page.getByRole('alert')).toContainText('Previously loaded results remain');
   await expect(page.locator('article')).toHaveCount(1);
 });

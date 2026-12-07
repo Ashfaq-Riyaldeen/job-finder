@@ -22,7 +22,7 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-The dev server proxies `/data/jobs.json` and `/data/status.json` to the public `job-data` branch. Until that branch is published, the board reports a feed loading error alongside its source-unavailable state. `npm run collect` writes an unavailable-state feed into ignored `.cache/job-data`; it never imports fixtures. A deliberate production-unavailable state is distinct from a successful refresh with zero eligible jobs.
+The dev server resolves `/data/revision` to the latest public `job-data` commit, then loads `/data/<commit>/jobs.json` and `status.json` from that immutable snapshot. Until that branch is published, the board reports a feed loading error alongside its source-unavailable state. `npm run collect` writes an unavailable-state feed into ignored `.cache/job-data`; it never imports fixtures. A deliberate production-unavailable state is distinct from a successful refresh with zero eligible jobs.
 
 ## Filters and dates
 
@@ -32,7 +32,7 @@ Listings sort by first-seen time. `Newly found` lasts 48 hours. `Posted` appears
 
 ## Data and manual refreshes
 
-The separate `job-data` branch contains `jobs.json`, `status.json`, `seen.json`, and a `vercel.json` disabling all deployments for that branch. It contains no workflow or application code. The browser anonymously reads only jobs and status through same-origin Vercel rewrites. Responses use no-store headers and unique query parameters; feeds are loaded at runtime, never bundled during builds. Publishing changes requires neither a code change nor a production redeployment.
+The separate `job-data` branch contains `jobs.json`, `status.json`, `seen.json`, and a `vercel.json` disabling all deployments for that branch. It contains no workflow or application code. The browser anonymously resolves the latest commit through a same-origin Vercel rewrite, then reads jobs and status from the same immutable snapshot. This avoids GitHub raw branch caching observed during verification. Responses use no-store headers and unique query parameters; feeds are loaded at runtime, never bundled during builds. Publishing changes requires neither a code change nor a production redeployment. Each page load or manual refresh uses one anonymous GitHub API request (normally limited to 60 requests/hour per IP). Rate-limit errors retain already loaded results and show a feed warning; no token is sent to the browser.
 
 After release, open **Actions → Refresh job data → Run workflow**, select **main**, and inspect the summary and `job-data` commit. The expected current outcome is `source-unavailable`, not a successful collection. Attempt time updates remain real production status updates. Unexpected errors or incomplete collections fail the workflow after publishing safe status. No response bodies or credentials enter the feed.
 

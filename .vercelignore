@@ -1,0 +1,10 @@
+.git
+.env*
+.cache
+node_modules
+dist
+coverage
+playwright-report
+test-results
+tests
+e2e

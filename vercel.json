@@ -6,7 +6,8 @@
   "git": { "deploymentEnabled": { "job-data": false } },
   "headers": [{ "source": "/data/:path*", "headers": [{ "key": "Cache-Control", "value": "no-store, max-age=0" }, { "key": "Vercel-CDN-Cache-Control", "value": "no-store" }] }],
   "rewrites": [
-    { "source": "/data/jobs.json", "destination": "https://raw.githubusercontent.com/Ashfaq-Riyaldeen/job-finder/refs/heads/job-data/jobs.json" },
-    { "source": "/data/status.json", "destination": "https://raw.githubusercontent.com/Ashfaq-Riyaldeen/job-finder/refs/heads/job-data/status.json" }
+    { "source": "/data/revision", "destination": "https://api.github.com/repos/Ashfaq-Riyaldeen/job-finder/git/ref/heads/job-data" },
+    { "source": "/data/:revision([a-f0-9]{40})/jobs.json", "destination": "https://raw.githubusercontent.com/Ashfaq-Riyaldeen/job-finder/:revision/jobs.json" },
+    { "source": "/data/:revision([a-f0-9]{40})/status.json", "destination": "https://raw.githubusercontent.com/Ashfaq-Riyaldeen/job-finder/:revision/status.json" }
   ]
 }
