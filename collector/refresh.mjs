@@ -1,0 +1,46 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { collectEight5, PERMISSION_REASON } from './eight5.mjs';
+import { reconcile } from './pipeline.mjs';
+import { emptyFeed } from '../shared/feed.mjs';
+
+async function readJson(file, initial) {
+  try { return JSON.parse(await readFile(file, 'utf8')); }
+  catch (error) { if (error.code === 'ENOENT') return initial; throw error; }
+}
+const encode = value => JSON.stringify(value, null, 2) + '\n';
+export async function refresh({ directory, collect = collectEight5, now = new Date().toISOString() }) {
+  await mkdir(directory, { recursive: true });
+  const file = name => resolve(directory, name);
+  let outcome = 'failed';
+  let message = 'Refresh failed. The last good feed has been preserved.';
+  try {
+    const previous = await readJson(file('jobs.json'), emptyFeed());
+    const ledger = await readJson(file('seen.json'), {});
+    const result = await collect();
+    if (result?.outcome === 'source-unavailable') {
+      outcome = 'source-unavailable'; message = PERMISSION_REASON;
+      // Initial empty data is a real unavailable state, never a fixture.
+      try { await readFile(file('jobs.json')); } catch (error) { if (error.code !== 'ENOENT') throw error; await writeFile(file('jobs.json'), encode(emptyFeed())); }
+      try { await readFile(file('seen.json')); } catch (error) { if (error.code !== 'ENOENT') throw error; await writeFile(file('seen.json'), '{}\n'); }
+    } else if (result?.complete !== true) {
+      outcome = 'partial'; message = 'Refresh was incomplete. The last good feed has been preserved.';
+    } else {
+      const next = reconcile(previous, ledger, result, now);
+      await writeFile(file('jobs.json'), encode(next.feed));
+      await writeFile(file('seen.json'), encode(next.ledger));
+      outcome = 'success'; message = 'Complete source refresh published.';
+    }
+  } catch { /* Never publish source response bodies, credentials, or contact data in errors. */ }
+  const status = { schemaVersion: 1, source: 'eight5', lastAttemptAt: now, outcome, message };
+  await writeFile(file('status.json'), encode(status));
+  return status;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  const directory = resolve(process.argv[2] || '.cache/job-data');
+  const status = await refresh({ directory });
+  console.log(`${status.outcome}: ${status.message}`);
+  if (['failed', 'partial'].includes(status.outcome)) process.exitCode = 1;
+}
