@@ -1,5 +1,5 @@
 import { it, expect } from 'vitest';
-import { isRecentPosting, nextCalendarBoundary, eligibleLevels } from '../shared/eligibility.mjs';
+import { isRecentPosting, nextCalendarBoundary, eligibleLevels, eligibleJobLevels } from '../shared/eligibility.mjs';
 import { classifyRole } from '../shared/roles.mjs';
 it('excludes senior-only roles and retains non-senior opportunities in mixed titles',()=>{
   expect(eligibleLevels(classifyRole('Senior Software Engineer'))).toEqual([]);
@@ -20,3 +20,5 @@ it('expires the older calendar date at midnight', () => {
   expect(isRecentPosting('2026-12-06T16:00:00+05:30', boundary)).toBe(false);
   expect(isRecentPosting('2026-12-07T16:00:00+05:30', boundary)).toBe(true);
 });
+
+it('normalizes abbreviated seniority without changing legacy wire classification',()=>{expect(eligibleJobLevels('Sr. Full Stack Software Engineer')).toEqual([]);expect(eligibleJobLevels('Associate Software Engineer / Sr. Full Stack Software Engineer')).toEqual(['associate']);expect(classifyRole('Sr. Full Stack Software Engineer')).toEqual(['regular']);});
