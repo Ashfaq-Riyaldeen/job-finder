@@ -55,3 +55,5 @@ This public repository uses standard Ubuntu GitHub runners, with no stored artif
 5. Verify real jobs, one original link, complete pagination, and a live job-data update without redeployment. Never insert fixtures into production to simulate this proof.
 
 Actual deployment URLs, PRs, observed workflow outcomes, and remaining access requirements belong in the implementation handoff; never report an unobserved deployment or scheduled run as successful.
+
+Each job card always offers **View post** to the Eight5 detail page. A separate **Apply** action appears when Eight5 supplies a safe outbound link; that destination may be an announcement with its own application button. The collector does not visit downstream pages.
