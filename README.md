@@ -4,9 +4,9 @@ A personal Sri Lankan software engineering job board built with React, Vite, and
 
 ## Current source status
 
-**Live Eight5 ingestion is pending permission verification. Production contains no sample listings.** On 7 December 2026, the public [robots.txt](https://eight5.lk/robots.txt) allowed public pages but disallowed `/api/`. The [terms](https://eight5.lk/terms) retained content rights; no official public feed or grant covering automated collection and metadata republication was verified. Robots permission alone does not establish reuse permission. No special restriction on linking was found in those terms, but permission covering metadata reuse and original listing links remains unverified.
+Eight5's owner permission for scraping and displaying minimal listing metadata was confirmed by the repository owner on 7 December 2026. Live ingestion uses public category HTML and cumulative page URLs, followed by eligible detail pages for source dates and application links. It does not call /api/, run page scripts, or visit downstream sites. Only minimal metadata is published; descriptions, logos, contact details, and synthetic test records are excluded.
 
-The production adapter makes no source requests and reports `source-unavailable`. Enabling it requires public documentation or written permission covering collection, minimal metadata display, pagination, and outbound links. Implement that verified method through a `fix/*` branch from `dev`; do not bypass the gate with an environment variable. Never scrape downstream sites, including LinkedIn. Synthetic data exists only in tests.
+Collection is sequential with two-second spacing, 15-second request timeouts, at most two retries, 200 total requests, and an eight-minute deadline. Counts and final listing metadata must match before disappeared jobs are removed. Source errors or incomplete refreshes preserve the last good feed.
 
 ## Local setup
 
@@ -22,7 +22,7 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-The dev server resolves `/data/revision` to the latest public `job-data` commit, then loads `/data/<commit>/jobs.json` and `status.json` from that immutable snapshot. Until that branch is published, the board reports a feed loading error alongside its source-unavailable state. `npm run collect` writes an unavailable-state feed into ignored `.cache/job-data`; it never imports fixtures. A deliberate production-unavailable state is distinct from a successful refresh with zero eligible jobs.
+The dev server resolves `/data/revision` to the latest public `job-data` commit, then loads `/data/<commit>/jobs.json` and `status.json` from that immutable snapshot. Until that branch is published, the board reports a feed loading error alongside its source-unavailable state. `npm run collect` writes the collected live feed into ignored `.cache/job-data`; it never imports fixtures. This command now performs real source requests. A deliberate production-unavailable state is distinct from a successful refresh with zero eligible jobs.
 
 ## Filters and dates
 
@@ -34,7 +34,7 @@ Listings sort by first-seen time. `Newly found` lasts 48 hours. `Posted` appears
 
 The separate `job-data` branch contains `jobs.json`, `status.json`, `seen.json`, and a `vercel.json` disabling all deployments for that branch. It contains no workflow or application code. The browser anonymously resolves the latest commit through a same-origin Vercel rewrite, then reads jobs and status from the same immutable snapshot. This avoids GitHub raw branch caching observed during verification. Responses use no-store headers and unique query parameters; feeds are loaded at runtime, never bundled during builds. Publishing changes requires neither a code change nor a production redeployment. Each page load or manual refresh uses one anonymous GitHub API request (normally limited to 60 requests/hour per IP). Rate-limit errors retain already loaded results and show a feed warning; no token is sent to the browser.
 
-After release, open **Actions → Refresh job data → Run workflow**, select **main**, and inspect the summary and `job-data` commit. The expected current outcome is `source-unavailable`, not a successful collection. Attempt time updates remain real production status updates. Unexpected errors or incomplete collections fail the workflow after publishing safe status. No response bodies or credentials enter the feed.
+After release, open **Actions → Refresh job data → Run workflow**, select **main**, and inspect the summary and `job-data` commit. A complete collection reports `success` and publishes eligible real jobs. An incomplete collection preserves existing jobs and reports `partial`. Unexpected errors or incomplete collections fail the workflow after publishing safe status. No response bodies or credentials enter the feed.
 
 The workflow runs daily at `47 1 * * *` UTC, approximately **7:17 a.m. Sri Lanka time**, while your computer is off. GitHub may delay or drop scheduled runs; public-repository schedules can be disabled after 60 days without repository activity. Re-enable under Actions and run manually if disabled. A configured schedule is not evidence that a scheduled run occurred. See [GitHub schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
 
@@ -52,6 +52,6 @@ This public repository uses standard Ubuntu GitHub runners, with no stored artif
 2. Verify the preview, source-unavailable state, and anonymous runtime JSON responses.
 3. Merge both PRs after passing checks, then manually run production refresh twice.
 4. Confirm the live attempt timestamp changes with unchanged `main` SHA and production deployment ID. Check no data-branch Vercel build occurred.
-5. Once ingestion is permitted, separately verify real jobs, one original link, complete pagination, and a live job-data update without redeployment. Never insert fixtures into production to simulate this proof.
+5. Verify real jobs, one original link, complete pagination, and a live job-data update without redeployment. Never insert fixtures into production to simulate this proof.
 
 Actual deployment URLs, PRs, observed workflow outcomes, and remaining access requirements belong in the implementation handoff; never report an unobserved deployment or scheduled run as successful.

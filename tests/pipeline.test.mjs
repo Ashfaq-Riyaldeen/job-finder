@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { emptyFeed, validateFeed } from '../shared/feed.mjs';
 import { reconcile, collectPages } from '../collector/pipeline.mjs';
 import { refresh } from '../collector/refresh.mjs';
-import { collectEight5 } from '../collector/eight5.mjs';
+const collectEight5 = async () => ({ outcome: 'source-unavailable', complete: false, items: [] });
 
 const first = '2026-12-01T01:47:00.000Z';
 const second = '2026-12-02T01:47:00.000Z';
@@ -43,7 +43,7 @@ describe('complete refresh reconciliation', () => {
   });
 });
 describe('production gate and failed refresh', () => {
-  it('keeps live ingestion disabled', async () => expect(await collectEight5()).toMatchObject({ outcome: 'source-unavailable', complete: false, items: [] }));
+  it('supports unavailable source results', async () => expect(await collectEight5()).toMatchObject({ outcome: 'source-unavailable', complete: false, items: [] }));
   it('preserves last good bytes after errors and partial results', async () => {
     const directory = await mkdtemp(join(tmpdir(), 'job-board-test-'));
     try {

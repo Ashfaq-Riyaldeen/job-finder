@@ -1,7 +1,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { collectEight5, PERMISSION_REASON } from './eight5.mjs';
+import { collectEight5, SOURCE_UNAVAILABLE_REASON } from './eight5.mjs';
 import { reconcile } from './pipeline.mjs';
 import { emptyFeed } from '../shared/feed.mjs';
 
@@ -20,7 +20,7 @@ export async function refresh({ directory, collect = collectEight5, now = new Da
     const ledger = await readJson(file('seen.json'), {});
     const result = await collect();
     if (result?.outcome === 'source-unavailable') {
-      outcome = 'source-unavailable'; message = PERMISSION_REASON;
+      outcome = 'source-unavailable'; message = SOURCE_UNAVAILABLE_REASON;
       // Initial empty data is a real unavailable state, never a fixture.
       try { await readFile(file('jobs.json')); } catch (error) { if (error.code !== 'ENOENT') throw error; await writeFile(file('jobs.json'), encode(emptyFeed())); }
       try { await readFile(file('seen.json')); } catch (error) { if (error.code !== 'ENOENT') throw error; await writeFile(file('seen.json'), '{}\n'); }
