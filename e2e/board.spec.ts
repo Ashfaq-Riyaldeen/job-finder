@@ -1,6 +1,16 @@
 ﻿import { test, expect } from '@playwright/test';
 
 const now = new Date().toISOString();
+test('shows View post for every card and Apply only when a safe source link exists',async({page})=>{
+  await mockFeed(page,[job('view-only','Software Engineer',['regular']),{...job('apply-link','Associate Software Engineer',['associate']),applyUrl:'https://example.com/apply'}]);
+  await page.goto('/');
+  await expect(page.getByRole('link',{name:'View post',exact:true})).toHaveCount(2);
+  await expect(page.getByRole('link',{name:'Apply',exact:true})).toHaveCount(1);
+  await expect(page.getByRole('link',{name:'Apply',exact:true})).toHaveAttribute('href','https://example.com/apply');
+  await expect(page.locator('article').filter({has:page.getByRole('heading',{name:'Software Engineer',exact:true})}).getByRole('link',{name:'View post',exact:true})).toHaveAttribute('href','https://eight5.lk/jobs/view-only');
+  await expect(page.getByRole('link',{name:'Apply',exact:true})).toHaveAttribute('rel','noopener noreferrer');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
 test('expires older calendar postings at Sri Lankan midnight without fetching new data', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-12-07T18:29:30Z') });
   await mockFeed(page, [{ ...job('boundary', 'Software Engineer', ['regular']), postedAt: '2026-12-06T10:00:00Z' }]);
@@ -33,7 +43,7 @@ test('searches, filters mixed levels, excludes senior-only jobs, and uses safe s
   await expect(page.getByText(/^Posted /)).toHaveCount(2);
   await page.getByRole('button', { name: 'Associate', exact: true }).click();
   await expect(page.locator('article')).toHaveCount(1);
-  await expect(page.getByRole('link', { name: 'View listing' })).toHaveAttribute('href', 'https://eight5.lk/jobs/mixed');
+  await expect(page.getByRole('link', { name: 'View post' })).toHaveAttribute('href', 'https://eight5.lk/jobs/mixed');
   await page.getByRole('searchbox').fill('no such company');
   await expect(page.getByRole('heading', { name: 'No matches just yet' })).toBeVisible();
   await page.getByRole('button', { name: 'Clear filters' }).click();
