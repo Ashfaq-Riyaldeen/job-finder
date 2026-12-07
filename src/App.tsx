@@ -1,0 +1,72 @@
+import { useEffect, useMemo, useState } from 'react';
+import { ROLE_LABELS } from '../shared/roles.mjs';
+import { validateFeed, validateStatus } from '../shared/feed.mjs';
+
+export type Job = { id: string; title: string; company: string; location?: string; employmentType?: string; levels: string[]; firstSeenAt: string; postedAt?: string; listingUrl: string; applyUrl?: string };
+type Feed = { schemaVersion: number; source: string; lastSuccessfulRefreshAt: string | null; jobs: Job[] };
+type Status = { outcome: string; message: string; lastAttemptAt: string };
+export const dateLabel = (value: string) => new Intl.DateTimeFormat('en-LK', { timeZone: 'Asia/Colombo', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(value));
+
+export function App() {
+  const [feed, setFeed] = useState<Feed | null>(null);
+  const [status, setStatus] = useState<Status | null>(null);
+  const [error, setError] = useState(false);
+  const [statusError, setStatusError] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [query, setQuery] = useState('');
+  const [roles, setRoles] = useState<string[]>([]);
+  const [refresh, setRefresh] = useState(0);
+  const [now, setNow] = useState(Date.now());
+  useEffect(() => { const timer = setInterval(() => setNow(Date.now()), 60000); return () => clearInterval(timer); }, []);
+  useEffect(() => {
+    let active = true;
+    const abort = new AbortController();
+    const timeout = setTimeout(() => abort.abort(), 15000);
+    setLoading(true); setError(false); setStatusError(false);
+    const stamp = Date.now();
+    const get = async (file: string) => {
+      const response = await fetch(`/data/${file}?t=${stamp}`, { cache: 'no-store', signal: abort.signal });
+      if (!response.ok) throw new Error('Feed unavailable');
+      return response.json();
+    };
+    Promise.allSettled([get('jobs.json').then(validateFeed), get('status.json').then(validateStatus)]).then(([jobs, state]) => {
+      if (!active) return;
+      if (jobs.status === 'fulfilled') setFeed(jobs.value); else setError(true);
+      if (state.status === 'fulfilled') setStatus(state.value); else setStatusError(true);
+      setLoading(false);
+    }).finally(() => clearTimeout(timeout));
+    return () => { active = false; clearTimeout(timeout); abort.abort(); };
+  }, [refresh]);
+  const jobs = useMemo(() => (feed?.jobs || []).filter(job =>
+    (!roles.length || job.levels.some(role => roles.includes(role))) &&
+    `${job.title} ${job.company} ${job.location || ''}`.toLowerCase().includes(query.trim().toLowerCase())
+  ).sort((a, b) => Date.parse(b.firstSeenAt) - Date.parse(a.firstSeenAt) || a.id.localeCompare(b.id)), [feed, query, roles]);
+  const unavailable = !feed?.lastSuccessfulRefreshAt || status?.outcome === 'source-unavailable';
+  const stale = !!feed?.lastSuccessfulRefreshAt && now - Date.parse(feed.lastSuccessfulRefreshAt) > 36 * 3600000;
+  const reset = () => { setQuery(''); setRoles([]); };
+  return <>
+    <header className="topbar"><a className="brand" href="/" aria-label="Lanka Engineering Jobs home"><span className="brand-mark">lj.</span><span>Lanka<span className="brand-light"> Engineering Jobs</span></span></a><span className="personal">A personal job board</span></header>
+    <main>
+      <section className="hero"><p className="eyebrow">SOFTWARE ENGINEERING · SRI LANKA</p><h1>Your next chapter,<br/><span>one opportunity away.</span></h1><p className="intro">A focused place for software engineering roles. Find an opportunity, then head to the original listing to take the next step.</p><div className="hero-meta"><span className="dot"/> One source. A fresh check every day.<span className="timezone">All times in Sri Lanka</span></div></section>
+      <section className="board" aria-label="Job board">
+        <div className="board-heading"><div><p className="eyebrow">THE OPPORTUNITIES</p><h2>Find your fit</h2></div><button className="refresh" disabled={loading} onClick={() => setRefresh(v => v + 1)}>{loading ? 'Checking…' : '↻ Refresh feed'}</button></div>
+        <label className="search"><span aria-hidden="true">⌕</span><input type="search" aria-label="Search jobs" placeholder="Search by title, company, or location" value={query} onChange={e => setQuery(e.target.value)}/><kbd aria-hidden="true">SEARCH</kbd></label>
+        <div className="filters" role="group" aria-label="Role levels"><button aria-pressed={!roles.length} onClick={() => setRoles([])}>All levels</button>{Object.entries(ROLE_LABELS).map(([key, label]) => <button key={key} aria-pressed={roles.includes(key)} onClick={() => setRoles(current => current.includes(key) ? current.filter(r => r !== key) : [...current, key])}>{label}</button>)}</div>
+        <div className="feed-health" aria-live="polite">
+          <span>{feed?.lastSuccessfulRefreshAt ? `Last successful refresh: ${dateLabel(feed.lastSuccessfulRefreshAt)}` : 'No successful source refresh yet'}</span>
+          {status && <span>Last attempt: {dateLabel(status.lastAttemptAt)}</span>}
+          {stale && <strong>Stale data — last successful refresh was over 36 hours ago.</strong>}
+          {(status?.outcome === 'failed' || status?.outcome === 'partial') && <strong>The latest refresh did not complete. Showing the last good feed.</strong>}
+          {statusError && <strong>Refresh status is unavailable.</strong>}
+        </div>
+        {error && <div className="notice" role="alert">The published feed could not be loaded. {feed ? 'Previously loaded results remain below.' : 'Please try refreshing again.'}</div>}
+        {loading && !feed ? <div className="empty" role="status"><div className="empty-icon">↻</div><h3>Checking the board…</h3><p>Loading the latest published feed.</p></div> : <>
+          {unavailable && <div className="notice source-notice"><span className="notice-symbol" aria-hidden="true">i</span><div><strong>Eight5 source unavailable</strong><p>Live collection is waiting for verified automated access and permission to display listing metadata. No sample jobs are shown.</p><a href="https://eight5.lk/jobs?category=software_engineering" target="_blank" rel="noopener noreferrer">Browse Eight5 directly ↗</a></div></div>}
+          <div className="results-meta"><span>{jobs.length} {jobs.length === 1 ? 'opportunity' : 'opportunities'}{roles.length || query ? ' matching your filters' : ''}</span><span>Newest found first ↓</span></div>
+          {jobs.length ? <div className="jobs">{jobs.map(job => <article className="job" key={job.id}><div className="job-top"><p className="company">{job.company || 'Company not provided'}</p>{now >= Date.parse(job.firstSeenAt) && now - Date.parse(job.firstSeenAt) < 48 * 3600000 && <span className="new">Newly found</span>}</div><h3>{job.title}</h3><p className="job-details">{[job.location, job.employmentType].filter(Boolean).join(' · ') || 'Location and employment type not provided'}</p><div className="tags">{job.levels.map(r => <span key={r}>{ROLE_LABELS[r as keyof typeof ROLE_LABELS]}</span>)}</div><div className="job-bottom"><div><span>First found {dateLabel(job.firstSeenAt)}</span>{job.postedAt && <span>Posted {dateLabel(job.postedAt)}</span>}</div><a className="apply" href={job.applyUrl || job.listingUrl} target="_blank" rel="noopener noreferrer">{job.applyUrl ? 'Apply' : 'View listing'} <span aria-hidden="true">↗</span></a></div></article>)}</div> : <div className="empty"><div className="empty-icon" aria-hidden="true">⌕</div><h3>{query || roles.length ? 'No matches just yet' : unavailable ? 'Ready when the source is' : 'No open roles found'}</h3><p>{query || roles.length ? 'Try a different search or broaden your role filters.' : unavailable ? 'Verified opportunities will appear here once live collection is enabled.' : 'The last complete refresh found no eligible roles. Check back after the next refresh.'}</p>{(query || roles.length > 0) && <button className="refresh" onClick={reset}>Clear filters</button>}</div>}
+        </>}
+      </section>
+      <aside className="about-board"><span aria-hidden="true">↗</span><p><strong>A shorter search. A direct next step.</strong><br/>Associate, junior, graduate, regular, and senior software engineering roles. Applications happen on the original listing.</p></aside>
+    </main><footer><span>Lanka Engineering Jobs</span><span>Source: <a href="https://eight5.lk/jobs?category=software_engineering">Eight5</a> · Independent personal project</span></footer>
+  </>;
+}

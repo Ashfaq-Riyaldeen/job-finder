@@ -1,0 +1,60 @@
+import { test, expect } from '@playwright/test';
+
+const now = new Date().toISOString();
+// Synthetic records exist only in test interception, never in public/ or the app bundle.
+const job = (id: string, title: string, levels: string[]) => ({ id: `https://eight5.lk/jobs/${id}`, title, levels, company: 'Synthetic Test Company', location: 'Colombo', firstSeenAt: now, listingUrl: `https://eight5.lk/jobs/${id}` });
+async function mockFeed(page: import('@playwright/test').Page, jobs: object[] = [], outcome = 'success', refreshed: string | null = now) {
+  await page.route('**/data/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: refreshed, jobs } }));
+  await page.route('**/data/status.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastAttemptAt: now, outcome, message: 'Synthetic test state' } }));
+}
+test('renders unavailable source with no synthetic production fallback', async ({ page }) => {
+  await mockFeed(page, [], 'source-unavailable', null);
+  await page.goto('/');
+  await expect(page.getByText('Eight5 source unavailable', { exact: true })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Ready when the source is' })).toBeVisible();
+  await expect(page.locator('article')).toHaveCount(0);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+test('searches, filters mixed levels, keeps senior visible, and uses safe source links', async ({ page }) => {
+  await mockFeed(page, [job('mixed', 'Software Engineer / Associate Software Engineer', ['associate', 'regular']), job('senior', 'Senior Software Engineer', ['senior'])]);
+  await page.goto('/');
+  await expect(page.locator('article')).toHaveCount(2);
+  await expect(page.getByText('Newly found', { exact: true })).toHaveCount(2);
+  await expect(page.getByText(/^Posted /)).toHaveCount(0);
+  await page.getByRole('button', { name: 'Associate', exact: true }).click();
+  await expect(page.locator('article')).toHaveCount(1);
+  await expect(page.getByRole('link', { name: 'View listing' })).toHaveAttribute('href', 'https://eight5.lk/jobs/mixed');
+  await page.getByRole('searchbox').fill('no such company');
+  await expect(page.getByRole('heading', { name: 'No matches just yet' })).toBeVisible();
+  await page.getByRole('button', { name: 'Clear filters' }).click();
+  await expect(page.locator('article')).toHaveCount(2);
+});
+test('shows stale data, posting dates, original apply link, and failed refresh', async ({ page }) => {
+  const old = '2020-01-01T00:00:00.000Z';
+  await mockFeed(page, [{ ...job('posted', 'Software Engineer', ['regular']), firstSeenAt: old, postedAt: old, applyUrl: 'https://example.com/apply' }], 'failed', old);
+  await page.goto('/');
+  await expect(page.getByText(/Stale data/)).toBeVisible();
+  await expect(page.getByText(/Showing the last good feed/)).toBeVisible();
+  await expect(page.getByText(/^Posted /)).toBeVisible();
+  await expect(page.getByText('Newly found', { exact: true })).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Apply' })).toHaveAttribute('href', 'https://example.com/apply');
+});
+test('distinguishes successful empty results, loading, and network failure', async ({ page }) => {
+  await mockFeed(page);
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'No open roles found' })).toBeVisible();
+  await page.unroute('**/data/jobs.json?*');
+  await page.route('**/data/jobs.json?*', async route => { await new Promise(resolve => setTimeout(resolve, 300)); await route.fulfill({ status: 503, body: '' }); });
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'Checking the board…' })).toBeVisible();
+  await expect(page.getByRole('alert')).toContainText('could not be loaded');
+});
+test('reads a fresh response on refresh without navigating or changing code', async ({ page }) => {
+  await mockFeed(page);
+  await page.goto('/');
+  await expect(page.locator('article')).toHaveCount(0);
+  await page.unroute('**/data/jobs.json?*');
+  await page.route('**/data/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: now, jobs: [job('fresh', 'Graduate Software Engineer', ['graduate'])] } }));
+  await page.getByRole('button', { name: 'Refresh feed' }).click();
+  await expect(page.locator('article')).toHaveCount(1);
+});
