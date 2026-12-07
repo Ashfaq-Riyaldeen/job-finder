@@ -57,3 +57,28 @@ This public repository uses standard Ubuntu GitHub runners, with no stored artif
 Actual deployment URLs, PRs, observed workflow outcomes, and remaining access requirements belong in the implementation handoff; never report an unobserved deployment or scheduled run as successful.
 
 Each job card always offers **View post** to the Eight5 detail page. A separate **Apply** action appears when Eight5 supplies a safe outbound link; that destination may be an announcement with its own application button. The collector does not visit downstream pages.
+
+## Learn the issue-to-release workflow
+
+An **issue** explains the problem or desired outcome. A **pull request (PR)** contains the changes that implement it.
+
+| Label | Use it when | Example |
+| --- | --- | --- |
+| enhancement | Adding or changing a requirement | Show only today's and yesterday's jobs |
+| bug | Existing behavior violates an agreed requirement | A senior-only job appears after the exclusion is released |
+| documentation | Improving instructions | Explain the release workflow |
+
+To create an issue manually, open this repository's **Issues → New issue**, enter a clear title, choose its label, and describe current behavior, requested behavior, acceptance criteria, and how to test it. Use acceptance checkboxes such as `- [ ] Jobs older than yesterday are hidden`. Explain why you chose the label. Submit the issue before starting implementation.
+
+1. Start an issue-numbered branch from **dev**, such as `feature/7-recent-jobs`, `fix/<issue>-<name>` for a defect, or `docs/10-workflow` for instructions.
+2. Implement one issue at a time, run the relevant checks, and commit tested changes with a short subject and the existing Git identity.
+3. Push the branch temporarily. On GitHub, open a PR with **base: dev** and **compare: your branch**. Include `Refs #7`, the resulting behavior, and test results.
+4. Review the diff and passing checks, merge into dev, then delete only that temporary remote branch. A merge into dev is integration, not production release.
+5. Open a release PR with **base: main** and **compare: dev**, referencing the included issues and implementation PRs. Keep dev when merging this PR.
+6. Verify the Vercel production deployment and data refresh. Comment on each issue with its PR links and verification evidence, then close it as **Completed**. Reopen an issue if its acceptance criteria subsequently fail.
+
+`Refs #7` provides a cross-reference without closing the issue. GitHub closing keywords such as `Closes #7` apply when the PR targets the default branch, main; they do not close an issue when a PR merges into dev. This project deliberately closes issues after live verification instead. See [GitHub's linking documentation](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
+
+Permanent origin branches are **main**, **dev**, and **job-data**. Keep at most one temporary issue branch there while its PR is active, and remove it after merge. Local work branches may remain. Never commit credentials; local environment files, Vercel metadata, and verification caches are ignored.
+
+This batch demonstrates the process: [date issue #7](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/7) → [PR #11](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/11); [role issue #8](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/8) → [PR #12](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/12); [link issue #9](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/9) → [PR #13](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/13). [Documentation issue #10](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/10) tracks this guide; its timeline links the documentation PR and final release evidence.
