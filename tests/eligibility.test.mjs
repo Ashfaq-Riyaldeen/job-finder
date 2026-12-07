@@ -1,5 +1,12 @@
 import { it, expect } from 'vitest';
-import { isRecentPosting, nextCalendarBoundary } from '../shared/eligibility.mjs';
+import { isRecentPosting, nextCalendarBoundary, eligibleLevels } from '../shared/eligibility.mjs';
+import { classifyRole } from '../shared/roles.mjs';
+it('excludes senior-only roles and retains non-senior opportunities in mixed titles',()=>{
+  expect(eligibleLevels(classifyRole('Senior Software Engineer'))).toEqual([]);
+  expect(eligibleLevels(classifyRole('Sr. Software Engineer'))).toEqual([]);
+  expect(eligibleLevels(classifyRole('Software Engineer / Senior Software Engineer'))).toEqual(['regular']);
+  expect(eligibleLevels(classifyRole('Associate / Senior Software Engineer'))).toEqual(['associate']);
+});
 const now = Date.parse('2026-12-07T16:00:00+05:30');
 it('uses today and yesterday in Sri Lanka, not a rolling 24 hours', () => {
   expect(isRecentPosting('2026-12-06T00:00:00+05:30', now)).toBe(true);

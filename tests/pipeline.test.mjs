@@ -25,9 +25,9 @@ describe('complete refresh reconciliation', () => {
     expect(removed.feed.jobs).toEqual([]);
     expect(reconcile(removed.feed, removed.ledger, complete([item]), second).feed.jobs[0].firstSeenAt).toBe(first);
   });
-  it('keeps source posting dates and eligible senior jobs', () => {
-    const result = reconcile(emptyFeed(), {}, complete([{ ...item, title: 'Senior Software Engineer', postedAt: first }]), second);
-    expect(result.feed.jobs[0]).toMatchObject({ postedAt: first, levels: ['senior'] });
+  it('keeps source posting dates and eligible regular jobs', () => {
+    const result = reconcile(emptyFeed(), {}, complete([{ ...item, title: 'Software Engineer', postedAt: first }]), second);
+    expect(result.feed.jobs[0]).toMatchObject({ postedAt: first, levels: ['regular'] });
   });
   it('rejects incomplete, malformed, conflicting, and unsafe records', () => {
     for (const result of [{ ...complete([item]), complete: false }, complete([{ ...item, postedAt: 'yesterday' }]), complete([item, { ...item, company: 'Conflicting' }]), complete([{ ...item, applyUrl: 'javascript:alert(1)' }]), complete([{ ...item, listingUrl: 'https://linkedin.com/jobs/1' }])]) {

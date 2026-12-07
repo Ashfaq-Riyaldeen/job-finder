@@ -1,5 +1,5 @@
 import { classifyRole } from '../shared/roles.mjs';
-import { isRecentPosting } from '../shared/eligibility.mjs';
+import { isRecentPosting, eligibleLevels } from '../shared/eligibility.mjs';
 import { canonicalListing, emptyFeed, isoDate, safeUrl, validateFeed } from '../shared/feed.mjs';
 
 export function reconcile(previous, ledger, result, now) {
@@ -13,7 +13,7 @@ export function reconcile(previous, ledger, result, now) {
     if (!item || typeof item.title !== 'string' || !item.title.trim() || typeof item.listingUrl !== 'string') throw new Error('Malformed source record');
     const listingUrl = canonicalListing(item.listingUrl);
     const levels = classifyRole(item.title, item.employmentType || '');
-    if (!levels.length) continue;
+    if (!eligibleLevels(levels).length) continue;
     if (item.company != null && typeof item.company !== 'string') throw new Error('Malformed company');
     if (item.postedAt != null && !isoDate(item.postedAt)) throw new Error('Malformed posting date');
     if (item.applyUrl != null && !safeUrl(item.applyUrl)) throw new Error('Unsafe application link');

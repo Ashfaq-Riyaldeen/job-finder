@@ -18,8 +18,8 @@ it('extracts real source dates and application links only',()=>{
   expect(()=>parseDetailPage(detail('one','Software Engineer',{datePosted:'yesterday'}),base+'one','Software Engineer')).toThrow();
 });
 it('collects cumulative pages and filters before detail requests',async()=>{
-  const calls=[];const complete=page(card('one')+card('two','Senior Software Engineer')+card('three','Lead Software Engineer'),3);
-  const request=async url=>{calls.push(url);return new Response(url.includes('/jobs/one')?detail('one'):url.includes('/jobs/two')?detail('two','Senior Software Engineer'):url.includes('page=')?complete:page(card('one'),3,true));};
+  const calls=[];const complete=page(card('one')+card('two','Graduate Software Engineer')+card('three','Lead Software Engineer'),3);
+  const request=async url=>{calls.push(url);return new Response(url.includes('/jobs/one')?detail('one'):url.includes('/jobs/two')?detail('two','Graduate Software Engineer'):url.includes('page=')?complete:page(card('one'),3,true));};
   const result=await collectEight5({request});
   expect(result).toMatchObject({outcome:'success',complete:true});expect(result.items).toHaveLength(2);expect(calls.some(url=>url.includes('/jobs/three'))).toBe(false);expect(calls[1]).toContain('page=3');
 });
