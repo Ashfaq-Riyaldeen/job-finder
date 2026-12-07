@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ROLE_LABELS } from '../shared/roles.mjs';
 import { validateFeed, validateStatus } from '../shared/feed.mjs';
+import { isRecentPosting, nextCalendarBoundary } from '../shared/eligibility.mjs';
 
 export type Job = { id: string; title: string; company: string; location?: string; employmentType?: string; levels: string[]; firstSeenAt: string; postedAt?: string; listingUrl: string; applyUrl?: string };
 type Feed = { schemaVersion: number; source: string; lastSuccessfulRefreshAt: string | null; jobs: Job[] };
@@ -17,7 +18,18 @@ export function App() {
   const [roles, setRoles] = useState<string[]>([]);
   const [refresh, setRefresh] = useState(0);
   const [now, setNow] = useState(Date.now());
-  useEffect(() => { const timer = setInterval(() => setNow(Date.now()), 60000); return () => clearInterval(timer); }, []);
+  useEffect(() => {
+    let boundary: ReturnType<typeof setTimeout>;
+    const tick = () => {
+      const current = Date.now(); setNow(current);
+      clearTimeout(boundary);
+      boundary = setTimeout(tick, nextCalendarBoundary(current) - current + 10);
+    };
+    tick();
+    const timer = setInterval(() => setNow(Date.now()), 60000);
+    window.addEventListener('focus', tick); document.addEventListener('visibilitychange', tick);
+    return () => { clearInterval(timer); clearTimeout(boundary); window.removeEventListener('focus', tick); document.removeEventListener('visibilitychange', tick); };
+  }, []);
   useEffect(() => {
     let active = true;
     const abort = new AbortController();
@@ -47,9 +59,10 @@ export function App() {
     return () => { active = false; clearTimeout(timeout); abort.abort(); };
   }, [refresh]);
   const jobs = useMemo(() => (feed?.jobs || []).filter(job =>
+    isRecentPosting(job.postedAt, now) &&
     (!roles.length || job.levels.some(role => roles.includes(role))) &&
     `${job.title} ${job.company} ${job.location || ''}`.toLowerCase().includes(query.trim().toLowerCase())
-  ).sort((a, b) => Date.parse(b.firstSeenAt) - Date.parse(a.firstSeenAt) || a.id.localeCompare(b.id)), [feed, query, roles]);
+  ).sort((a, b) => Date.parse(b.postedAt!) - Date.parse(a.postedAt!) || a.id.localeCompare(b.id)), [feed, query, roles, now]);
   const unavailable = !feed?.lastSuccessfulRefreshAt || status?.outcome === 'source-unavailable';
   const stale = !!feed?.lastSuccessfulRefreshAt && now - Date.parse(feed.lastSuccessfulRefreshAt) > 36 * 3600000;
   const reset = () => { setQuery(''); setRoles([]); };
@@ -58,7 +71,7 @@ export function App() {
     <main>
       <section className="hero"><p className="eyebrow">SOFTWARE ENGINEERING · SRI LANKA</p><h1>Your next chapter,<br/><span>one opportunity away.</span></h1><p className="intro">A focused place for software engineering roles. Find an opportunity, then head to the original listing to take the next step.</p><div className="hero-meta"><span className="dot"/> One source. A fresh check every day.<span className="timezone">All times in Sri Lanka</span></div></section>
       <section className="board" aria-label="Job board">
-        <div className="board-heading"><div><p className="eyebrow">THE OPPORTUNITIES</p><h2>Find your fit</h2></div><button className="refresh" disabled={loading} onClick={() => setRefresh(v => v + 1)}>{loading ? 'Checking…' : '↻ Refresh feed'}</button></div>
+        <div className="board-heading"><div><p className="eyebrow">POSTED TODAY OR YESTERDAY</p><h2>Find your fit</h2></div><button className="refresh" disabled={loading} onClick={() => setRefresh(v => v + 1)}>{loading ? 'Checking…' : '↻ Refresh feed'}</button></div>
         <label className="search"><span aria-hidden="true">⌕</span><input type="search" aria-label="Search jobs" placeholder="Search by title, company, or location" value={query} onChange={e => setQuery(e.target.value)}/><kbd aria-hidden="true">SEARCH</kbd></label>
         <div className="filters" role="group" aria-label="Role levels"><button aria-pressed={!roles.length} onClick={() => setRoles([])}>All levels</button>{Object.entries(ROLE_LABELS).map(([key, label]) => <button key={key} aria-pressed={roles.includes(key)} onClick={() => setRoles(current => current.includes(key) ? current.filter(r => r !== key) : [...current, key])}>{label}</button>)}</div>
         <div className="feed-health" aria-live="polite">
@@ -71,8 +84,8 @@ export function App() {
         {error && <div className="notice" role="alert">The published feed could not be loaded. {feed ? 'Previously loaded results remain below.' : 'Please try refreshing again.'}</div>}
         {loading && !feed ? <div className="empty" role="status"><div className="empty-icon">↻</div><h3>Checking the board…</h3><p>Loading the latest published feed.</p></div> : <>
           {unavailable && <div className="notice source-notice"><span className="notice-symbol" aria-hidden="true">i</span><div><strong>Eight5 source unavailable</strong><p>A complete source refresh is not available yet. No sample jobs are shown. Try again after the next refresh.</p><a href="https://eight5.lk/jobs?category=software_engineering" target="_blank" rel="noopener noreferrer">Browse Eight5 directly ↗</a></div></div>}
-          <div className="results-meta"><span>{jobs.length} {jobs.length === 1 ? 'opportunity' : 'opportunities'}{roles.length || query ? ' matching your filters' : ''}</span><span>Newest found first ↓</span></div>
-          {jobs.length ? <div className="jobs">{jobs.map(job => <article className="job" key={job.id}><div className="job-top"><p className="company">{job.company || 'Company not provided'}</p>{now >= Date.parse(job.firstSeenAt) && now - Date.parse(job.firstSeenAt) < 48 * 3600000 && <span className="new">Newly found</span>}</div><h3>{job.title}</h3><p className="job-details">{[job.location, job.employmentType].filter(Boolean).join(' · ') || 'Location and employment type not provided'}</p><div className="tags">{job.levels.map(r => <span key={r}>{ROLE_LABELS[r as keyof typeof ROLE_LABELS]}</span>)}</div><div className="job-bottom"><div><span>First found {dateLabel(job.firstSeenAt)}</span>{job.postedAt && <span>Posted {dateLabel(job.postedAt)}</span>}</div><a className="apply" href={job.applyUrl || job.listingUrl} target="_blank" rel="noopener noreferrer">{job.applyUrl ? 'Apply' : 'View listing'} <span aria-hidden="true">↗</span></a></div></article>)}</div> : <div className="empty"><div className="empty-icon" aria-hidden="true">⌕</div><h3>{query || roles.length ? 'No matches just yet' : unavailable ? 'Ready when the source is' : 'No open roles found'}</h3><p>{query || roles.length ? 'Try a different search or broaden your role filters.' : unavailable ? 'Verified opportunities will appear here once live collection is enabled.' : 'The last complete refresh found no eligible roles. Check back after the next refresh.'}</p>{(query || roles.length > 0) && <button className="refresh" onClick={reset}>Clear filters</button>}</div>}
+          <div className="results-meta"><span>{jobs.length} {jobs.length === 1 ? 'opportunity' : 'opportunities'}{roles.length || query ? ' matching your filters' : ''}</span><span>Newest posted first ↓</span></div>
+          {jobs.length ? <div className="jobs">{jobs.map(job => <article className="job" key={job.id}><div className="job-top"><p className="company">{job.company || 'Company not provided'}</p>{now >= Date.parse(job.firstSeenAt) && now - Date.parse(job.firstSeenAt) < 48 * 3600000 && <span className="new">Newly found</span>}</div><h3>{job.title}</h3><p className="job-details">{[job.location, job.employmentType].filter(Boolean).join(' · ') || 'Location and employment type not provided'}</p><div className="tags">{job.levels.map(r => <span key={r}>{ROLE_LABELS[r as keyof typeof ROLE_LABELS]}</span>)}</div><div className="job-bottom"><div><span>First found {dateLabel(job.firstSeenAt)}</span>{job.postedAt && <span>Posted {dateLabel(job.postedAt)}</span>}</div><a className="apply" href={job.applyUrl || job.listingUrl} target="_blank" rel="noopener noreferrer">{job.applyUrl ? 'Apply' : 'View listing'} <span aria-hidden="true">↗</span></a></div></article>)}</div> : <div className="empty"><div className="empty-icon" aria-hidden="true">⌕</div><h3>{query || roles.length ? 'No matches just yet' : unavailable ? 'Ready when the source is' : 'No recent roles found'}</h3><p>{query || roles.length ? 'Try a different search or broaden your role filters.' : unavailable ? 'Verified opportunities will appear here once live collection is enabled.' : 'No eligible roles were posted today or yesterday in Sri Lanka time. Check back after the next refresh.'}</p>{(query || roles.length > 0) && <button className="refresh" onClick={reset}>Clear filters</button>}</div>}
         </>}
       </section>
       <aside className="about-board"><span aria-hidden="true">↗</span><p><strong>A shorter search. A direct next step.</strong><br/>Associate, junior, graduate, regular, and senior software engineering roles. Applications happen on the original listing.</p></aside>

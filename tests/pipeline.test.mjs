@@ -9,7 +9,7 @@ const collectEight5 = async () => ({ outcome: 'source-unavailable', complete: fa
 
 const first = '2026-12-01T01:47:00.000Z';
 const second = '2026-12-02T01:47:00.000Z';
-const item = { title: 'Associate Software Engineer', company: 'Synthetic Test Company', listingUrl: 'https://eight5.lk/jobs/synthetic-only', description: 'Career path to Technical Lead', contact: 'not-published' };
+const item = { postedAt: first, title: 'Associate Software Engineer', company: 'Synthetic Test Company', listingUrl: 'https://eight5.lk/jobs/synthetic-only', description: 'Career path to Technical Lead', contact: 'not-published' };
 const complete = items => ({ outcome: 'success', complete: true, items });
 describe('complete refresh reconciliation', () => {
   it('deduplicates, whitelists minimal fields, and retains first seen', () => {
@@ -17,7 +17,7 @@ describe('complete refresh reconciliation', () => {
     expect(a.feed.jobs).toHaveLength(1);
     expect(a.feed.jobs[0]).not.toHaveProperty('description');
     expect(a.feed.jobs[0]).not.toHaveProperty('contact');
-    expect(a.feed.jobs[0]).not.toHaveProperty('postedAt');
+    expect(a.feed.jobs[0].postedAt).toBe(first);
     const b = reconcile(a.feed, a.ledger, complete([{ ...item, company: 'Updated synthetic company' }]), second);
     expect(b.feed.jobs[0].firstSeenAt).toBe(first);
     expect(b.feed.lastSuccessfulRefreshAt).toBe(second);

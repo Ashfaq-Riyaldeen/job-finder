@@ -10,7 +10,7 @@ async function readJson(file, initial) {
   catch (error) { if (error.code === 'ENOENT') return initial; throw error; }
 }
 const encode = value => JSON.stringify(value, null, 2) + '\n';
-export async function refresh({ directory, collect = collectEight5, now = new Date().toISOString() }) {
+export async function refresh({ directory, collect = collectEight5, now }) {
   await mkdir(directory, { recursive: true });
   const file = name => resolve(directory, name);
   let outcome = 'failed';
@@ -19,6 +19,7 @@ export async function refresh({ directory, collect = collectEight5, now = new Da
     const previous = await readJson(file('jobs.json'), emptyFeed());
     const ledger = await readJson(file('seen.json'), {});
     const result = await collect();
+    now ??= new Date().toISOString();
     if (result?.outcome === 'source-unavailable') {
       outcome = 'source-unavailable'; message = SOURCE_UNAVAILABLE_REASON;
       // Initial empty data is a real unavailable state, never a fixture.
@@ -33,7 +34,7 @@ export async function refresh({ directory, collect = collectEight5, now = new Da
       outcome = 'success'; message = 'Complete source refresh published.';
     }
   } catch { /* Never publish source response bodies, credentials, or contact data in errors. */ }
-  const status = { schemaVersion: 1, source: 'eight5', lastAttemptAt: now, outcome, message };
+  const status = { schemaVersion: 1, source: 'eight5', lastAttemptAt: now || new Date().toISOString(), outcome, message };
   await writeFile(file('status.json'), encode(status));
   return status;
 }
