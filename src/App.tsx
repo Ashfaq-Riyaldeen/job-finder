@@ -67,9 +67,9 @@ export function App() {
     (!roles.length || eligibleJobLevels(job.title, job.employmentType || '').some(role => roles.includes(role))) &&
     `${job.title} ${job.company} ${job.location || ''}`.toLowerCase().includes(query.trim().toLowerCase())
   ).sort((a, b) => Date.parse(b.postedAt!) - Date.parse(a.postedAt!) || a.id.localeCompare(b.id)), [feed, query, roles, now, group]);
-  const unavailable = !feed || (!feed.lastSuccessfulRefreshAt && !feed.jobs.length && !status?.categories) || status?.outcome === 'source-unavailable';
+  const unavailable = (status?.outcome==='failed'&&!feed?.jobs.length) || !feed || (!feed.lastSuccessfulRefreshAt && !feed.jobs.length && !status?.categories) || status?.outcome === 'source-unavailable';
   const counts=Object.fromEntries(Object.keys(GROUPS).map(key=>[key,(feed?.jobs||[]).filter(job=>jobLevels(job).length&&isRecentPosting(job.postedAt,now)&&jobGroups(job).includes(key)).length]));
-  const stale = !!feed?.lastSuccessfulRefreshAt && now - Date.parse(feed.lastSuccessfulRefreshAt) > 36 * 3600000;
+  const stale = !status?.categories && !!feed?.lastSuccessfulRefreshAt && now - Date.parse(feed.lastSuccessfulRefreshAt) > 36 * 3600000;
   const reset = () => { setQuery(''); setRoles([]); setGroup('all'); };
   return <>
     <header className="topbar"><a className="brand" href="/" aria-label="Lanka Engineering Jobs home"><span className="brand-mark">lj.</span><span>Lanka<span className="brand-light"> Engineering Jobs</span></span></a><span className="personal">A personal job board</span></header>

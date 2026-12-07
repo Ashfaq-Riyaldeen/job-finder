@@ -1,6 +1,15 @@
 ﻿import { test, expect } from '@playwright/test';
 
 const now = new Date().toISOString();
+test('shows unavailable source rather than successful empty results when every category fails',async({page})=>{
+ const failed=reconcileGroups(emptyFeed(),{},{},now);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'d'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:failed.feed}));
+ await page.route('**/data/*/status.json?*',r=>r.fulfill({json:failed.status}));
+ await page.goto('/');await expect(page.getByText('Eight5 source unavailable',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:/^Security \(/}).click();
+ await expect(page.getByText('This category has no successful source refresh yet.',{exact:true})).toBeVisible();
+});
 import { reconcileGroups } from '../collector/grouped-pipeline.mjs';
 import { SOURCE_GROUPS } from '../shared/categories.mjs';
 import { emptyFeed } from '../shared/feed.mjs';
