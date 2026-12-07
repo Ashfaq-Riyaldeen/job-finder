@@ -24,8 +24,17 @@ export function App() {
     const timeout = setTimeout(() => abort.abort(), 15000);
     setLoading(true); setError(false); setStatusError(false);
     const stamp = Date.now();
+    // Resolve one snapshot for both files: raw branch URLs can stay stale at
+    // GitHub's CDN even when requested with no-store and a fresh query string.
+    const revision = fetch(`/data/revision?t=${stamp}`, { cache: 'no-store', signal: abort.signal }).then(async response => {
+      if (!response.ok) throw new Error('Feed revision unavailable');
+      const ref = await response.json();
+      if (typeof ref.object?.sha !== 'string' || !/^[a-f0-9]{40}$/.test(ref.object.sha)) throw new Error('Invalid feed revision');
+      return ref.object.sha as string;
+    });
     const get = async (file: string) => {
-      const response = await fetch(`/data/${file}?t=${stamp}`, { cache: 'no-store', signal: abort.signal });
+      const sha = await revision;
+      const response = await fetch(`/data/${sha}/${file}?t=${stamp}`, { cache: 'no-store', signal: abort.signal });
       if (!response.ok) throw new Error('Feed unavailable');
       return response.json();
     };
