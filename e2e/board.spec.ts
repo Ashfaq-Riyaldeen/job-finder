@@ -1,8 +1,26 @@
 ﻿import { test, expect } from '@playwright/test';
 
 const now = new Date().toISOString();
+test('shows View post for every card and Apply only when a safe source link exists',async({page})=>{
+  await mockFeed(page,[job('view-only','Software Engineer',['regular']),{...job('apply-link','Associate Software Engineer',['associate']),applyUrl:'https://example.com/apply'}]);
+  await page.goto('/');
+  await expect(page.getByRole('link',{name:'View post',exact:true})).toHaveCount(2);
+  await expect(page.getByRole('link',{name:'Apply',exact:true})).toHaveCount(1);
+  await expect(page.getByRole('link',{name:'Apply',exact:true})).toHaveAttribute('href','https://example.com/apply');
+  await expect(page.locator('article').filter({has:page.getByRole('heading',{name:'Software Engineer',exact:true})}).getByRole('link',{name:'View post',exact:true})).toHaveAttribute('href','https://eight5.lk/jobs/view-only');
+  await expect(page.getByRole('link',{name:'Apply',exact:true})).toHaveAttribute('rel','noopener noreferrer');
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+test('expires older calendar postings at Sri Lankan midnight without fetching new data', async ({ page }) => {
+  await page.clock.install({ time: new Date('2026-12-07T18:29:30Z') });
+  await mockFeed(page, [{ ...job('boundary', 'Software Engineer', ['regular']), postedAt: '2026-12-06T10:00:00Z' }]);
+  await page.goto('/');
+  await expect(page.locator('article')).toHaveCount(1);
+  await page.clock.fastForward(31000);
+  await expect(page.locator('article')).toHaveCount(0);
+});
 // Synthetic records exist only in test interception, never in public/ or the app bundle.
-const job = (id: string, title: string, levels: string[]) => ({ id: `https://eight5.lk/jobs/${id}`, title, levels, company: 'Synthetic Test Company', location: 'Colombo', firstSeenAt: now, listingUrl: `https://eight5.lk/jobs/${id}` });
+const job = (id: string, title: string, levels: string[]) => ({ id: `https://eight5.lk/jobs/${id}`, title, levels, company: 'Synthetic Test Company', location: 'Colombo', firstSeenAt: now, postedAt: now, listingUrl: `https://eight5.lk/jobs/${id}` });
 async function mockFeed(page: import('@playwright/test').Page, jobs: object[] = [], outcome = 'success', refreshed: string | null = now) {
   await page.route('**/data/revision?*', route => route.fulfill({ json: { object: { sha: 'a'.repeat(40) } } }));
   await page.route('**/data/*/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: refreshed, jobs } }));
@@ -16,15 +34,16 @@ test('renders unavailable source with no synthetic production fallback', async (
   await expect(page.locator('article')).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
-test('searches, filters mixed levels, keeps senior visible, and uses safe source links', async ({ page }) => {
-  await mockFeed(page, [job('mixed', 'Software Engineer / Associate Software Engineer', ['associate', 'regular']), job('senior', 'Senior Software Engineer', ['senior'])]);
+test('searches, filters mixed levels, excludes senior-only jobs, and uses safe source links', async ({ page }) => {
+  await mockFeed(page, [job('mixed', 'Software Engineer / Associate Software Engineer', ['associate', 'regular']), job('senior', 'Senior Software Engineer', ['senior']), job('abbreviated', 'Sr. Full Stack Software Engineer', ['regular']), job('multi', 'Software Engineer / Senior Software Engineer', ['regular', 'senior'])]);
   await page.goto('/');
   await expect(page.locator('article')).toHaveCount(2);
+  await expect(page.getByRole('button', { name: 'Senior', exact: true })).toHaveCount(0);
   await expect(page.getByText('Newly found', { exact: true })).toHaveCount(2);
-  await expect(page.getByText(/^Posted /)).toHaveCount(0);
+  await expect(page.getByText(/^Posted /)).toHaveCount(2);
   await page.getByRole('button', { name: 'Associate', exact: true }).click();
   await expect(page.locator('article')).toHaveCount(1);
-  await expect(page.getByRole('link', { name: 'View listing' })).toHaveAttribute('href', 'https://eight5.lk/jobs/mixed');
+  await expect(page.getByRole('link', { name: 'View post' })).toHaveAttribute('href', 'https://eight5.lk/jobs/mixed');
   await page.getByRole('searchbox').fill('no such company');
   await expect(page.getByRole('heading', { name: 'No matches just yet' })).toBeVisible();
   await page.getByRole('button', { name: 'Clear filters' }).click();
@@ -36,14 +55,14 @@ test('shows stale data, posting dates, original apply link, and failed refresh',
   await page.goto('/');
   await expect(page.getByText(/Stale data/)).toBeVisible();
   await expect(page.getByText(/Showing the last good feed/)).toBeVisible();
-  await expect(page.getByText(/^Posted /)).toBeVisible();
+  await expect(page.getByText(/^Posted /)).toHaveCount(0);
   await expect(page.getByText('Newly found', { exact: true })).toHaveCount(0);
-  await expect(page.getByRole('link', { name: 'Apply' })).toHaveAttribute('href', 'https://example.com/apply');
+  await expect(page.locator('article')).toHaveCount(0);
 });
 test('distinguishes successful empty results, loading, and network failure', async ({ page }) => {
   await mockFeed(page);
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: 'No open roles found' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'No recent roles found' })).toBeVisible();
   await page.unroute('**/data/*/jobs.json?*');
   await page.route('**/data/*/jobs.json?*', async route => { await new Promise(resolve => setTimeout(resolve, 300)); await route.fulfill({ status: 503, body: '' }); });
   await page.reload();

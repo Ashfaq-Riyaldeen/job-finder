@@ -26,9 +26,9 @@ The dev server resolves `/data/revision` to the latest public `job-data` commit,
 
 ## Filters and dates
 
-Allowed titles retain the Software Engineer role: associate, junior, graduate, regular, senior, combinations of allowed levels, and technology specializations. Internships (including structured employment type and mixed associate/intern listings), trainees, technical leads, staff, principal, architects, and engineering managers are excluded. Descriptions do not affect eligibility. Multi-level listings match any selected role. Search matches title, company, and location; all levels are visible by default.
+Allowed opportunities retain the Software Engineer role: associate, junior, graduate, regular, their combinations, and technology specializations. Senior-only jobs are excluded. Mixed titles that also offer a non-senior level remain unchanged, with only non-senior badges and filters displayed. Internships (including structured employment type and mixed associate/intern listings), trainees, technical leads, staff, principal, architects, and engineering managers are excluded. Descriptions do not affect eligibility. Multi-level listings match any selected role. Search matches title, company, and location; all levels are visible by default.
 
-Listings sort by first-seen time. `Newly found` lasts 48 hours. `Posted` appears only for an explicit source posting date; discovery time is never substituted. All displayed times use Asia/Colombo. Data becomes stale 36 hours after the last successful complete refresh. A failed or partial refresh preserves the last good listings. Complete refreshes remove disappeared jobs, but a minimal ID/timestamp ledger preserves original first-seen dates if jobs return.
+Only postings from today or yesterday in Asia/Colombo are published and displayed, based on source postedAt rather than discovery time. Future or missing posting dates are excluded. Older records are hidden at midnight even during source failures. Listings sort newest posted first. `Newly found` lasts 48 hours. `Posted` appears only for an explicit source posting date; discovery time is never substituted. All displayed times use Asia/Colombo. Data becomes stale 36 hours after the last successful complete refresh. A failed or partial refresh preserves the last good listings. Complete refreshes remove disappeared jobs, but a minimal ID/timestamp ledger preserves original first-seen dates if jobs return.
 
 ## Data and manual refreshes
 
@@ -55,3 +55,32 @@ This public repository uses standard Ubuntu GitHub runners, with no stored artif
 5. Verify real jobs, one original link, complete pagination, and a live job-data update without redeployment. Never insert fixtures into production to simulate this proof.
 
 Actual deployment URLs, PRs, observed workflow outcomes, and remaining access requirements belong in the implementation handoff; never report an unobserved deployment or scheduled run as successful.
+
+Each job card always offers **View post** to the Eight5 detail page. A separate **Apply** action appears when Eight5 supplies a safe outbound link; that destination may be an announcement with its own application button. The collector does not visit downstream pages.
+
+## Learn the issue-to-release workflow
+
+An **issue** explains the problem or desired outcome. A **pull request (PR)** contains the changes that implement it.
+
+| Label | Use it when | Example |
+| --- | --- | --- |
+| enhancement | Adding or changing a requirement | Show only today's and yesterday's jobs |
+| bug | Existing behavior violates an agreed requirement | A senior-only job appears after the exclusion is released |
+| documentation | Improving instructions | Explain the release workflow |
+
+To create an issue manually, open this repository's **Issues → New issue**, enter a clear title, choose its label, and describe current behavior, requested behavior, acceptance criteria, and how to test it. Use acceptance checkboxes such as `- [ ] Jobs older than yesterday are hidden`. Explain why you chose the label. Submit the issue before starting implementation.
+
+1. Start an issue-numbered branch from **dev**, such as `feature/7-recent-jobs`, `fix/<issue>-<name>` for a defect, or `docs/10-workflow` for instructions.
+2. Implement one issue at a time, run the relevant checks, and commit tested changes with a short subject and the existing Git identity.
+3. Push the branch temporarily. On GitHub, open a PR with **base: dev** and **compare: your branch**. Include `Refs #7`, the resulting behavior, and test results.
+4. Review the diff and passing checks, merge into dev, then delete only that temporary remote branch. A merge into dev is integration, not production release.
+5. Open a release PR with **base: main** and **compare: dev**, referencing the included issues and implementation PRs. Keep dev when merging this PR.
+6. Verify the Vercel production deployment and data refresh. Comment on each issue with its PR links and verification evidence, then close it as **Completed**. Reopen an issue if its acceptance criteria subsequently fail.
+
+`Refs #7` provides a cross-reference without closing the issue. GitHub closing keywords such as `Closes #7` apply when the PR targets the default branch, main; they do not close an issue when a PR merges into dev. This project deliberately closes issues after live verification instead. See [GitHub's linking documentation](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
+
+Permanent origin branches are **main**, **dev**, and **job-data**. Keep at most one temporary issue branch there while its PR is active, and remove it after merge. Local work branches may remain. Never commit credentials; local environment files, Vercel metadata, and verification caches are ignored.
+
+This batch demonstrates the process: [date issue #7](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/7) → [PR #11](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/11); [role issue #8](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/8) → [PR #12](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/12); [link issue #9](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/9) → [PR #13](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/13). [Documentation issue #10](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/10) tracks this guide; its timeline links the documentation PR and final release evidence.
+
+A real defect found during final review is tracked as [bug #15](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/15): abbreviated senior specialization titles could bypass the senior-only exclusion. This contrasts with the enhancement issues, which change earlier requirements.

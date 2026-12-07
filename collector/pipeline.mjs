@@ -1,4 +1,5 @@
 import { classifyRole } from '../shared/roles.mjs';
+import { isRecentPosting, eligibleJobLevels } from '../shared/eligibility.mjs';
 import { canonicalListing, emptyFeed, isoDate, safeUrl, validateFeed } from '../shared/feed.mjs';
 
 export function reconcile(previous, ledger, result, now) {
@@ -12,10 +13,11 @@ export function reconcile(previous, ledger, result, now) {
     if (!item || typeof item.title !== 'string' || !item.title.trim() || typeof item.listingUrl !== 'string') throw new Error('Malformed source record');
     const listingUrl = canonicalListing(item.listingUrl);
     const levels = classifyRole(item.title, item.employmentType || '');
-    if (!levels.length) continue;
+    if (!eligibleJobLevels(item.title, item.employmentType || '').length) continue;
     if (item.company != null && typeof item.company !== 'string') throw new Error('Malformed company');
     if (item.postedAt != null && !isoDate(item.postedAt)) throw new Error('Malformed posting date');
     if (item.applyUrl != null && !safeUrl(item.applyUrl)) throw new Error('Unsafe application link');
+    if (!isRecentPosting(item.postedAt, Date.parse(now))) continue;
     const id = listingUrl;
     const old = previous.jobs.find(job => job.id === id);
     const firstSeenAt = nextLedger[id] || old?.firstSeenAt || now;
@@ -26,7 +28,7 @@ export function reconcile(previous, ledger, result, now) {
     if (jobs.has(id) && JSON.stringify({ ...jobs.get(id), firstSeenAt: null }) !== JSON.stringify({ ...job, firstSeenAt: null })) throw new Error('Conflicting duplicate source records');
     jobs.set(id, job);
   }
-  const feed = { ...emptyFeed(), lastSuccessfulRefreshAt: now, jobs: [...jobs.values()].sort((a, b) => b.firstSeenAt.localeCompare(a.firstSeenAt) || a.id.localeCompare(b.id)) };
+  const feed = { ...emptyFeed(), lastSuccessfulRefreshAt: now, jobs: [...jobs.values()].sort((a, b) => Date.parse(b.postedAt) - Date.parse(a.postedAt) || a.id.localeCompare(b.id)) };
   return { feed: validateFeed(feed), ledger: nextLedger };
 }
 

@@ -1,6 +1,7 @@
 import { load } from 'cheerio';
 import { canonicalListing, isoDate, safeUrl, SOURCE_URL } from '../shared/feed.mjs';
 import { classifyRole } from '../shared/roles.mjs';
+import { eligibleJobLevels } from '../shared/eligibility.mjs';
 import { createTransport } from './transport.mjs';
 
 export const SOURCE_UNAVAILABLE_REASON = 'Eight5 is currently unavailable. The last good feed has been preserved.';
@@ -77,10 +78,10 @@ export async function collectEight5({ request = createTransport() } = {}) {
     const items = [];
     stage = 'eligible listing details';
     for (const item of snapshot.items) {
-      if (!classifyRole(item.title, item.employmentType || '').length) continue;
+      if (!eligibleJobLevels(item.title, item.employmentType || '').length) continue;
       const details = parseDetailPage(await (await request(item.listingUrl)).text(), item.listingUrl, item.title);
       const enriched = { ...item, ...details };
-      if (classifyRole(enriched.title, enriched.employmentType || '').length) items.push(enriched);
+      if (eligibleJobLevels(enriched.title, enriched.employmentType || '').length) items.push(enriched);
     }
     stage = 'final snapshot verification';
     const final = await read(snapshot.total ? pageUrl(snapshot.total) : SOURCE_URL);

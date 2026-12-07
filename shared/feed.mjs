@@ -1,7 +1,7 @@
 import { classifyRole, ROLE_LABELS } from './roles.mjs';
 
 export const SOURCE = 'eight5';
-export const SOURCE_URL = 'https://eight5.lk/jobs?category=software_engineering';
+export const SOURCE_URL = 'https://eight5.lk/jobs?category=software_engineering&posted=week';
 export function isoDate(value) {
   return typeof value === 'string' && /^\d{4}-\d\d-\d\dT/.test(value) && Number.isFinite(Date.parse(value));
 }
