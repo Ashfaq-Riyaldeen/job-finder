@@ -35,7 +35,7 @@ test('renders unavailable source with no synthetic production fallback', async (
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 test('searches, filters mixed levels, excludes senior-only jobs, and uses safe source links', async ({ page }) => {
-  await mockFeed(page, [job('mixed', 'Software Engineer / Associate Software Engineer', ['associate', 'regular']), job('senior', 'Senior Software Engineer', ['senior']), job('multi', 'Software Engineer / Senior Software Engineer', ['regular', 'senior'])]);
+  await mockFeed(page, [job('mixed', 'Software Engineer / Associate Software Engineer', ['associate', 'regular']), job('senior', 'Senior Software Engineer', ['senior']), job('abbreviated', 'Sr. Full Stack Software Engineer', ['regular']), job('multi', 'Software Engineer / Senior Software Engineer', ['regular', 'senior'])]);
   await page.goto('/');
   await expect(page.locator('article')).toHaveCount(2);
   await expect(page.getByRole('button', { name: 'Senior', exact: true })).toHaveCount(0);
