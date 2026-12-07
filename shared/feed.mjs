@@ -1,3 +1,4 @@
+import { GROUPS, SOURCE_GROUPS, jobLevels } from './categories.mjs';
 import { classifyRole, ROLE_LABELS } from './roles.mjs';
 
 export const SOURCE = 'eight5';
@@ -15,7 +16,7 @@ export function canonicalListing(value) {
   return `${url.origin}${url.pathname.replace(/\/$/, '')}`;
 }
 export function emptyFeed() { return { schemaVersion: 1, source: SOURCE, lastSuccessfulRefreshAt: null, jobs: [] }; }
-export function validateFeed(feed) {
+function validateLegacyFeed(feed) {
   if (!feed || feed.schemaVersion !== 1 || feed.source !== SOURCE || !Array.isArray(feed.jobs)
     || !(feed.lastSuccessfulRefreshAt === null || isoDate(feed.lastSuccessfulRefreshAt))) throw new Error('Invalid job feed');
   const ids = new Set();
@@ -31,9 +32,26 @@ export function validateFeed(feed) {
   if (!feed.lastSuccessfulRefreshAt && feed.jobs.length) throw new Error('Jobs require a successful refresh');
   return feed;
 }
-export function validateStatus(status) {
+function validateLegacyStatus(status) {
   if (!status || status.schemaVersion !== 1 || status.source !== SOURCE || !isoDate(status.lastAttemptAt)
     || !['success', 'source-unavailable', 'failed', 'partial'].includes(status.outcome)
     || typeof status.message !== 'string') throw new Error('Invalid refresh status');
   return status;
+}
+
+export function validateFeed(feed) {
+ if(feed?.schemaVersion===1)return validateLegacyFeed(feed);
+ if(!feed||feed.schemaVersion!==2||feed.source!==SOURCE||!isoDate(feed.updatedAt)||!(feed.lastSuccessfulRefreshAt===null||isoDate(feed.lastSuccessfulRefreshAt))||!Array.isArray(feed.jobs))throw new Error('Invalid grouped feed');
+ const ids=new Set();
+ for(const job of feed.jobs){
+  if(!job||typeof job.title!=='string'||!job.title.trim()||typeof job.company!=='string'||!isoDate(job.firstSeenAt)||!isoDate(job.postedAt)||job.id!==canonicalListing(job.listingUrl)||ids.has(job.id)||!Array.isArray(job.groups)||!job.groups.length||job.groups.some(g=>!(g in GROUPS))||!Array.isArray(job.sourceCategories)||!job.sourceCategories.length||job.sourceCategories.some(c=>!(c in SOURCE_GROUPS))||JSON.stringify([...new Set(job.sourceCategories.map(c=>SOURCE_GROUPS[c]))].sort())!==JSON.stringify([...job.groups].sort())||!Array.isArray(job.levels)||!job.levels.length||JSON.stringify([...job.levels].sort())!==JSON.stringify(jobLevels(job).sort())||(job.applyUrl!=null&&!safeUrl(job.applyUrl))||['location','employmentType','seniority'].some(k=>job[k]!=null&&typeof job[k]!=='string'))throw new Error('Invalid grouped job');
+  ids.add(job.id);
+ }
+ return feed;
+}
+export function validateStatus(status){
+ if(status?.schemaVersion===1)return validateLegacyStatus(status);
+ if(!status||status.schemaVersion!==2||status.source!==SOURCE||!isoDate(status.lastAttemptAt)||!['success','partial','failed'].includes(status.outcome)||typeof status.message!=='string'||!status.categories)throw new Error('Invalid grouped status');
+ for(const key of Object.keys(SOURCE_GROUPS)){const c=status.categories[key];if(!c||!['success','partial','failed','not-attempted'].includes(c.outcome)||!isoDate(c.lastAttemptAt)||!(c.lastSuccessfulRefreshAt===null||isoDate(c.lastSuccessfulRefreshAt))||typeof c.message!=='string')throw new Error('Invalid category status');}
+ return status;
 }

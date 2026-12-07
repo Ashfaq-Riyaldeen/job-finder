@@ -1,11 +1,16 @@
 import { it, expect } from 'vitest';
-import { parseCategoryPage, parseDetailPage, collectEight5 } from '../collector/eight5.mjs';
+import { parseCategoryPage, parseDetailPage, collectEight5, collectAllEight5 } from '../collector/eight5.mjs';
 const base='https://eight5.lk/jobs/';
 const card=(id,title='Software Engineer',type='Full-time')=>`<article><div><a href="/jobs/${id}">${title}</a><div><span class="font-bold">Synthetic Company</span></div></div><span class="rounded-full">Colombo</span><span class="rounded-full">${type}</span><span class="rounded-full">Senior (3+ yrs)</span><p>Description mentioning Technical Lead</p></article>`;
 const page=(cards,total,more=false)=>`<h1>${total} active jobs found</h1>${cards}${more?'<button>Load more </button>':''}`;
 const detail=(id,title='Software Engineer',extra={})=>`<script type="application/ld+json">${JSON.stringify({'@type':'JobPosting',url:base+id,title,datePosted:'2026-12-07T01:00:00.000Z',employmentType:'FULL_TIME',description:'Not published',...extra})}</script><a href="https://example.com/apply">Apply on source</a>`;
+it('shares detail requests across source categories',async()=>{
+ let details=0;
+ const request=async input=>{const url=new URL(input);if(url.pathname==='/jobs/shared'){details++;return new Response(detail('shared','Cloud Engineer'));}const category=url.searchParams.get('category');return new Response(['cloud','devops'].includes(category)?page(card('shared','Cloud Engineer').replace('Senior (3+ yrs)','Mid (3+ yrs)'),1):page('',0));};
+ const result=await collectAllEight5({request});expect(details).toBe(1);expect(Object.values(result.categories).every(c=>c.complete)).toBe(true);
+});
 it('parses minimal listing metadata without descriptions',()=>{
-  expect(parseCategoryPage(page(card('one'),1)).items[0]).toEqual({title:'Software Engineer',company:'Synthetic Company',listingUrl:base+'one',location:'Colombo',employmentType:'Full-time'});
+  expect(parseCategoryPage(page(card('one'),1)).items[0]).toEqual({title:'Software Engineer',company:'Synthetic Company',listingUrl:base+'one',location:'Colombo',employmentType:'Full-time',seniority:'Senior (3+ yrs)'});
   expect(parseCategoryPage(page('',0))).toMatchObject({total:0,items:[],hasMore:false});
 });
 it('rejects inconsistent, duplicated or changed category structures',()=>{

@@ -1,7 +1,8 @@
+import { reconcileGroups } from './grouped-pipeline.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { collectEight5, SOURCE_UNAVAILABLE_REASON } from './eight5.mjs';
+import { collectAllEight5, SOURCE_UNAVAILABLE_REASON } from './eight5.mjs';
 import { reconcile } from './pipeline.mjs';
 import { emptyFeed } from '../shared/feed.mjs';
 
@@ -10,7 +11,7 @@ async function readJson(file, initial) {
   catch (error) { if (error.code === 'ENOENT') return initial; throw error; }
 }
 const encode = value => JSON.stringify(value, null, 2) + '\n';
-export async function refresh({ directory, collect = collectEight5, now }) {
+export async function refresh({ directory, collect = collectAllEight5, now }) {
   await mkdir(directory, { recursive: true });
   const file = name => resolve(directory, name);
   let outcome = 'failed';
@@ -20,7 +21,12 @@ export async function refresh({ directory, collect = collectEight5, now }) {
     const ledger = await readJson(file('seen.json'), {});
     const result = await collect();
     now ??= new Date().toISOString();
-    if (result?.outcome === 'source-unavailable') {
+    if(result?.categories){
+      const priorStatus=await readJson(file('status.json'),{});
+      const next=reconcileGroups(previous,ledger,result.categories,now,priorStatus);
+      if(next.writeFeed){await writeFile(file('jobs.json'),encode(next.feed));await writeFile(file('seen.json'),encode(next.ledger));}
+      await writeFile(file('status.json'),encode(next.status));return next.status;
+    } else if (result?.outcome === 'source-unavailable') {
       outcome = 'source-unavailable'; message = SOURCE_UNAVAILABLE_REASON;
       // Initial empty data is a real unavailable state, never a fixture.
       try { await readFile(file('jobs.json')); } catch (error) { if (error.code !== 'ENOENT') throw error; await writeFile(file('jobs.json'), encode(emptyFeed())); }

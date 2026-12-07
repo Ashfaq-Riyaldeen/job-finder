@@ -1,6 +1,28 @@
 ﻿import { test, expect } from '@playwright/test';
 
 const now = new Date().toISOString();
+import { reconcileGroups } from '../collector/grouped-pipeline.mjs';
+import { SOURCE_GROUPS } from '../shared/categories.mjs';
+import { emptyFeed } from '../shared/feed.mjs';
+test('groups related roles, deduplicates cross-listed jobs, and shows source-specific failures',async({page})=>{
+ const results: Record<string, any>=Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+ results.fullstack.items=[job('full','Full Stack Developer',['regular'])];
+ results.devops.items=[job('cross','DevSecOps Engineer',['regular'])];
+ results.security.items=[job('cross','DevSecOps Engineer',['regular'])];
+ results.data_science.items=[job('data','Junior Data Analyst',['junior'])];
+ const first=reconcileGroups(emptyFeed(),{},results,now);
+ const partial=reconcileGroups(first.feed,first.ledger,{...results,cloud:{complete:false}},now,first.status);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'c'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:partial.feed}));
+ await page.route('**/data/*/status.json?*',r=>r.fulfill({json:partial.status}));
+ await page.goto('/');await expect(page.locator('article')).toHaveCount(3);
+ await page.getByRole('button',{name:/^DevOps & Cloud/}).click();await expect(page.locator('article')).toHaveCount(1);
+ await expect(page.getByText('cloud: partial',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:/^Security \(/}).click();await expect(page.locator('article')).toHaveCount(1);
+ await page.getByRole('button',{name:/^ML, AI & Data Science/}).click();await expect(page.getByRole('heading',{name:'Junior Data Analyst'})).toBeVisible();
+ await page.getByRole('button',{name:'All categories',exact:true}).click();await expect(page.locator('article')).toHaveCount(3);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
 test('shows View post for every card and Apply only when a safe source link exists',async({page})=>{
   await mockFeed(page,[job('view-only','Software Engineer',['regular']),{...job('apply-link','Associate Software Engineer',['associate']),applyUrl:'https://example.com/apply'}]);
   await page.goto('/');
