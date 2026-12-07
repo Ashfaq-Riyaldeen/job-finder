@@ -1,7 +1,51 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "source": "eight5",
-  "lastAttemptAt": "2026-12-07T11:50:17.963Z",
+  "lastAttemptAt": "2026-12-07T13:24:23.071Z",
   "outcome": "success",
-  "message": "Complete source refresh published."
+  "message": "All categories refreshed.",
+  "categories": {
+    "software_engineering": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
+      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "message": "Complete refresh."
+    },
+    "fullstack": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
+      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "message": "Complete refresh."
+    },
+    "devops": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
+      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "message": "Complete refresh."
+    },
+    "cloud": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
+      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "message": "Complete refresh."
+    },
+    "ml_ai": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
+      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "message": "Complete refresh."
+    },
+    "data_science": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
+      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "message": "Complete refresh."
+    },
+    "security": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
+      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "message": "Complete refresh."
+    }
+  }
 }
