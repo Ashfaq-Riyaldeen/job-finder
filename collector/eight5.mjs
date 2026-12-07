@@ -2,6 +2,7 @@ import { load } from 'cheerio';
 import { canonicalListing, isoDate, safeUrl, SOURCE_URL } from '../shared/feed.mjs';
 import { classifyRole } from '../shared/roles.mjs';
 import { eligibleJobLevels } from '../shared/eligibility.mjs';
+import { categoryLevels, categoryUrl, SOURCE_GROUPS } from '../shared/categories.mjs';
 import { createTransport } from './transport.mjs';
 
 export const SOURCE_UNAVAILABLE_REASON = 'Eight5 is currently unavailable. The last good feed has been preserved.';
@@ -28,6 +29,8 @@ export function parseCategoryPage(html) {
     const item = { title, company, listingUrl: canonicalListing(new URL(link.attr('href'), SOURCE_URL).href) };
     if (employmentType) item.employmentType = employmentType;
     if (locations.length) item.location = locations.join(' · ');
+    const seniority = badges.find(value => /^(?:entry|junior|mid|senior|lead|manager|director|executive)(?:\s|\(|$)/i.test(value));
+    if (seniority) item.seniority = seniority;
     items.push(item);
   });
   if (new Set(items.map(item => item.listingUrl)).size !== items.length || items.length > total) throw new Error('Inconsistent listing count');
@@ -65,32 +68,46 @@ export function parseDetailPage(html, listingUrl, expectedTitle) {
   return result;
 }
 
-export async function collectEight5({ request = createTransport() } = {}) {
+export async function collectEight5({ request = createTransport(), category } = {}) {
+  const sourceUrl = category ? categoryUrl(category) : SOURCE_URL;
+  const levels = item => category ? categoryLevels(item.title,item.employmentType||'',SOURCE_GROUPS[category],item.seniority||'') : eligibleJobLevels(item.title,item.employmentType||'');
   let stage = 'category enumeration';
   try {
     const read = async url => parseCategoryPage(await (await request(url)).text());
-    const first = await read(SOURCE_URL);
+    const first = await read(sourceUrl);
     let snapshot = first;
     const pageSize = first.items.length;
-    const pageUrl = total => `${SOURCE_URL}&page=${Math.max(1, Math.ceil(total / pageSize))}`;
+    const pageUrl = total => `${sourceUrl}&page=${Math.max(1, Math.ceil(total / pageSize))}`;
     if (first.hasMore || first.items.length !== first.total) snapshot = await read(pageUrl(first.total));
     if (snapshot.hasMore || snapshot.items.length !== snapshot.total) return { outcome: 'partial', complete: false, items: [] };
     const items = [];
     stage = 'eligible listing details';
     for (const item of snapshot.items) {
-      if (!eligibleJobLevels(item.title, item.employmentType || '').length) continue;
+      if (!levels(item).length) continue;
       const details = parseDetailPage(await (await request(item.listingUrl)).text(), item.listingUrl, item.title);
       const enriched = { ...item, ...details };
-      if (eligibleJobLevels(enriched.title, enriched.employmentType || '').length) items.push(enriched);
+      if (levels(enriched).length) items.push(enriched);
     }
     stage = 'final snapshot verification';
-    const final = await read(snapshot.total ? pageUrl(snapshot.total) : SOURCE_URL);
+    const final = await read(snapshot.total ? pageUrl(snapshot.total) : sourceUrl);
     if (final.hasMore || final.total !== snapshot.total || final.items.length !== snapshot.items.length
       || JSON.stringify(final.items) !== JSON.stringify(snapshot.items)) return { outcome: 'partial', complete: false, items: [] };
-    return { outcome: 'success', complete: true, items };
+    return { outcome: 'success', complete: true, items, observations: snapshot.items };
   } catch {
     // Fixed diagnostic stages never contain response text, contact data or secrets.
     console.error(`Eight5 collection incomplete at ${stage}`);
     return { outcome: 'partial', complete: false, items: [] };
   }
+}
+
+export async function collectAllEight5({ request = createTransport() } = {}) {
+ const details=new Map();
+ const cached=async url=>{
+  if(new URL(url).pathname==='/jobs') return request(url);
+  if(!details.has(url)) details.set(url,await(await request(url)).text());
+  return new Response(details.get(url),{headers:{'Content-Type':'text/html'}});
+ };
+ const categories={};
+ for(const category of Object.keys(SOURCE_GROUPS)) categories[category]=await collectEight5({request:cached,category});
+ return {categories};
 }
