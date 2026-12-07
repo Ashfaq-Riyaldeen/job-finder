@@ -1,16 +1,16 @@
 import { setTimeout as delay } from 'node:timers/promises';
 
-// Not used until a permitted Eight5 method is documented and implemented.
+// Owner-authorized public HTML only; no API or downstream requests.
 export function createTransport({ fetchImpl = fetch, wait = delay, clock = Date.now } = {}) {
   const started = clock();
   let requests = 0;
   let lastStarted = -Infinity;
   return async function request(input) {
     const url = new URL(input);
-    if (url.origin !== 'https://eight5.lk' || /^\/api(?:\/|$)/i.test(url.pathname) || /%|\\/.test(url.pathname) || url.username || url.password) throw new Error('Unapproved request target');
+    if (url.origin !== 'https://eight5.lk' || !/^\/jobs(?:\/[a-zA-Z0-9-]+)?\/?$/.test(url.pathname) || /%|\\/.test(url.pathname) || url.username || url.password) throw new Error('Unapproved request target');
     for (let attempt = 0; attempt <= 2; attempt++) {
       const pause = Math.max(0, 2000 - (clock() - lastStarted));
-      if (++requests > 100 || clock() + pause - started >= 8 * 60000) throw new Error('Collection budget exhausted');
+      if (++requests > 200 || clock() + pause - started >= 8 * 60000) throw new Error('Collection budget exhausted');
       await wait(pause);
       lastStarted = clock();
       let response;
