@@ -88,7 +88,7 @@ export async function collectItpro({ request = createSourceTransport('itpro'), n
         if (item.sriLankaEligible && groupsFor(item, allowed).length && isRecentPosting(item.postedAt, now) && (!item.closesOn || item.closesOn >= postingDate(new Date(now).toISOString()))) items.push(item);
       }
       streams[key] = { outcome: 'success', complete: true, items, observations };
-    } catch { streams[key] = { outcome: 'partial', complete: false, items: [] }; }
+    } catch (error) { streams[key] = { outcome: 'partial', complete: false, items: [], ...(error.code === 'SOURCE_CHALLENGE' ? { reason: 'security-challenge' } : {}) }; }
   }
   return streams;
 }

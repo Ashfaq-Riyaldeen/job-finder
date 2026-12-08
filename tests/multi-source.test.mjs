@@ -85,3 +85,7 @@ it('allows retention-only publishing on total failure but rejects additions or e
  expect(()=>assertMultiPublication(a.feed,a.ledger,a.status,altered,b.ledger,b.status)).toThrow(/retention/);
  const removed={...b.feed,jobs:[]};expect(()=>assertMultiPublication(a.feed,a.ledger,a.status,removed,b.ledger,b.status)).toThrow(/retention/);
 });
+it('publishes a clear source-unavailable reason while healthy providers continue',()=>{
+ const results=all();results['itpro/software-engineering']={complete:false,outcome:'partial',reason:'security-challenge',items:[]};results['eight5/software_engineering']=good([item('healthy')]);
+ const next=reconcileSources(emptyFeed(),{},results,now);expect(next.feed.jobs).toHaveLength(1);expect(next.status.streams['itpro/software-engineering'].message).toContain('HTTP 403');expect(next.status.outcome).toBe('partial');
+});
