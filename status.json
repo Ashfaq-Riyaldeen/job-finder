@@ -1,51 +1,102 @@
 {
-  "schemaVersion": 2,
-  "source": "eight5",
-  "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-  "outcome": "success",
-  "message": "All categories refreshed.",
-  "categories": {
-    "software_engineering": {
+  "schemaVersion": 3,
+  "source": "multiple",
+  "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+  "outcome": "partial",
+  "message": "Some sources refreshed. Previous eligible results retained for others.",
+  "streams": {
+    "eight5/software_engineering": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
       "message": "Complete refresh."
     },
-    "fullstack": {
+    "eight5/fullstack": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
       "message": "Complete refresh."
     },
-    "devops": {
+    "eight5/devops": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
       "message": "Complete refresh."
     },
-    "cloud": {
+    "eight5/cloud": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
       "message": "Complete refresh."
     },
-    "ml_ai": {
+    "eight5/ml_ai": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
       "message": "Complete refresh."
     },
-    "data_science": {
+    "eight5/data_science": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
       "message": "Complete refresh."
     },
-    "security": {
+    "eight5/security": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-07T13:24:23.071Z",
-      "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
       "message": "Complete refresh."
+    },
+    "itpro/software-engineering": {
+      "outcome": "partial",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": null,
+      "message": "Previous eligible results retained; expired records removed."
+    },
+    "itpro/web-development": {
+      "outcome": "partial",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": null,
+      "message": "Previous eligible results retained; expired records removed."
+    },
+    "itpro/information-technology": {
+      "outcome": "partial",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": null,
+      "message": "Previous eligible results retained; expired records removed."
+    },
+    "itpro/devops-cloud": {
+      "outcome": "partial",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": null,
+      "message": "Previous eligible results retained; expired records removed."
+    },
+    "itpro/ai-and-data": {
+      "outcome": "partial",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": null,
+      "message": "Previous eligible results retained; expired records removed."
+    },
+    "topjobs/software": {
+      "outcome": "success",
+      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "message": "Complete refresh."
+    }
+  },
+  "providers": {
+    "eight5": {
+      "active": true
+    },
+    "itpro": {
+      "active": true
+    },
+    "topjobs": {
+      "active": true
+    },
+    "rooster": {
+      "active": false,
+      "message": "Pending: a reliable publication date and timezone have not been verified."
     }
   }
 }
