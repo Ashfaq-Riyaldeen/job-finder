@@ -1,6 +1,22 @@
 ﻿import { test, expect } from '@playwright/test';
 
 const now = new Date().toISOString();
+test('filters individual dates and combines date, category and role controls',async({page})=>{
+ await page.clock.install({time:new Date('2026-12-07T10:00:00Z')});
+ const results:Record<string,any>=Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+ results.devops.items=[{...job('today-cloud','Junior Cloud Engineer',['junior']),postedAt:'2026-12-07T02:00:00Z'},{...job('old-cloud','Associate Cloud Engineer',['associate']),postedAt:'2026-12-01T02:00:00Z'}];
+ const result=reconcileGroups(emptyFeed(),{},results,'2026-12-07T10:00:00Z');
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'e'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:result.feed}));
+ await page.route('**/data/*/status.json?*',r=>r.fulfill({json:result.status}));
+ await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
+ await page.getByRole('combobox',{name:'Posted date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
+ await expect(page.getByRole('heading',{name:'Associate Cloud Engineer'})).toBeVisible();
+ await page.getByRole('combobox',{name:'Posted date'}).selectOption('all');
+ await page.getByRole('button',{name:'Junior',exact:true}).click();await expect(page.locator('article')).toHaveCount(1);
+ await expect(page.getByRole('heading',{name:'Junior Cloud Engineer'})).toBeVisible();
+ await page.getByRole('combobox',{name:'Posted date'}).selectOption('1');await expect(page.locator('article')).toHaveCount(0);
+});
 test('shows unavailable source rather than successful empty results when every category fails',async({page})=>{
  const failed=reconcileGroups(emptyFeed(),{},{},now);
  await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'d'.repeat(40)}}}));
@@ -44,7 +60,7 @@ test('shows View post for every card and Apply only when a safe source link exis
 });
 test('expires older calendar postings at Sri Lankan midnight without fetching new data', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-12-07T18:29:30Z') });
-  await mockFeed(page, [{ ...job('boundary', 'Software Engineer', ['regular']), postedAt: '2026-12-06T10:00:00Z' }]);
+  await mockFeed(page, [{ ...job('boundary', 'Software Engineer', ['regular']), postedAt: '2026-12-01T10:00:00Z' }]);
   await page.goto('/');
   await expect(page.locator('article')).toHaveCount(1);
   await page.clock.fastForward(31000);
@@ -71,7 +87,7 @@ test('searches, filters mixed levels, excludes senior-only jobs, and uses safe s
   await expect(page.locator('article')).toHaveCount(2);
   await expect(page.getByRole('button', { name: 'Senior', exact: true })).toHaveCount(0);
   await expect(page.getByText('Newly found', { exact: true })).toHaveCount(2);
-  await expect(page.getByText(/^Posted /)).toHaveCount(2);
+  await expect(page.locator('article').getByText(/^Posted /)).toHaveCount(2);
   await page.getByRole('button', { name: 'Associate', exact: true }).click();
   await expect(page.locator('article')).toHaveCount(1);
   await expect(page.getByRole('link', { name: 'View post' })).toHaveAttribute('href', 'https://eight5.lk/jobs/mixed');
@@ -86,7 +102,7 @@ test('shows stale data, posting dates, original apply link, and failed refresh',
   await page.goto('/');
   await expect(page.getByText(/Stale data/)).toBeVisible();
   await expect(page.getByText(/Showing the last good feed/)).toBeVisible();
-  await expect(page.getByText(/^Posted /)).toHaveCount(0);
+  await expect(page.locator('article').getByText(/^Posted /)).toHaveCount(0);
   await expect(page.getByText('Newly found', { exact: true })).toHaveCount(0);
   await expect(page.locator('article')).toHaveCount(0);
 });
