@@ -2,7 +2,7 @@ export const GROUPS = { engineering: 'Software Engineering & Full Stack', devops
 export const SOURCE_GROUPS = { software_engineering: 'engineering', fullstack: 'engineering', devops: 'devops_cloud', cloud: 'devops_cloud', ml_ai: 'ai_data', data_science: 'ai_data', security: 'security' };
 export const categoryUrl = category => `https://eight5.lk/jobs?category=${category}&posted=week`;
 const families = {
- engineering: /\b(?:software\s+engineers?|full[ -]?stack(?:\s+software)?\s+(?:developers?|engineers?)|(?:front[ -]?end|back[ -]?end|mobile|application)(?:\s+software)?\s+(?:developers?|engineers?))\b/i,
+ engineering: /\b(?:software\s+(?:engineers?|developers?)|web\s+developers?|full[ -]?stack(?:\s+software)?\s+(?:developers?|engineers?)|(?:front[ -]?end|back[ -]?end|mobile|application)(?:\s+software)?\s+(?:developers?|engineers?))\b/i,
  devops_cloud: /\b(?:devops|devsecops|sre|site reliability|platform|infrastructure|systems?|network|cloud|azure|aws|gcp|kubernetes)\b/i,
  ai_data: /\b(?:ai|ml|machine learning|genai|generative ai|data|analytics|business intelligence|bi|power bi)\b/i,
  security: /\b(?:cyber[ -]?security|security|soc|devsecops|appsec)\b/i,

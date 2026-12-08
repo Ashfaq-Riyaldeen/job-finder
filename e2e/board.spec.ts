@@ -1,6 +1,22 @@
 ﻿import { test, expect } from '@playwright/test';
 
 const now = new Date().toISOString();
+test('filters individual dates and combines date, category and role controls',async({page})=>{
+ await page.clock.install({time:new Date('2026-12-07T10:00:00Z')});
+ const results:Record<string,any>=Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+ results.devops.items=[{...job('today-cloud','Junior Cloud Engineer',['junior']),postedAt:'2026-12-07T02:00:00Z'},{...job('old-cloud','Associate Cloud Engineer',['associate']),postedAt:'2026-12-01T02:00:00Z'}];
+ const result=reconcileGroups(emptyFeed(),{},results,'2026-12-07T10:00:00Z');
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'e'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:result.feed}));
+ await page.route('**/data/*/status.json?*',r=>r.fulfill({json:result.status}));
+ await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
+ await expect(page.getByRole('heading',{name:'Associate Cloud Engineer'})).toBeVisible();
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('all');
+ await page.getByRole('button',{name:'Junior',exact:true}).click();await expect(page.locator('article')).toHaveCount(1);
+ await expect(page.getByRole('heading',{name:'Junior Cloud Engineer'})).toBeVisible();
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('1');await expect(page.locator('article')).toHaveCount(0);
+});
 test('shows unavailable source rather than successful empty results when every category fails',async({page})=>{
  const failed=reconcileGroups(emptyFeed(),{},{},now);
  await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'d'.repeat(40)}}}));
@@ -13,6 +29,26 @@ test('shows unavailable source rather than successful empty results when every c
 import { reconcileGroups } from '../collector/grouped-pipeline.mjs';
 import { SOURCE_GROUPS } from '../shared/categories.mjs';
 import { emptyFeed } from '../shared/feed.mjs';
+import { reconcileSources } from '../collector/multi-pipeline.mjs';
+import { STREAMS } from '../shared/sources.mjs';
+test('renders multi-source date-only listings, pending providers, and filters seven dates',async({page})=>{
+ const stamp='2026-12-08T06:30:00Z';await page.clock.install({time:new Date(stamp)});
+ const results:Record<string,any>=Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+ results['itpro/web-development'].items=[{title:'Web Developer',company:'Synthetic',listingUrl:'https://itpro.lk/job/42/synthetic/',postedOn:'2026-12-02'}];
+ results['topjobs/software'].items=[{title:'Junior Cloud Engineer',company:'Synthetic',listingUrl:'https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=00099',postedOn:'2026-12-08'}];
+ const next=reconcileSources(emptyFeed(),{},results,stamp);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'f'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:next.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:next.status}));
+ await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
+ await expect(page.locator('article').getByText(/^Opened (?:8 Dec 2026|Dec 8, 2026)$/)).toBeVisible();
+ const card=page.locator('article').filter({has:page.getByRole('heading',{name:'Web Developer',exact:true})});
+ await expect(card.getByText(/^Posted (?:2 Dec 2026|Dec 2, 2026)$/)).toBeVisible();await expect(card.getByText('ITPro',{exact:true})).toBeVisible();
+ await page.getByText('Source refresh details',{exact:false}).click();await expect(page.getByText('Rooster: pending',{exact:true})).toBeVisible();
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('all');await page.getByRole('button',{name:'Junior',exact:true}).click();
+ await expect(page.locator('article')).toHaveCount(1);await expect(page.getByRole('heading',{name:'Junior Cloud Engineer'})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
 test('groups related roles, deduplicates cross-listed jobs, and shows source-specific failures',async({page})=>{
  const results: Record<string, any>=Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
  results.fullstack.items=[job('full','Full Stack Developer',['regular'])];
@@ -44,7 +80,7 @@ test('shows View post for every card and Apply only when a safe source link exis
 });
 test('expires older calendar postings at Sri Lankan midnight without fetching new data', async ({ page }) => {
   await page.clock.install({ time: new Date('2026-12-07T18:29:30Z') });
-  await mockFeed(page, [{ ...job('boundary', 'Software Engineer', ['regular']), postedAt: '2026-12-06T10:00:00Z' }]);
+  await mockFeed(page, [{ ...job('boundary', 'Software Engineer', ['regular']), postedAt: '2026-12-01T10:00:00Z' }]);
   await page.goto('/');
   await expect(page.locator('article')).toHaveCount(1);
   await page.clock.fastForward(31000);
@@ -71,7 +107,7 @@ test('searches, filters mixed levels, excludes senior-only jobs, and uses safe s
   await expect(page.locator('article')).toHaveCount(2);
   await expect(page.getByRole('button', { name: 'Senior', exact: true })).toHaveCount(0);
   await expect(page.getByText('Newly found', { exact: true })).toHaveCount(2);
-  await expect(page.getByText(/^Posted /)).toHaveCount(2);
+  await expect(page.locator('article').getByText(/^Posted /)).toHaveCount(2);
   await page.getByRole('button', { name: 'Associate', exact: true }).click();
   await expect(page.locator('article')).toHaveCount(1);
   await expect(page.getByRole('link', { name: 'View post' })).toHaveAttribute('href', 'https://eight5.lk/jobs/mixed');
@@ -86,7 +122,7 @@ test('shows stale data, posting dates, original apply link, and failed refresh',
   await page.goto('/');
   await expect(page.getByText(/Stale data/)).toBeVisible();
   await expect(page.getByText(/Showing the last good feed/)).toBeVisible();
-  await expect(page.getByText(/^Posted /)).toHaveCount(0);
+  await expect(page.locator('article').getByText(/^Posted /)).toHaveCount(0);
   await expect(page.getByText('Newly found', { exact: true })).toHaveCount(0);
   await expect(page.locator('article')).toHaveCount(0);
 });
