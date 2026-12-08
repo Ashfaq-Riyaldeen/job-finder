@@ -1,86 +1,86 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+  "lastAttemptAt": "2026-12-08T10:40:11.964Z",
   "outcome": "partial",
   "message": "Some sources refreshed. Previous eligible results retained for others.",
   "streams": {
     "eight5/software_engineering": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     },
     "eight5/fullstack": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     },
     "eight5/devops": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     },
     "eight5/cloud": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     },
     "eight5/ml_ai": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     },
     "eight5/data_science": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     },
     "eight5/security": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     },
     "itpro/software-engineering": {
       "outcome": "partial",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
       "lastSuccessfulRefreshAt": null,
-      "message": "Previous eligible results retained; expired records removed."
+      "message": "Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained."
     },
     "itpro/web-development": {
       "outcome": "partial",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
       "lastSuccessfulRefreshAt": null,
-      "message": "Previous eligible results retained; expired records removed."
+      "message": "Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained."
     },
     "itpro/information-technology": {
       "outcome": "partial",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
       "lastSuccessfulRefreshAt": null,
-      "message": "Previous eligible results retained; expired records removed."
+      "message": "Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained."
     },
     "itpro/devops-cloud": {
       "outcome": "partial",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
       "lastSuccessfulRefreshAt": null,
-      "message": "Previous eligible results retained; expired records removed."
+      "message": "Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained."
     },
     "itpro/ai-and-data": {
       "outcome": "partial",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
       "lastSuccessfulRefreshAt": null,
-      "message": "Previous eligible results retained; expired records removed."
+      "message": "Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained."
     },
     "topjobs/software": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-08T10:11:50.965Z",
-      "lastSuccessfulRefreshAt": "2026-12-08T10:11:50.965Z",
+      "lastAttemptAt": "2026-12-08T10:40:11.964Z",
+      "lastSuccessfulRefreshAt": "2026-12-08T10:40:11.964Z",
       "message": "Complete refresh."
     }
   },

@@ -1,9 +1,47 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-08T10:11:50.965Z",
+  "updatedAt": "2026-12-08T10:40:11.964Z",
   "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/86175aa3-602c-42c4-8801-ec3db3ce865b",
+      "title": "Associate Software Engineer (MERN Stack & AI)",
+      "company": "ZinCaT Technology",
+      "firstSeenAt": "2026-12-08T10:40:11.964Z",
+      "postedOn": "2026-12-08",
+      "postedAt": "2026-12-08T09:56:31.000Z",
+      "location": " · Colombo District, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496898947",
+      "id": "eight5:86175aa3-602c-42c4-8801-ec3db3ce865b",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/86175aa3-602c-42c4-8801-ec3db3ce865b",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Associate Software Engineer (MERN Stack & AI)",
+          "company": "ZinCaT Technology",
+          "firstSeenAt": "2026-12-08T10:40:11.964Z",
+          "postedOn": "2026-12-08",
+          "postedAt": "2026-12-08T09:56:31.000Z",
+          "location": " · Colombo District, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4496898947"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/d7afc96c-2526-49ec-919b-9e6598c377e4",
@@ -157,7 +195,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=14&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=8&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Software Engineer / Associate Software Engineer",
       "company": "Afisol (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -173,7 +211,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=14&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=8&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -187,7 +225,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=7&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Software Engineer",
       "company": "Aexis Medical Lanka (PVT) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -203,7 +241,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=7&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -596,7 +634,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=22&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Information Security Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -612,7 +650,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=22&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -736,7 +774,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "System Engineer - Uga Resorts (1)",
       "company": "Uga Resorts",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -752,7 +790,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1361,7 +1399,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=35&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=29&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Full-Stack Software Developer",
       "company": "eHathcare Solutions Pvt Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -1393,7 +1431,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=35&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=29&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1738,7 +1776,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001578545&ac=DEFZZZ&ec=DEFZZZ&rid=51&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001578545&ac=DEFZZZ&ec=DEFZZZ&rid=45&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Software Engineer",
       "company": "Shimon Softhouse (Pvt) Ltd",
       "firstSeenAt": "2026-12-07T10:56:44.299Z",
@@ -1769,7 +1807,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001578545&ac=DEFZZZ&ec=DEFZZZ&rid=51&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001578545&ac=DEFZZZ&ec=DEFZZZ&rid=45&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
