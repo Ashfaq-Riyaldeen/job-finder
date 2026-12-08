@@ -1,4 +1,4 @@
-import { validateFeed } from '../shared/feed.mjs';
+import { validateFeed, isoDate } from '../shared/feed.mjs';
 import { validateRecord, validateMultiFeed, validateMultiStatus, validateLedger, makeJob, recordGroups } from '../shared/feed-v3.mjs';
 import { STREAMS, PROVIDERS, recordKey, resolvedKey, cleanListing, groupsFor } from '../shared/sources.mjs';
 import { postingDate, isRecentPosting } from '../shared/eligibility.mjs';
@@ -28,7 +28,11 @@ export function reconcileSources(previous, previousLedger, results, now, priorSt
     if (success) try {
       for (const item of result.items) {
         if (!isRecentPosting(item.postedAt || item.postedOn,Date.parse(now)) || item.sriLankaEligible === false) continue;
-        const id = recordKey(item), record = normalize(item,key,entries[id]?.firstSeenAt || byId.get(id)?.firstSeenAt || now);
+        const id = recordKey(item);
+        // A fresh, dated record can establish retention for an ID that existed only in the old ledger.
+        const legacySeen = previousLedger.schemaVersion !== 3 ? previousLedger[item.listingUrl] : undefined;
+        const verifiedLegacySeen = isoDate(legacySeen) && Date.parse(legacySeen) <= Date.parse(now) ? legacySeen : undefined;
+        const record = normalize(item,key,entries[id]?.firstSeenAt || byId.get(id)?.firstSeenAt || verifiedLegacySeen || now);
         if (!recordGroups(record).length) continue;
         validateRecord(record,now);
         if (identities.has(id) && identities.get(id) !== JSON.stringify(record)) throw new Error('Conflicting source records');
