@@ -29,6 +29,25 @@ test('shows unavailable source rather than successful empty results when every c
 import { reconcileGroups } from '../collector/grouped-pipeline.mjs';
 import { SOURCE_GROUPS } from '../shared/categories.mjs';
 import { emptyFeed } from '../shared/feed.mjs';
+import { reconcileSources } from '../collector/multi-pipeline.mjs';
+import { STREAMS } from '../shared/sources.mjs';
+test('renders multi-source date-only listings, pending providers, and filters seven dates',async({page})=>{
+ const stamp='2026-12-08T06:30:00Z';await page.clock.install({time:new Date(stamp)});
+ const results:Record<string,any>=Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+ results['itpro/web-development'].items=[{title:'Web Developer',company:'Synthetic',listingUrl:'https://itpro.lk/job/42/synthetic/',postedOn:'2026-12-02'}];
+ results['topjobs/software'].items=[{title:'Junior Cloud Engineer',company:'Synthetic',listingUrl:'https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=00099',postedOn:'2026-12-08'}];
+ const next=reconcileSources(emptyFeed(),{},results,stamp);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'f'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:next.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:next.status}));
+ await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
+ const card=page.locator('article').filter({has:page.getByRole('heading',{name:'Web Developer',exact:true})});
+ await expect(card.getByText(/^Posted (?:2 Dec 2026|Dec 2, 2026)$/)).toBeVisible();await expect(card.getByText('ITPro',{exact:true})).toBeVisible();
+ await page.getByText('Source refresh details',{exact:false}).click();await expect(page.getByText('Rooster: pending',{exact:true})).toBeVisible();
+ await page.getByRole('combobox',{name:'Posted date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
+ await page.getByRole('combobox',{name:'Posted date'}).selectOption('all');await page.getByRole('button',{name:'Junior',exact:true}).click();
+ await expect(page.locator('article')).toHaveCount(1);await expect(page.getByRole('heading',{name:'Junior Cloud Engineer'})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
 test('groups related roles, deduplicates cross-listed jobs, and shows source-specific failures',async({page})=>{
  const results: Record<string, any>=Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
  results.fullstack.items=[job('full','Full Stack Developer',['regular'])];

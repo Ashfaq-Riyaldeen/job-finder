@@ -1,5 +1,6 @@
 import { GROUPS, SOURCE_GROUPS, jobLevels } from './categories.mjs';
 import { classifyRole, ROLE_LABELS } from './roles.mjs';
+import { validateMultiFeed, validateMultiStatus } from './feed-v3.mjs';
 
 export const SOURCE = 'eight5';
 export const SOURCE_URL = 'https://eight5.lk/jobs?category=software_engineering&posted=week';
@@ -40,6 +41,7 @@ function validateLegacyStatus(status) {
 }
 
 export function validateFeed(feed) {
+ if(feed?.schemaVersion===3)return validateMultiFeed(feed);
  if(feed?.schemaVersion===1)return validateLegacyFeed(feed);
  if(!feed||feed.schemaVersion!==2||feed.source!==SOURCE||!isoDate(feed.updatedAt)||!(feed.lastSuccessfulRefreshAt===null||isoDate(feed.lastSuccessfulRefreshAt))||!Array.isArray(feed.jobs))throw new Error('Invalid grouped feed');
  const ids=new Set();
@@ -50,6 +52,7 @@ export function validateFeed(feed) {
  return feed;
 }
 export function validateStatus(status){
+ if(status?.schemaVersion===3)return validateMultiStatus(status);
  if(status?.schemaVersion===1)return validateLegacyStatus(status);
  if(!status||status.schemaVersion!==2||status.source!==SOURCE||!isoDate(status.lastAttemptAt)||!['success','partial','failed'].includes(status.outcome)||typeof status.message!=='string'||!status.categories)throw new Error('Invalid grouped status');
  for(const key of Object.keys(SOURCE_GROUPS)){const c=status.categories[key];if(!c||!['success','partial','failed','not-attempted'].includes(c.outcome)||!isoDate(c.lastAttemptAt)||!(c.lastSuccessfulRefreshAt===null||isoDate(c.lastSuccessfulRefreshAt))||typeof c.message!=='string')throw new Error('Invalid category status');}

@@ -2,16 +2,18 @@ import { reconcileGroups } from './grouped-pipeline.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { collectAllEight5, SOURCE_UNAVAILABLE_REASON } from './eight5.mjs';
+import { SOURCE_UNAVAILABLE_REASON } from './eight5.mjs';
 import { reconcile } from './pipeline.mjs';
 import { emptyFeed } from '../shared/feed.mjs';
+import { collectSources } from './sources.mjs';
+import { reconcileSources } from './multi-pipeline.mjs';
 
 async function readJson(file, initial) {
   try { return JSON.parse(await readFile(file, 'utf8')); }
   catch (error) { if (error.code === 'ENOENT') return initial; throw error; }
 }
 const encode = value => JSON.stringify(value, null, 2) + '\n';
-export async function refresh({ directory, collect = collectAllEight5, now }) {
+export async function refresh({ directory, collect = collectSources, now }) {
   await mkdir(directory, { recursive: true });
   const file = name => resolve(directory, name);
   let outcome = 'failed';
@@ -19,9 +21,16 @@ export async function refresh({ directory, collect = collectAllEight5, now }) {
   try {
     const previous = await readJson(file('jobs.json'), emptyFeed());
     const ledger = await readJson(file('seen.json'), {});
-    const result = await collect();
+    let result;
+    try { result = await collect(); } catch { if(previous.schemaVersion===3 || collect===collectSources) result = { streams: {} }; else throw new Error('Collection failed'); }
     now ??= new Date().toISOString();
-    if(result?.categories){
+    if(result?.streams || previous.schemaVersion===3){
+      const priorStatus=await readJson(file('status.json'),{});
+      const next=reconcileSources(previous,ledger,result?.streams || {},now,priorStatus);
+      await writeFile(file('jobs.json'),encode(next.feed));
+      await writeFile(file('seen.json'),encode(next.ledger));
+      await writeFile(file('status.json'),encode(next.status));return next.status;
+    } else if(result?.categories){
       const priorStatus=await readJson(file('status.json'),{});
       const next=reconcileGroups(previous,ledger,result.categories,now,priorStatus);
       if(next.writeFeed){await writeFile(file('jobs.json'),encode(next.feed));await writeFile(file('seen.json'),encode(next.ledger));}
