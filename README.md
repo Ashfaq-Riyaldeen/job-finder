@@ -1,12 +1,12 @@
 # Lanka Engineering Jobs
 
-A personal Sri Lankan software engineering job board built with React, Vite, and Node.js. Eight5 is the only provider, collected through seven category URLs. No account, alert system, database, or paid service is needed.
+A personal Sri Lankan software engineering job board built with React, Vite, and Node.js. The active providers are Eight5 (seven categories), ITPro (five categories), and TopJobs (the supplied IT category). Rooster is pending verified publication dates and timezone information. Google Search is excluded because its robots rules disallow automatic search-page crawling. No account, alert system, database, or paid service is needed.
 
 ## Current source status
 
 Eight5's owner permission for scraping and displaying minimal listing metadata was confirmed by the repository owner on 7 December 2026. Live ingestion uses public category HTML and cumulative page URLs, followed by eligible detail pages for source dates and application links. It does not call /api/, run page scripts, or visit downstream sites. Only minimal metadata is published; descriptions, logos, contact details, and synthetic test records are excluded.
 
-Collection is sequential with two-second spacing, 15-second request timeouts, at most two retries, 200 total requests, and an eight-minute deadline. Counts and final listing metadata must match before disappeared jobs are removed. Source errors or incomplete refreshes preserve the last good feed.
+Collection is sequential with two-second spacing, 15-second request timeouts, at most two retries, 200 total requests, and an eight-minute deadline. Counts and final listing metadata must match before disappeared jobs are removed. Source errors or incomplete refreshes preserve each affected source?s eligible records. Seven-day expiration still removes expired records and ledger entries on every run, including total source failure.
 
 ## Local setup
 
@@ -26,9 +26,13 @@ The dev server resolves `/data/revision` to the latest public `job-data` commit,
 
 ## Filters and dates
 
-Allowed opportunities retain the Software Engineer role: associate, junior, graduate, regular, their combinations, and technology specializations. Senior-only jobs are excluded. Mixed titles that also offer a non-senior level remain unchanged, with only non-senior badges and filters displayed. Internships (including structured employment type and mixed associate/intern listings), trainees, technical leads, staff, principal, architects, and engineering managers are excluded. Descriptions do not affect eligibility. Multi-level listings match any selected role. Search matches title, company, and location; all levels are visible by default.
+Eligible opportunities include Software Engineer, Software Developer, Web Developer, Full Stack, Frontend, Backend, Mobile, and Application Developer roles, plus the related infrastructure, AI/data and security roles described below. Supported levels are: associate, junior, graduate, regular, their combinations, and technology specializations. Senior-only jobs are excluded. Mixed titles that also offer a non-senior level remain unchanged, with only non-senior badges and filters displayed. Internships (including structured employment type and mixed associate/intern listings), trainees, technical leads, staff, principal, architects, and engineering managers are excluded. Descriptions do not affect eligibility. Multi-level listings match any selected role. Search matches title, company, and location; all levels are visible by default.
 
-Only postings from today or yesterday in Asia/Colombo are published and displayed, based on source postedAt rather than discovery time. Future or missing posting dates are excluded. Older records are hidden at midnight even during source failures. Listings sort newest posted first. `Newly found` lasts 48 hours. `Posted` appears only for an explicit source posting date; discovery time is never substituted. All displayed times use Asia/Colombo. Data becomes stale 36 hours after the last successful complete refresh. A failed or partial refresh preserves the last good listings. Complete refreshes remove disappeared jobs, but a minimal ID/timestamp ledger preserves original first-seen dates if jobs return.
+Only jobs posted on **today and the previous six Sri Lankan calendar dates** are published and displayed. On December 8, that means December 2?8 inclusive; it is not a rolling 168-hour window. The default date filter is **Last 7 days**, with separate choices for Today, Yesterday, and 2?6 days ago. Filters combine with category, role level, and search. Date-only sources display a date without an invented posting time. Missing, unverified, or future posting dates are excluded. Remote jobs require explicit Sri Lanka eligibility; unclear overseas jobs are excluded.
+
+Expired jobs are hidden at Sri Lankan midnight even before another collector run. Every run prunes expired jobs and the bounded first-seen ledger, including when all sources fail. Only successful, complete source snapshots remove disappeared listings; partial or failed sources preserve remaining eligible records. Known first-seen dates survive repeat runs and proven cross-source deduplication while retained. Migration discards old ledger-only IDs whose posting date cannot be established. `Newly found` lasts 48 hours and never substitutes for a source posting date. Source data is marked stale after 36 hours without a successful refresh.
+
+Retention applies to the **current JSON feed and ledger**. Earlier Git commits still contain historical snapshots; no history rewriting or permanent deletion from GitHub backups is performed.
 
 ## Data and manual refreshes
 
@@ -56,9 +60,11 @@ This public repository uses standard Ubuntu GitHub runners, with no stored artif
 
 Actual deployment URLs, PRs, observed workflow outcomes, and remaining access requirements belong in the implementation handoff; never report an unobserved deployment or scheduled run as successful.
 
-Each job card always offers **View post** to the Eight5 detail page. A separate **Apply** action appears when Eight5 supplies a safe outbound link; that destination may be an announcement with its own application button. The collector does not visit downstream pages.
+Each job card always offers **View post** to its original provider?s detail page. A separate **Apply** action appears only when that provider supplies a safe HTTP(S) application link; that destination may be an announcement with its own application button. The collector visits only approved provider pages. It never follows LinkedIn, employer sites, or other downstream application links. Email-only forms are available through View post; email addresses are not copied into the feed.
 
 ## Learn the issue-to-release workflow
+
+For this seven-day/multi-source change, the requested workflow is **PR-only: do not create new issues**. The following issue examples are historical guidance.
 
 An **issue** explains the problem or desired outcome. A **pull request (PR)** contains the changes that implement it.
 
@@ -79,7 +85,7 @@ To create an issue manually, open this repository's **Issues → New issue**, en
 
 `Refs #7` provides a cross-reference without closing the issue. GitHub closing keywords such as `Closes #7` apply when the PR targets the default branch, main; they do not close an issue when a PR merges into dev. This project deliberately closes issues after live verification instead. See [GitHub's linking documentation](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
 
-Permanent origin branches are **main**, **dev**, and **job-data**. Keep at most one temporary issue branch there while its PR is active, and remove it after merge. Local work branches may remain. Never commit credentials; local environment files, Vercel metadata, and verification caches are ignored.
+Permanent origin branches are **main**, **dev**, and **job-data**. Keep at most one temporary feature or fix branch there while its PR is active, and remove it after merge. Local work branches may remain. Never commit credentials; local environment files, Vercel metadata, and verification caches are ignored.
 
 This batch demonstrates the process: [date issue #7](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/7) → [PR #11](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/11); [role issue #8](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/8) → [PR #12](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/12); [link issue #9](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/9) → [PR #13](https://github.com/Ashfaq-Riyaldeen/job-finder/pull/13). [Documentation issue #10](https://github.com/Ashfaq-Riyaldeen/job-finder/issues/10) tracks this guide; its timeline links the documentation PR and final release evidence.
 
@@ -92,3 +98,18 @@ The four tabs combine software_engineering/fullstack, devops/cloud, ml_ai/data_s
 Schema version 2 adds group and source-category memberships, per-source refresh status, and feed updatedAt. lastSuccessfulRefreshAt means the last run where all seven categories completed. Complete categories replace their previous memberships; failed categories retain eligible last-good records. A post found in several categories has one canonical ID and one All-categories card. Detail pages are fetched once per run. If every source fails, jobs and discovery history remain unchanged. The browser still hides expired records. Version-1 software feeds remain readable during migration. No additional cache file or credentials are published.
 
 Daily collection now runs around noon Asia/Colombo (06:30 UTC). GitHub can delay schedules. This update uses PRs only at the owner's request; existing issues and the optional issue-learning guide remain intact. No SMS or alert feature is included.
+
+
+## Additional source adapters and schema migration
+
+The repository owner confirmed scraping permission for the supplied job boards. ITPro advertises official [RSS feeds](https://itpro.lk/rss/) and an [API](https://itpro.lk/developer/). Its five category feeds provide discovery; canonical detail pages supply original titles, structured posting dates, employment types, location eligibility, and optional application links. ITPro requests are separated by ten seconds. RSS holds at most 25 entries; when it cannot establish seven-day coverage, the adapter follows public category pagination within its request budget.
+
+TopJobs uses public HTML from the supplied SDQ/OPEN category. Opening dates are date-only and cards label them **Opened**, rather than claiming an exact posting timestamp. The Listing date filter uses each source?s posting or opening date. A known Sri Lankan location is required; ambiguous locations are skipped. Browse-table vacancy counts such as `(1)` are ignored only for detail-title verification; original card titles are preserved. The current public single-page listing is fully enumerated and eligible records must remain consistent at the end of collection. If pagination changes to multiple pages without a verified public traversal, the adapter reports incomplete and preserves prior data rather than claiming a complete refresh.
+
+Each new provider has a 15-minute deadline, at most 100 requests including retries, 15-second request timeouts, and at most two retries respecting Retry-After. TopJobs requests have two-second spacing. Hosts run independently in parallel; requests within each host remain sequential. The existing Eight5 budget stays at 200 attempts/eight minutes. The Actions job has a 20-minute ceiling, uses a standard Ubuntu runner, and remains scheduled at **06:30 UTC / 12 noon Asia/Colombo** with workflow_dispatch. Scheduled runs can be delayed by GitHub.
+
+`jobs.json`, `status.json`, and `seen.json` now use schema version 3. Jobs preserve provider provenance and provider-specific identities; records merge only when approved canonical job links prove they refer to the same vacancy. Original provider metadata takes priority, not title/company similarity. The ledger stores only IDs, first-seen times, and source posting dates within the current seven-day window. Per-stream status records preserve last-success times; inactive Rooster does not count as an active-source failure. The browser still accepts legacy v1/v2 feeds during migration.
+
+Rooster?s tested public search exposes a creation timestamp without a timezone, and the tested detail page omits a posting date. No discovery-time or undocumented-timezone fallback is used. Its source-unavailable explanation remains visible until reliable publication dates are established. Google search results are not collected. Neither source requires a paid API or account.
+
+Before the first v3 publication, temporarily disable the refresh workflow, release and verify the compatible Vercel reader, then re-enable the workflow and run a manual refresh. All publishing continues to be restricted to job-data. On total collection failure, the publisher independently recomputes permitted retention and rejects unrelated job edits or additions. No fixtures, response bodies, descriptions, personal contact data, credentials, or application submissions are published.
