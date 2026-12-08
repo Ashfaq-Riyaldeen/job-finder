@@ -3,6 +3,9 @@ import { setDefaultResultOrder } from 'node:dns';
 
 // Some source hosts advertise IPv6 addresses that cannot be reached by the runner.
 setDefaultResultOrder('ipv4first');
+export class SourceAccessError extends Error {
+  constructor(code) { super(code === 'SOURCE_CHALLENGE' ? 'Source security challenge (HTTP 403)' : 'Source access unavailable'); this.code = code; }
+}
 export function createSourceTransport(source, { fetchImpl = fetch, wait = delay, clock = Date.now } = {}) {
   const origin = source === 'itpro' ? 'https://itpro.lk' : 'https://www.topjobs.lk';
   const spacing = source === 'itpro' ? 10000 : 2000;
@@ -23,6 +26,7 @@ export function createSourceTransport(source, { fetchImpl = fetch, wait = delay,
       try { response = await fetchImpl(url, { redirect: 'error', signal: AbortSignal.timeout(15000), headers: { 'User-Agent': 'LankaEngineeringJobs/1.0 (+https://github.com/Ashfaq-Riyaldeen/job-finder)' } }); }
       catch { if (attempt === 2) throw new Error('Source unavailable'); continue; }
       if (response.ok) return response;
+      if (response.status === 403 && response.headers.get('cf-mitigated') === 'challenge') throw new SourceAccessError('SOURCE_CHALLENGE');
       if (![429, 500, 502, 503, 504].includes(response.status) || attempt === 2) throw new Error('Source unavailable');
       const retry = response.headers.get('retry-after');
       const pauseRetry = retry ? /^\d+$/.test(retry) ? Number(retry) * 1000 : Date.parse(retry) - clock() : spacing;

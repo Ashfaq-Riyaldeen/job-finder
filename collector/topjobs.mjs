@@ -68,5 +68,5 @@ export async function collectTopjobs({ request = createSourceTransport('topjobs'
     const snapshot = records => records.map(({ listingUrl, ...record }) => ({ ...record, ref: new URL(listingUrl).searchParams.get('jc') })).sort((a,b)=>a.ref.localeCompare(b.ref));
     if (JSON.stringify(snapshot(final.filter(eligible))) !== JSON.stringify(snapshot(observations.filter(eligible)))) throw new Error('Vacancies changed during collection');
     return { 'topjobs/software': { outcome: 'success', complete: true, items, observations } };
-  } catch { diagnostic('incomplete',stage); return { 'topjobs/software': { outcome: 'partial', complete: false, items: [] } }; }
+  } catch (error) { diagnostic('incomplete',stage); return { 'topjobs/software': { outcome: 'partial', complete: false, items: [], ...(error.code === 'SOURCE_CHALLENGE' ? { reason: 'security-challenge' } : {}) } }; }
 }

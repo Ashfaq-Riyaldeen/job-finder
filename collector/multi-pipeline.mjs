@@ -46,7 +46,8 @@ export function reconcileSources(previous, previousLedger, results, now, priorSt
     if (success) for (const id of removed) disqualified.add(id);
     snapshots[key] = success ? items : old.filter(record => record.sourceCategories.includes(key)).map(record => ({...record,sourceCategories:[key]}));
     const priorTime = priorStatus.streams?.[key]?.lastSuccessfulRefreshAt || (config.source === 'eight5' ? priorStatus.categories?.[config.category]?.lastSuccessfulRefreshAt || (previous.schemaVersion < 3 ? previous.lastSuccessfulRefreshAt : null) : null);
-    streams[key] = { outcome: success ? 'success' : result?.outcome === 'failed' || !result ? 'failed' : 'partial', lastAttemptAt: now, lastSuccessfulRefreshAt: success ? now : priorTime, message: success ? 'Complete refresh.' : 'Previous eligible results retained; expired records removed.' };
+    const message = success ? 'Complete refresh.' : result?.reason === 'security-challenge' ? 'Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained.' : 'Previous eligible results retained; expired records removed.';
+    streams[key] = { outcome: success ? 'success' : result?.outcome === 'failed' || !result ? 'failed' : 'partial', lastAttemptAt: now, lastSuccessfulRefreshAt: success ? now : priorTime, message };
   }
   const records = new Map();
   for (const [key,items] of Object.entries(snapshots)) for (const record of items) {

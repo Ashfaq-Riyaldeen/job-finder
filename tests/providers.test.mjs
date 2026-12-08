@@ -1,7 +1,7 @@
 import { it, expect } from 'vitest';
 import { parseItproFeed, parseItproDetail, collectItpro } from '../collector/itpro.mjs';
 import { parseTopjobsPage, parseTopjobsDetail, collectTopjobs } from '../collector/topjobs.mjs';
-import { createSourceTransport } from '../collector/source-transport.mjs';
+import { createSourceTransport, SourceAccessError } from '../collector/source-transport.mjs';
 
 const now=Date.parse('2026-12-08T06:30:00Z');
 const xml=(items='')=>`<rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><title>ITPro.lk - Jobs</title>${items}</channel></rss>`;
@@ -53,4 +53,10 @@ it('limits transport origins and spaces ITPro requests by ten seconds',async()=>
  let time=0;const starts=[],delays=[];const request=createSourceTransport('itpro',{clock:()=>time,wait:async ms=>{delays.push(ms);time+=ms;},fetchImpl:async(url,options)=>{starts.push(time);expect(options.redirect).toBe('error');return new Response('ok');}});
  await request('https://itpro.lk/rss/software-engineering/');await request('https://itpro.lk/rss/web-development/');expect(starts).toEqual([0,10000]);
  for(const url of ['https://evil.test/rss/web-development/','https://itpro.lk/admin/','https://itpro.lk/rss/web-development/?token=secret'])await expect(request(url)).rejects.toThrow();
+});
+it('reports source security challenges without retrying them or exposing response bodies',async()=>{
+ let calls=0;const request=createSourceTransport('itpro',{wait:async()=>{},fetchImpl:async()=>{calls++;return new Response('Never publish this source response',{status:403,headers:{'cf-mitigated':'challenge'}});}});
+ await expect(request('https://itpro.lk/rss/software-engineering/')).rejects.toMatchObject({code:'SOURCE_CHALLENGE',message:'Source security challenge (HTTP 403)'});expect(calls).toBe(1);
+ const result=await collectItpro({categories:['software-engineering'],request:async()=>{throw new SourceAccessError('SOURCE_CHALLENGE');}});
+ expect(result['itpro/software-engineering']).toMatchObject({complete:false,reason:'security-challenge',items:[]});
 });
