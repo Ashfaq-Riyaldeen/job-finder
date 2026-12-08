@@ -10,12 +10,12 @@ test('filters individual dates and combines date, category and role controls',as
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:result.feed}));
  await page.route('**/data/*/status.json?*',r=>r.fulfill({json:result.status}));
  await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
- await page.getByRole('combobox',{name:'Posted date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
  await expect(page.getByRole('heading',{name:'Associate Cloud Engineer'})).toBeVisible();
- await page.getByRole('combobox',{name:'Posted date'}).selectOption('all');
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('all');
  await page.getByRole('button',{name:'Junior',exact:true}).click();await expect(page.locator('article')).toHaveCount(1);
  await expect(page.getByRole('heading',{name:'Junior Cloud Engineer'})).toBeVisible();
- await page.getByRole('combobox',{name:'Posted date'}).selectOption('1');await expect(page.locator('article')).toHaveCount(0);
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('1');await expect(page.locator('article')).toHaveCount(0);
 });
 test('shows unavailable source rather than successful empty results when every category fails',async({page})=>{
  const failed=reconcileGroups(emptyFeed(),{},{},now);
@@ -40,11 +40,12 @@ test('renders multi-source date-only listings, pending providers, and filters se
  await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'f'.repeat(40)}}}));
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:next.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:next.status}));
  await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
+ await expect(page.locator('article').getByText(/^Opened (?:8 Dec 2026|Dec 8, 2026)$/)).toBeVisible();
  const card=page.locator('article').filter({has:page.getByRole('heading',{name:'Web Developer',exact:true})});
  await expect(card.getByText(/^Posted (?:2 Dec 2026|Dec 2, 2026)$/)).toBeVisible();await expect(card.getByText('ITPro',{exact:true})).toBeVisible();
  await page.getByText('Source refresh details',{exact:false}).click();await expect(page.getByText('Rooster: pending',{exact:true})).toBeVisible();
- await page.getByRole('combobox',{name:'Posted date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
- await page.getByRole('combobox',{name:'Posted date'}).selectOption('all');await page.getByRole('button',{name:'Junior',exact:true}).click();
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('all');await page.getByRole('button',{name:'Junior',exact:true}).click();
  await expect(page.locator('article')).toHaveCount(1);await expect(page.getByRole('heading',{name:'Junior Cloud Engineer'})).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });

@@ -23,7 +23,7 @@ it('expires the older calendar date at midnight', () => {
 });
 it('supports date-only sources and separate days through month and year boundaries', () => {
   expect(postingDate('2026-12-06T20:00:00Z')).toBe('2026-12-07');
-  for (const invalid of ['2026-02-30', '2026-12-07T10:00:00', 'invalid']) expect(postingDate(invalid)).toBe(null);
+  for (const invalid of ['2026-02-30', '2026-02-30T10:00:00Z', '2026-12-07T10:00:00', 'invalid']) expect(postingDate(invalid)).toBe(null);
   expect(isRecentPosting('2026-12-08', now)).toBe(false);
   const options=recentDateOptions(now); expect(options).toHaveLength(7);
   for(let age=0;age<7;age++){

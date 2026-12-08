@@ -16,7 +16,7 @@ export function postingDate(value) {
     const time = Date.parse(`${value}T00:00:00Z`);
     return Number.isFinite(time) && new Date(time).toISOString().slice(0, 10) === value ? value : null;
   }
-  if (!/^\d{4}-\d\d-\d\dT.*(?:Z|[+-]\d\d:\d\d)$/.test(value) || !Number.isFinite(Date.parse(value))) return null;
+  if (!/^\d{4}-\d\d-\d\dT.*(?:Z|[+-]\d\d:\d\d)$/.test(value) || !Number.isFinite(Date.parse(value)) || !postingDate(value.slice(0,10))) return null;
   return new Date(Date.parse(value) + COLOMBO_OFFSET).toISOString().slice(0, 10);
 }
 export function isRecentPosting(value, now = Date.now()) {
