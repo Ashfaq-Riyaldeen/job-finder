@@ -90,12 +90,12 @@ export function App() {
           {stale && <strong>Stale data — last successful refresh was over 36 hours ago.</strong>}
           {!status?.categories && !status?.streams && (status?.outcome === 'failed' || status?.outcome === 'partial') && <strong>The latest refresh did not complete. Showing the last good feed.</strong>}
           {status?.categories && group!=='all' && Object.entries(status.categories).filter(([key])=>(SOURCE_GROUPS as Record<string,string>)[key]===group).every(([,value])=>!value.lastSuccessfulRefreshAt) && <strong>This category has no successful source refresh yet.</strong>}
-          {status?.categories && Object.entries(status.categories).filter(([key])=>group==='all'||(SOURCE_GROUPS as Record<string,string>)[key]===group).map(([key,value])=><span key={key}><strong>{key.replaceAll('_',' ')}: {value.outcome}</strong> ? Last successful: {value.lastSuccessfulRefreshAt?dateLabel(value.lastSuccessfulRefreshAt):'Not yet refreshed'}{(!value.lastSuccessfulRefreshAt||now-Date.parse(value.lastSuccessfulRefreshAt)>36*3600000)?' ? Stale or unavailable':''}</span>)}
-          {status?.streams && <details className="source-health"><summary>Source refresh details{status.outcome !== 'success' ? ' ? Some sources need attention' : ''}</summary>{Object.entries(PROVIDERS).map(([source, provider]) => {
+          {status?.categories && Object.entries(status.categories).filter(([key])=>group==='all'||(SOURCE_GROUPS as Record<string,string>)[key]===group).map(([key,value])=><span key={key}><strong>{key.replaceAll('_',' ')}: {value.outcome}</strong> · Last successful: {value.lastSuccessfulRefreshAt?dateLabel(value.lastSuccessfulRefreshAt):'Not yet refreshed'}{(!value.lastSuccessfulRefreshAt||now-Date.parse(value.lastSuccessfulRefreshAt)>36*3600000)?' · Stale or unavailable':''}</span>)}
+          {status?.streams && <details className="source-health"><summary>Source refresh details{status.outcome !== 'success' ? ' · Some sources need attention' : ''}</summary>{Object.entries(PROVIDERS).map(([source, provider]) => {
             if (!provider.active) return <p key={source}><strong>{provider.label}: pending</strong> {'reason' in provider ? provider.reason : ''}</p>;
             const states = Object.entries(status.streams!).filter(([key]) => (STREAMS as Record<string, {source: string; groups: string[]}>)[key]?.source === source && (group === 'all' || (STREAMS as Record<string, {groups: string[]}>)[key]?.groups.includes(group)));
             if (!states.length) return null;
-            return <div key={source}><b>{provider.label}</b>{states.map(([key, state]) => <p key={key}><strong>{key.split('/')[1].replaceAll('_',' ').replaceAll('-',' ')}: {state.outcome}</strong> ? Last successful: {state.lastSuccessfulRefreshAt ? dateLabel(state.lastSuccessfulRefreshAt) : 'Not yet refreshed'}{(!state.lastSuccessfulRefreshAt || now-Date.parse(state.lastSuccessfulRefreshAt)>36*3600000) ? ' ? Stale or unavailable' : ''}</p>)}</div>;
+            return <div key={source}><b>{provider.label}</b>{[...new Set(states.filter(([,state])=>state.outcome!=='success').map(([,state])=>state.message))].map(message=><p className="source-reason" key={message}>{message}</p>)}{states.map(([key, state]) => <p key={key}><strong>{key.split('/')[1].replaceAll('_',' ').replaceAll('-',' ')}: {state.outcome}</strong> · Last successful: {state.lastSuccessfulRefreshAt ? dateLabel(state.lastSuccessfulRefreshAt) : 'Not yet refreshed'}{(!state.lastSuccessfulRefreshAt || now-Date.parse(state.lastSuccessfulRefreshAt)>36*3600000) ? ' · Stale or unavailable' : ''}</p>)}</div>;
           })}</details>}
           {status?.streams && status.outcome !== 'success' && <strong>{status.message}</strong>}
           {statusError && <strong>Refresh status is unavailable.</strong>}
@@ -108,6 +108,6 @@ export function App() {
         </>}
       </section>
       <aside className="about-board"><span aria-hidden="true">↗</span><p><strong>A shorter search. A direct next step.</strong><br/>Associate, junior, graduate, and regular technology roles. Applications happen on the original listing.</p></aside>
-    </main><footer><span>Lanka Engineering Jobs</span><span>Sources: {Object.entries(PROVIDERS).filter(([,provider])=>provider.active).map(([key,provider],index)=><span key={key}>{index ? ' ? ' : ''}<a href={provider.url}>{provider.label}</a></span>)} · Independent personal project</span></footer>
+    </main><footer><span>Lanka Engineering Jobs</span><span>Sources: {Object.entries(PROVIDERS).filter(([,provider])=>provider.active).map(([key,provider],index)=><span key={key}>{index ? ' · ' : ''}<a href={provider.url}>{provider.label}</a></span>)} · Independent personal project</span></footer>
   </>;
 }
