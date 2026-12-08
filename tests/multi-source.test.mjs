@@ -18,6 +18,12 @@ it('migrates the legacy feed, preserves known first-seen values and discards unb
  expect(next.feed.jobs[0].firstSeenAt).toBe(first);expect(next.feed.schemaVersion).toBe(3);
  expect(Object.keys(next.ledger.entries)).toEqual(['eight5:old']);validateFeed(next.feed);validateStatus(next.status);
 });
+it('recovers a legacy first-seen date when a current source establishes the job is within retention',()=>{
+ const known=item('previously-seen'),first='2026-12-06T01:47:00Z';
+ const next=reconcileSources(emptyFeed(),{[known.listingUrl]:first,'unknown-orphan':'2020-01-01T00:00:00Z'},{'eight5/software_engineering':good([known])},now);
+ expect(next.feed.jobs[0].firstSeenAt).toBe(first);
+ expect(next.ledger.entries).toEqual({'eight5:previously-seen':{firstSeenAt:first,postedOn:'2026-12-07'}});
+});
 it('keeps multiple memberships and deduplicates proven cross-source references',()=>{
  const results=all();results['eight5/software_engineering']=good([{...item('mirror'),applyUrl:'https://itpro.lk/job/42/synthetic/'}]);
  results['itpro/software-engineering']=good([item('42','Software Developer','itpro')]);
