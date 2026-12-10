@@ -54,4 +54,7 @@ it('preserves prior data during interface failure and reports security challenge
  const events=[];const failed=await collectItpro({client:{callTool:async()=>{throw new SourceAccessError('SOURCE_CHALLENGE');}},now,diagnostic:event=>events.push(event)});
  const next=reconcileSources(first.feed,first.ledger,failed,'2026-12-10T13:00:00Z',first.status);expect(next.feed.jobs).toEqual(first.feed.jobs);expect(next.status.streams['itpro/software-engineering'].message).toContain('HTTP 403');
  expect(events[0]).toEqual({stage:'incomplete',code:'SOURCE_CHALLENGE'});
+ const recovered=reconcileSources(next.feed,next.ledger,good,'2026-12-10T14:00:00Z',next.status);
+ for(const category of ITPRO_CATEGORIES)expect(recovered.status.streams[`itpro/${category}`]).toMatchObject({outcome:'success',lastSuccessfulRefreshAt:'2026-12-10T14:00:00Z',message:'Complete refresh.'});
+ expect(recovered.feed.jobs[0].firstSeenAt).toBe(first.feed.jobs[0].firstSeenAt);
 });
