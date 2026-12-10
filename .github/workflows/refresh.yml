@@ -15,15 +15,15 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
           path: app
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '22'
       - name: Read existing data branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
         with:
           ref: job-data
           path: job-data
@@ -47,7 +47,7 @@ jobs:
         shell: bash
         run: |
           if test -f job-data/status.json; then
-            node --input-type=module -e "import fs from 'node:fs'; const s=JSON.parse(fs.readFileSync('job-data/status.json','utf8')); fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, 'Outcome: '+s.outcome+'\n\n'+s.message+'\n\nLast attempt: '+s.lastAttemptAt+'\n');"
+            node app/collector/summary.mjs job-data
           fi
       - name: Report unsuccessful collection
         if: steps.collect.outcome == 'failure'
