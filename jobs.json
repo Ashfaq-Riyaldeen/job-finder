@@ -1,9 +1,96 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-10T13:32:33.749Z",
-  "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
+  "updatedAt": "2026-12-10T16:30:00.811Z",
+  "lastSuccessfulRefreshAt": "2026-12-10T16:30:00.811Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/570c4459-0f87-437b-9a1b-bb32f733aea1",
+      "title": "AI / ML Engineer(BFSI)",
+      "company": "Surge Global",
+      "firstSeenAt": "2026-12-10T16:30:00.811Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T14:58:29.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Mid (3+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498756397",
+      "id": "eight5:570c4459-0f87-437b-9a1b-bb32f733aea1",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/570c4459-0f87-437b-9a1b-bb32f733aea1",
+          "sourceCategories": [
+            "eight5/ml_ai"
+          ],
+          "title": "AI / ML Engineer(BFSI)",
+          "company": "Surge Global",
+          "firstSeenAt": "2026-12-10T16:30:00.811Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T14:58:29.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Mid (3+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4498756397"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16069/data-analytics-aws-application-engineer-at-xeynergy/",
+      "title": "Data Analytics & AWS Application Engineer",
+      "company": "Xeynergy",
+      "firstSeenAt": "2026-12-10T16:30:00.811Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T20:00:11+05:30",
+      "location": "Colombo",
+      "employmentType": "full-time",
+      "id": "itpro:16069",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/2e4b060b-1682-43f2-93e7-cd8b7a759180",
+          "sourceCategories": [
+            "eight5/data_science"
+          ],
+          "title": "Data Analytics & AWS Application Engineer",
+          "company": "Xeynergy",
+          "firstSeenAt": "2026-12-10T16:30:00.811Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T14:30:11.000Z",
+          "location": " · Colombo",
+          "employmentType": "full-time",
+          "applyUrl": "https://itpro.lk/job/16069/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16069/data-analytics-aws-application-engineer-at-xeynergy/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "Data Analytics & AWS Application Engineer",
+          "company": "Xeynergy",
+          "firstSeenAt": "2026-12-10T16:30:00.811Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T20:00:11+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/5af9a168-3754-4c8f-b811-ccda4335a1f1",
@@ -381,7 +468,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Information Security Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -397,7 +484,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -411,7 +498,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=18&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Software Engineer / Associate Software Engineer",
       "company": "Afisol (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -427,7 +514,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=18&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -441,7 +528,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=18&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=17&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Software Engineer",
       "company": "Aexis Medical Lanka (PVT) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -457,7 +544,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=18&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=17&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -471,7 +558,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=2&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Web Developer",
       "company": "eBEYONDS (Pvt) Ltd",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -502,7 +589,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=2&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -516,7 +603,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Developer (Java & React)",
       "company": "Fortunaglobal (Pvt) Limited",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -549,7 +636,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1504,7 +1591,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=44&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
       "company": "KOMODO Development Pvt Ltd",
       "firstSeenAt": "2026-12-09T21:34:45.880Z",
@@ -1537,7 +1624,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=44&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -2066,7 +2153,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=63&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "System Engineer - Uga Resorts (1)",
       "company": "Uga Resorts",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -2082,7 +2169,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=63&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -2728,7 +2815,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=68&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Full-Stack Software Developer",
       "company": "eHathcare Solutions Pvt Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -2760,7 +2847,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=68&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
