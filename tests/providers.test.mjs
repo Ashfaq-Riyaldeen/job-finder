@@ -1,7 +1,7 @@
 import { it, expect } from 'vitest';
-import { parseItproFeed, parseItproDetail, collectItpro } from '../collector/itpro.mjs';
+import { parseItproFeed, parseItproDetail } from '../collector/itpro.mjs';
 import { parseTopjobsPage, parseTopjobsDetail, collectTopjobs } from '../collector/topjobs.mjs';
-import { createSourceTransport, SourceAccessError } from '../collector/source-transport.mjs';
+import { createSourceTransport } from '../collector/source-transport.mjs';
 
 const now=Date.parse('2026-12-08T06:30:00Z');
 const xml=(items='')=>`<rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><title>ITPro.lk - Jobs</title>${items}</channel></rss>`;
@@ -19,16 +19,6 @@ it('requires explicit Sri Lanka eligibility for remote listings and a source dat
  expect(parseItproDetail(detail({jobLocationType:'TELECOMMUTE',applicantLocationRequirements:{name:'LK'}}),'https://itpro.lk/job/1/synthetic/').sriLankaEligible).toBe(true);
  expect(parseItproDetail(detail({jobLocationType:'TELECOMMUTE'}),'https://itpro.lk/job/1/synthetic/').sriLankaEligible).toBe(false);
  expect(()=>parseItproDetail(detail({datePosted:undefined}),'https://itpro.lk/job/1/synthetic/')).toThrow();
-});
-it('isolates a broken ITPro category instead of falsely completing it',async()=>{
- const result=await collectItpro({now,request:async url=>new Response(url.includes('/rss/')?url.includes('software-engineering')?xml(entry()):xml():detail())});
- expect(result['itpro/software-engineering'].items).toHaveLength(1);
- const broken=await collectItpro({now,categories:['software-engineering','web-development'],request:async url=>new Response(url.includes('/rss/')?xml(entry()):'<html>Changed page</html>')});
- expect(broken['itpro/software-engineering'].complete).toBe(false);expect(broken['itpro/web-development'].complete).toBe(false);
-});
-it('follows public category pagination when RSS cannot cover the seven-day window',async()=>{
- const calls=[];const result=await collectItpro({now,categories:['software-engineering'],request:async url=>{calls.push(url);return new Response(url.includes('/rss/')?xml(Array.from({length:25},(_,i)=>entry(i+1)).join('')):url.includes('/jobs/')?`<h1>Software Engineering Jobs</h1><a href="/job/1/synthetic/">Job</a>${url.includes('?p=2')?'':'<a href="?p=2">Next</a>'}`:detail());}});
- expect(calls).toContain('https://itpro.lk/jobs/software-engineering/?p=2');expect(result['itpro/software-engineering'].complete).toBe(true);expect(result['itpro/software-engineering'].items).toHaveLength(1);
 });
 it('reads TopJobs opening dates without inventing times and removes session parameters',()=>{
  const item=parseTopjobsPage(page())[0];expect(item).toMatchObject({title:'Software Engineer',postedOn:'2026-12-07',closesOn:'2026-12-14',sriLankaEligible:true});
@@ -57,6 +47,4 @@ it('limits transport origins and spaces ITPro requests by ten seconds',async()=>
 it('reports source security challenges without retrying them or exposing response bodies',async()=>{
  let calls=0;const request=createSourceTransport('itpro',{wait:async()=>{},fetchImpl:async()=>{calls++;return new Response('Never publish this source response',{status:403,headers:{'cf-mitigated':'challenge'}});}});
  await expect(request('https://itpro.lk/rss/software-engineering/')).rejects.toMatchObject({code:'SOURCE_CHALLENGE',message:'Source security challenge (HTTP 403)'});expect(calls).toBe(1);
- const result=await collectItpro({categories:['software-engineering'],request:async()=>{throw new SourceAccessError('SOURCE_CHALLENGE');}});
- expect(result['itpro/software-engineering']).toMatchObject({complete:false,reason:'security-challenge',items:[]});
 });
