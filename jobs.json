@@ -1,9 +1,566 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-09T21:34:45.880Z",
+  "updatedAt": "2026-12-10T13:24:17.926Z",
   "lastSuccessfulRefreshAt": "2026-12-07T13:24:23.071Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/5af9a168-3754-4c8f-b811-ccda4335a1f1",
+      "title": "Associate Software Engineer",
+      "company": "Parallax Technologies",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T12:07:44.000Z",
+      "location": " · Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior (1+ yr)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499341808",
+      "id": "eight5:5af9a168-3754-4c8f-b811-ccda4335a1f1",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/5af9a168-3754-4c8f-b811-ccda4335a1f1",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Associate Software Engineer",
+          "company": "Parallax Technologies",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T12:07:44.000Z",
+          "location": " · Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4499341808"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16065/associate-system-administrator-at-vitalhub-innovations-lab/",
+      "title": "Associate System Administrator",
+      "company": "VitalHub Innovations Lab",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T14:55:13+05:30",
+      "location": "Colombo",
+      "employmentType": "full-time",
+      "id": "itpro:16065",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/4e125d68-4236-4398-8911-d214ccd47cca",
+          "sourceCategories": [
+            "eight5/devops"
+          ],
+          "title": "Associate System Administrator",
+          "company": "VitalHub Innovations Lab",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T09:25:13.000Z",
+          "location": " · Colombo",
+          "employmentType": "full-time",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://itpro.lk/job/16065/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16065/associate-system-administrator-at-vitalhub-innovations-lab/",
+          "sourceCategories": [
+            "itpro/information-technology"
+          ],
+          "title": "Associate System Administrator",
+          "company": "VitalHub Innovations Lab",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T14:55:13+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/8266905c-d9b6-4490-805b-8b4726330267",
+      "title": "Software Engineer (Mobile App Developer)",
+      "company": "Parallax Technologies",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T08:14:26.000Z",
+      "location": " · Colombo District, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior (1+ yr)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500679062",
+      "id": "eight5:8266905c-d9b6-4490-805b-8b4726330267",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/8266905c-d9b6-4490-805b-8b4726330267",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Software Engineer (Mobile App Developer)",
+          "company": "Parallax Technologies",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T08:14:26.000Z",
+          "location": " · Colombo District, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4500679062"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/22e32f8a-7ce5-4156-a136-f7cfe7dd458b",
+      "title": "Software Engineer - .NET",
+      "company": "InTalent Asia",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T06:50:50.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "contractor",
+      "seniority": "Mid (2+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500654766",
+      "id": "eight5:22e32f8a-7ce5-4156-a136-f7cfe7dd458b",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/22e32f8a-7ce5-4156-a136-f7cfe7dd458b",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Software Engineer - .NET",
+          "company": "InTalent Asia",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T06:50:50.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "contractor",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4500654766"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16063/junior-software-engineer-at-d-help-hub-private-limited/",
+      "title": "Junior Software Engineer",
+      "company": "D HELP HUB Private Limited",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T11:51:24+05:30",
+      "location": "Colombo",
+      "employmentType": "full-time",
+      "id": "itpro:16063",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/f274ccaf-3071-4c27-b39d-5d336420ffb9",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Junior Software Engineer",
+          "company": "D HELP HUB Private Limited",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T06:21:24.000Z",
+          "location": " · Colombo",
+          "employmentType": "full-time",
+          "seniority": "Junior",
+          "applyUrl": "https://itpro.lk/job/16063/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16063/junior-software-engineer-at-d-help-hub-private-limited/",
+          "sourceCategories": [
+            "itpro/software-engineering"
+          ],
+          "title": "Junior Software Engineer",
+          "company": "D HELP HUB Private Limited",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T11:51:24+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/374bd668-8d54-48c8-a8b1-fc98df9129de",
+      "title": "DevOps Engineer",
+      "company": "Ideahub",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T06:03:32.000Z",
+      "location": " · Colombo District, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Mid (2+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498367797",
+      "id": "eight5:374bd668-8d54-48c8-a8b1-fc98df9129de",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/374bd668-8d54-48c8-a8b1-fc98df9129de",
+          "sourceCategories": [
+            "eight5/devops"
+          ],
+          "title": "DevOps Engineer",
+          "company": "Ideahub",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T06:03:32.000Z",
+          "location": " · Colombo District, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4498367797"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16060/graduate-software-engineer-ai-full-stack-development-at-primepilot-ai/",
+      "title": "Graduate Software Engineer - AI & Full-Stack Development",
+      "company": "PrimePilot AI",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T10:08:26+05:30",
+      "location": "Remote",
+      "employmentType": "full-time",
+      "id": "itpro:16060",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "graduate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/f07a217f-b4e0-46ed-affe-6028a9cb00b7",
+          "sourceCategories": [
+            "eight5/fullstack",
+            "eight5/software_engineering"
+          ],
+          "title": "Graduate Software Engineer - AI & Full-Stack Development",
+          "company": "PrimePilot AI",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T04:38:26.000Z",
+          "location": " · Australia",
+          "employmentType": "full-time",
+          "seniority": "Entry",
+          "applyUrl": "https://itpro.lk/job/16060/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16060/graduate-software-engineer-ai-full-stack-development-at-primepilot-ai/",
+          "sourceCategories": [
+            "itpro/software-engineering"
+          ],
+          "title": "Graduate Software Engineer - AI & Full-Stack Development",
+          "company": "PrimePilot AI",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T10:08:26+05:30",
+          "location": "Remote",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/9263a8c2-8cd8-4f7c-b441-b724cecfb947",
+      "title": "Software Engineer | $50-$100/hr Remote",
+      "company": "Remotefolio",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T00:44:22.000Z",
+      "location": " · Remote",
+      "employmentType": "contractor",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498332598",
+      "id": "eight5:9263a8c2-8cd8-4f7c-b441-b724cecfb947",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/9263a8c2-8cd8-4f7c-b441-b724cecfb947",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Software Engineer | $50-$100/hr Remote",
+          "company": "Remotefolio",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T00:44:22.000Z",
+          "location": " · Remote",
+          "employmentType": "contractor",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4498332598"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/d35c0574-e67a-404f-8456-4399510e108f",
+      "title": "Web Developer",
+      "company": "Mas",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-09T22:38:18.000Z",
+      "location": " · Gampaha, Western Province",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497901646",
+      "id": "eight5:d35c0574-e67a-404f-8456-4399510e108f",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/d35c0574-e67a-404f-8456-4399510e108f",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Web Developer",
+          "company": "Mas",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-09T22:38:18.000Z",
+          "location": " · Gampaha, Western Province",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4497901646"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=22&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Information Security Engineer (1)",
+      "company": "CMS (Pvt) Ltd",
+      "firstSeenAt": "2026-12-08T10:11:50.965Z",
+      "postedOn": "2026-12-10",
+      "location": "Colombo 2",
+      "id": "topjobs:1539697",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=22&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Information Security Engineer (1)",
+          "company": "CMS (Pvt) Ltd",
+          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "postedOn": "2026-12-10",
+          "location": "Colombo 2"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Software Engineer / Associate Software Engineer",
+      "company": "Afisol (Pvt) Ltd",
+      "firstSeenAt": "2026-12-08T10:11:50.965Z",
+      "postedOn": "2026-12-10",
+      "location": "Colombo 1",
+      "id": "topjobs:1576421",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Software Engineer / Associate Software Engineer",
+          "company": "Afisol (Pvt) Ltd",
+          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "postedOn": "2026-12-10",
+          "location": "Colombo 1"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Full Stack Software Engineer",
+      "company": "Aexis Medical Lanka (PVT) Ltd",
+      "firstSeenAt": "2026-12-08T10:11:50.965Z",
+      "postedOn": "2026-12-10",
+      "location": "Colombo 3",
+      "id": "topjobs:1577020",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Full Stack Software Engineer",
+          "company": "Aexis Medical Lanka (PVT) Ltd",
+          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "postedOn": "2026-12-10",
+          "location": "Colombo 3"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Associate Web Developer",
+      "company": "eBEYONDS (Pvt) Ltd",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "location": "Pannipitiya",
+      "id": "topjobs:1580939",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/bd528b64-1d00-482d-b19e-70779f4b883e",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Associate Web Developer",
+          "company": "eBEYONDS Pvt Ltd",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T10:06:08.213Z",
+          "location": " · Pannipitiya",
+          "seniority": "Junior",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ"
+        },
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Associate Web Developer",
+          "company": "eBEYONDS (Pvt) Ltd",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "location": "Pannipitiya"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=2&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Full Stack Developer (Java & React)",
+      "company": "Fortunaglobal (Pvt) Limited",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "location": "Colombo 3",
+      "id": "topjobs:1580943",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/1c5b4666-5dd0-4d57-b1df-a918e9dbe3cc",
+          "sourceCategories": [
+            "eight5/fullstack",
+            "eight5/software_engineering"
+          ],
+          "title": "Full Stack Developer (Java & React)",
+          "company": "Fortunaglobal (Pvt) Limited",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T10:06:08.213Z",
+          "location": " · Colombo 3",
+          "employmentType": "full-time",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580943&ec=DEFZZZ"
+        },
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=2&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Full Stack Developer (Java & React)",
+          "company": "Fortunaglobal (Pvt) Limited",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "location": "Colombo 3"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/b8493b32-3a7e-4d8b-aa9c-c364916f0c96",
@@ -43,16 +600,15 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/70244c64-acae-4d73-9ce2-3e0685aacdff",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16056/ai-engineer-python-llm-systems-at-ceylon-green-bees-holdings/",
       "title": "AI Engineer (Python & LLM Systems)",
       "company": "Ceylon Green Bees Holdings",
       "firstSeenAt": "2026-12-09T21:34:45.880Z",
       "postedOn": "2026-12-09",
-      "postedAt": "2026-12-09T16:41:29.000Z",
-      "location": " · Remote",
+      "postedAt": "2026-12-09T22:11:29+05:30",
+      "location": "Remote",
       "employmentType": "full-time",
-      "applyUrl": "https://itpro.lk/job/16056/",
       "id": "itpro:16056",
       "groups": [
         "ai_data"
@@ -75,6 +631,20 @@
           "location": " · Remote",
           "employmentType": "full-time",
           "applyUrl": "https://itpro.lk/job/16056/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16056/ai-engineer-python-llm-systems-at-ceylon-green-bees-holdings/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "AI Engineer (Python & LLM Systems)",
+          "company": "Ceylon Green Bees Holdings",
+          "firstSeenAt": "2026-12-09T21:34:45.880Z",
+          "postedOn": "2026-12-09",
+          "postedAt": "2026-12-09T22:11:29+05:30",
+          "location": "Remote",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -117,17 +687,15 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/9b012858-a4f4-4cca-9c73-25d5fb30329f",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16055/data-scientist-at-tecciance/",
       "title": "Data Scientist",
       "company": "tecciance",
       "firstSeenAt": "2026-12-09T21:34:45.880Z",
       "postedOn": "2026-12-09",
-      "postedAt": "2026-12-09T15:15:28.000Z",
-      "location": " · Colombo",
+      "postedAt": "2026-12-09T20:45:28+05:30",
+      "location": "Colombo",
       "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://itpro.lk/job/16055/",
       "id": "itpro:16055",
       "groups": [
         "ai_data"
@@ -151,6 +719,20 @@
           "employmentType": "full-time",
           "seniority": "Mid (2+ yrs)",
           "applyUrl": "https://itpro.lk/job/16055/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16055/data-scientist-at-tecciance/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "Data Scientist",
+          "company": "tecciance",
+          "firstSeenAt": "2026-12-09T21:34:45.880Z",
+          "postedOn": "2026-12-09",
+          "postedAt": "2026-12-09T20:45:28+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -340,44 +922,6 @@
     },
     {
       "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/9939c9bd-f981-4736-8e53-59a46736b7f4",
-      "title": "DevOps Engineer",
-      "company": "Ideahub",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-09",
-      "postedAt": "2026-12-09T07:16:05.000Z",
-      "location": " · Colombo District, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499325246",
-      "id": "eight5:9939c9bd-f981-4736-8e53-59a46736b7f4",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/9939c9bd-f981-4736-8e53-59a46736b7f4",
-          "sourceCategories": [
-            "eight5/devops"
-          ],
-          "title": "DevOps Engineer",
-          "company": "Ideahub",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-09",
-          "postedAt": "2026-12-09T07:16:05.000Z",
-          "location": " · Colombo District, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4499325246"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/1b4918ba-1aa9-4a82-bedb-070ba687c098",
       "title": "Software Engineer",
       "company": "10 lonaz",
@@ -490,17 +1034,15 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/ffbc3521-0940-40a0-84ff-f880382ead35",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16042/enterprise-systems-engineer-server-storage-and-virtualization-at-cyrus-information-technologies-pvt-ltd/",
       "title": "Enterprise Systems Engineer – Server, storage and virtualization",
       "company": "Cyrus Information Technologies (Pvt) Ltd",
       "firstSeenAt": "2026-12-09T21:34:45.880Z",
       "postedOn": "2026-12-09",
-      "postedAt": "2026-12-08T18:58:43.000Z",
-      "location": " · Colombo",
+      "postedAt": "2026-12-09T00:28:43+05:30",
+      "location": "Colombo",
       "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://itpro.lk/job/16042/",
       "id": "itpro:16042",
       "groups": [
         "devops_cloud"
@@ -524,96 +1066,20 @@
           "employmentType": "full-time",
           "seniority": "Mid (2+ yrs)",
           "applyUrl": "https://itpro.lk/job/16042/"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=29&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Information Security Engineer (1)",
-      "company": "CMS (Pvt) Ltd",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-09",
-      "location": "Colombo 2",
-      "id": "topjobs:1539697",
-      "groups": [
-        "security"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
+        },
         {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=29&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16042/enterprise-systems-engineer-server-storage-and-virtualization-at-cyrus-information-technologies-pvt-ltd/",
           "sourceCategories": [
-            "topjobs/software"
+            "itpro/information-technology"
           ],
-          "title": "Information Security Engineer (1)",
-          "company": "CMS (Pvt) Ltd",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "title": "Enterprise Systems Engineer – Server, storage and virtualization",
+          "company": "Cyrus Information Technologies (Pvt) Ltd",
+          "firstSeenAt": "2026-12-09T21:34:45.880Z",
           "postedOn": "2026-12-09",
-          "location": "Colombo 2"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=26&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Software Engineer / Associate Software Engineer",
-      "company": "Afisol (Pvt) Ltd",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-09",
-      "location": "Colombo 1",
-      "id": "topjobs:1576421",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001576421&ac=DEFZZZ&ec=DEFZZZ&rid=26&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Software Engineer / Associate Software Engineer",
-          "company": "Afisol (Pvt) Ltd",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-09",
-          "location": "Colombo 1"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Full Stack Software Engineer",
-      "company": "Aexis Medical Lanka (PVT) Ltd",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-09",
-      "location": "Colombo 3",
-      "id": "topjobs:1577020",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Full Stack Software Engineer",
-          "company": "Aexis Medical Lanka (PVT) Ltd",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-09",
-          "location": "Colombo 3"
+          "postedAt": "2026-12-09T00:28:43+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -879,17 +1345,49 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/782ac40c-6ad7-4d2c-87eb-164423437df2",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16032/full-stack-software-engineer-at-aexis-medical-lanka-pvt-ltd/",
+      "title": "Full-Stack Software Engineer",
+      "company": "Aexis Medical Lanka (Pvt) Ltd",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-08",
+      "postedAt": "2026-12-08T12:11:23+05:30",
+      "location": "Colombo",
+      "employmentType": "full-time",
+      "id": "itpro:16032",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16032/full-stack-software-engineer-at-aexis-medical-lanka-pvt-ltd/",
+          "sourceCategories": [
+            "itpro/software-engineering"
+          ],
+          "title": "Full-Stack Software Engineer",
+          "company": "Aexis Medical Lanka (Pvt) Ltd",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-08",
+          "postedAt": "2026-12-08T12:11:23+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16029/software-engineer-java-net-at-vitalhub-innovations-lab/",
       "title": "Software Engineer - Java / .NET",
       "company": "VitalHub Innovations Lab",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
       "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T06:23:24.000Z",
-      "location": " · Colombo",
+      "postedAt": "2026-12-08T11:53:24+05:30",
+      "location": "Colombo",
       "employmentType": "full-time",
-      "seniority": "Junior (1+ yr)",
-      "applyUrl": "https://itpro.lk/job/16029/",
       "id": "itpro:16029",
       "groups": [
         "engineering"
@@ -913,6 +1411,20 @@
           "employmentType": "full-time",
           "seniority": "Junior (1+ yr)",
           "applyUrl": "https://itpro.lk/job/16029/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16029/software-engineer-java-net-at-vitalhub-innovations-lab/",
+          "sourceCategories": [
+            "itpro/software-engineering"
+          ],
+          "title": "Software Engineer - Java / .NET",
+          "company": "VitalHub Innovations Lab",
+          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "postedOn": "2026-12-08",
+          "postedAt": "2026-12-08T11:53:24+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -992,7 +1504,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=35&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=45&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
       "company": "KOMODO Development Pvt Ltd",
       "firstSeenAt": "2026-12-09T21:34:45.880Z",
@@ -1025,7 +1537,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=35&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=45&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1304,17 +1816,15 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/0ee47527-d21a-4560-bc90-51596cd90947",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16019/forward-deployed-ai-engineer-at-docupath/",
       "title": "Forward Deployed AI Engineer",
       "company": "Docupath",
       "firstSeenAt": "2026-12-07T13:24:23.071Z",
       "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T05:30:28.000Z",
-      "location": " · Colombo",
+      "postedAt": "2026-12-07T11:00:28+05:30",
+      "location": "Colombo",
       "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://itpro.lk/job/16019/",
       "id": "itpro:16019",
       "groups": [
         "ai_data"
@@ -1338,6 +1848,20 @@
           "employmentType": "full-time",
           "seniority": "Mid (2+ yrs)",
           "applyUrl": "https://itpro.lk/job/16019/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16019/forward-deployed-ai-engineer-at-docupath/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "Forward Deployed AI Engineer",
+          "company": "Docupath",
+          "firstSeenAt": "2026-12-07T13:24:23.071Z",
+          "postedOn": "2026-12-07",
+          "postedAt": "2026-12-07T11:00:28+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -1417,15 +1941,15 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/ad118c08-60db-47c4-8a7a-c34b7400484f",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16012/experienced-ai-automation-specialist-expression-of-interest-at-dc-group/",
       "title": "Experienced AI Automation Specialist - Expression of Interest",
       "company": "D&C Group",
       "firstSeenAt": "2026-12-07T13:24:23.071Z",
       "postedOn": "2026-12-06",
-      "postedAt": "2026-12-06T10:11:10.000Z",
-      "location": " · Remote",
-      "applyUrl": "https://itpro.lk/job/16012/",
+      "postedAt": "2026-12-06T15:41:10+05:30",
+      "location": "Remote",
+      "employmentType": "contract",
       "id": "itpro:16012",
       "groups": [
         "ai_data"
@@ -1447,6 +1971,20 @@
           "postedAt": "2026-12-06T10:11:10.000Z",
           "location": " · Remote",
           "applyUrl": "https://itpro.lk/job/16012/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16012/experienced-ai-automation-specialist-expression-of-interest-at-dc-group/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "Experienced AI Automation Specialist - Expression of Interest",
+          "company": "D&C Group",
+          "firstSeenAt": "2026-12-07T13:24:23.071Z",
+          "postedOn": "2026-12-06",
+          "postedAt": "2026-12-06T15:41:10+05:30",
+          "location": "Remote",
+          "employmentType": "contract"
         }
       ]
     },
@@ -1528,7 +2066,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=65&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "System Engineer - Uga Resorts (1)",
       "company": "Uga Resorts",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -1544,7 +2082,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=65&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1557,16 +2095,15 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/03b3ffe0-6d6f-4651-9dad-15cc8718bfb5",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16004/web-system-administrator-at-sivasakthy/",
       "title": "Web & System Administrator",
       "company": "Sivasakthy",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
       "postedOn": "2026-12-05",
-      "postedAt": "2026-12-05T08:28:09.000Z",
-      "location": " · Vavuniya",
+      "postedAt": "2026-12-05T13:58:09+05:30",
+      "location": "Vavuniya",
       "employmentType": "full-time",
-      "applyUrl": "https://itpro.lk/job/16004/",
       "id": "itpro:16004",
       "groups": [
         "devops_cloud"
@@ -1589,6 +2126,20 @@
           "location": " · Vavuniya",
           "employmentType": "full-time",
           "applyUrl": "https://itpro.lk/job/16004/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16004/web-system-administrator-at-sivasakthy/",
+          "sourceCategories": [
+            "itpro/information-technology"
+          ],
+          "title": "Web & System Administrator",
+          "company": "Sivasakthy",
+          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "postedOn": "2026-12-05",
+          "postedAt": "2026-12-05T13:58:09+05:30",
+          "location": "Vavuniya",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -1851,17 +2402,15 @@
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/cffb9710-b055-4ccc-bc50-eeef9f4b7b0d",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/15994/full-stack-developer-ai-at-tilli/",
       "title": "Full-Stack Developer (AI)",
       "company": "Tilli",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
       "postedOn": "2026-12-04",
-      "postedAt": "2026-12-04T12:06:26.000Z",
-      "location": "",
+      "postedAt": "2026-12-04T17:36:26+05:30",
+      "location": "Remote",
       "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://itpro.lk/job/15994/",
       "id": "itpro:15994",
       "groups": [
         "engineering"
@@ -1886,21 +2435,33 @@
           "employmentType": "full-time",
           "seniority": "Mid (2+ yrs)",
           "applyUrl": "https://itpro.lk/job/15994/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/15994/full-stack-developer-ai-at-tilli/",
+          "sourceCategories": [
+            "itpro/software-engineering"
+          ],
+          "title": "Full-Stack Developer (AI)",
+          "company": "Tilli",
+          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "postedOn": "2026-12-04",
+          "postedAt": "2026-12-04T17:36:26+05:30",
+          "location": "Remote",
+          "employmentType": "full-time"
         }
       ]
     },
     {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/4fc4f27f-e42c-47a0-b45f-02ed76dc5533",
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/15993/web-developer-at-stalione-lanka-pvt-ltd/",
       "title": "Web Developer",
       "company": "Stalione Lanka (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
       "postedOn": "2026-12-04",
-      "postedAt": "2026-12-04T11:39:08.000Z",
-      "location": " · Colombo",
+      "postedAt": "2026-12-04T17:09:08+05:30",
+      "location": "Colombo",
       "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://itpro.lk/job/15993/",
       "id": "itpro:15993",
       "groups": [
         "engineering"
@@ -1924,6 +2485,20 @@
           "employmentType": "full-time",
           "seniority": "Mid (2+ yrs)",
           "applyUrl": "https://itpro.lk/job/15993/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/15993/web-developer-at-stalione-lanka-pvt-ltd/",
+          "sourceCategories": [
+            "itpro/web-development"
+          ],
+          "title": "Web Developer",
+          "company": "Stalione Lanka (Pvt) Ltd",
+          "firstSeenAt": "2026-12-08T10:11:50.965Z",
+          "postedOn": "2026-12-04",
+          "postedAt": "2026-12-04T17:09:08+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -2153,7 +2728,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=59&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=69&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Full-Stack Software Developer",
       "company": "eHathcare Solutions Pvt Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -2185,7 +2760,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=59&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579070&ac=DEFZZZ&ec=DEFZZZ&rid=69&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
