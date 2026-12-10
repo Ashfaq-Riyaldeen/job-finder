@@ -11,7 +11,7 @@ const employment = /^(?:full[ _-]?time|part[ _-]?time|contract|temporary|intern(
 
 export function parseCategoryPage(html) {
   const $ = load(html);
-  const heading = clean($('h1').text()).match(/^([\d,]+) active jobs found$/i);
+  const heading = clean($('h1').text()).match(/^([\d,]+) active jobs? found$/i);
   if (!heading) throw new Error('Category structure changed');
   const total = Number(heading[1].replaceAll(',', ''));
   const items = [];
