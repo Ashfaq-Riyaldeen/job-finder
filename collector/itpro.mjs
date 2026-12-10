@@ -2,7 +2,7 @@ import { load } from 'cheerio';
 import { ITPRO_CATEGORIES, STREAMS, groupsFor, cleanListing, listingIdentity } from '../shared/sources.mjs';
 import { isRecentPosting, postingDate } from '../shared/eligibility.mjs';
 import { safeUrl } from '../shared/feed.mjs';
-import { createSourceTransport } from './source-transport.mjs';
+import { createItproMcpClient, McpError } from './itpro-mcp.mjs';
 
 const clean = value => String(value || '').replace(/\s+/g, ' ').trim();
 export function parseItproFeed(html) {
@@ -49,46 +49,96 @@ export function parseItproDetail(html, expectedUrl) {
   if (target) result.applyUrl = target;
   return result;
 }
-async function categoryLinks(request, category) {
-  const start = `https://itpro.lk/jobs/${category}/`, queue = [start], visited = new Set(), jobs = new Set();
-  while (queue.length) {
-    const url = queue.shift(); if (visited.has(url)) continue;
-    if (visited.size >= 10) throw new Error('Pagination budget exceeded');
-    visited.add(url);
-    const $ = load(await (await request(url)).text());
-    if (!$('h1').text().includes('Jobs')) throw new Error('Changed category page');
-    $('a[href]').each((_, e) => {
-      const target = new URL($(e).attr('href'), start);
-      if (target.origin !== 'https://itpro.lk') return;
-      if (/^\/job\/\d+\/[a-z0-9-]+\/$/i.test(target.pathname)) jobs.add(cleanListing(target.href));
-      if (target.pathname === new URL(start).pathname && target.search && [...target.searchParams].every(([key, value]) => ['p', 'page'].includes(key) && /^\d+$/.test(value))) queue.push(target.href);
-    });
-  }
-  return [...jobs];
+// Mappings verified against ITPro's public category/type selectors and RSS exports.
+export const ITPRO_CATEGORY_IDS = { 21: 'software-engineering', 42: 'web-development', 37: 'information-technology', 44: 'devops-cloud', 18: 'ai-and-data' };
+export const ITPRO_WORK_TYPES = { 1: 'full-time', 2: 'part-time', 3: 'freelance', 4: 'internship', 8: 'contract' };
+export const ITPRO_SEARCH_TERMS = ['engineer', 'developer', 'analyst', 'scientist', 'consultant', 'specialist', 'administrator', 'sre'];
+export function itproPostedAt(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d\d-\d\d \d\d:\d\d:\d\d$/.test(value)) throw new McpError('MCP_JOB_DATE');
+  // created_on matches the source RSS pubDate, which explicitly carries +0530.
+  const result = `${value.replace(' ', 'T')}+05:30`;
+  if (!postingDate(result)) throw new McpError('MCP_JOB_DATE');
+  return result;
 }
-export async function collectItpro({ request = createSourceTransport('itpro'), now = Date.now(), categories = ITPRO_CATEGORIES } = {}) {
-  const streams = {}, details = new Map();
-  const detail = async url => {
-    const id = listingIdentity(url).id;
-    if (!details.has(id)) details.set(id, parseItproDetail(await (await request(url)).text(), url));
-    return details.get(id);
-  };
-  for (const category of categories) {
-    const key = `itpro/${category}`, allowed = STREAMS[key].groups;
-    try {
-      const feed = parseItproFeed(await (await request(`https://itpro.lk/rss/${category}/`)).text());
-      const dates = feed.map(item => Date.parse(item.postedAt));
-      if (dates.some((date, index) => index && date > dates[index - 1])) throw new Error('Unordered RSS feed');
-      // RSS is capped at 25. If it does not reach the cutoff, exhaust public category pagination.
-      const truncated = feed.length >= 25 && feed.every(item => isRecentPosting(item.postedAt, now));
-      const candidates = truncated ? (await categoryLinks(request, category)).map(listingUrl => ({ listingUrl })) : feed.filter(item => isRecentPosting(item.postedAt, now) && groupsFor(item, allowed).length);
-      const items = [], observations = [];
-      for (const candidate of candidates) {
-        const item = await detail(candidate.listingUrl); observations.push(item);
-        if (item.sriLankaEligible && groupsFor(item, allowed).length && isRecentPosting(item.postedAt, now) && (!item.closesOn || item.closesOn >= postingDate(new Date(now).toISOString()))) items.push(item);
+function jobId(value) {
+  const id = Number(value); if (!Number.isSafeInteger(id) || id <= 0) throw new McpError('MCP_JOB_ID'); return id;
+}
+function employment(value) {
+  if (typeof value !== 'string') throw new McpError('MCP_JOB_TYPE');
+  const normalized = value.toLowerCase().replace(/[ _-]/g, '');
+  const type = Object.values(ITPRO_WORK_TYPES).find(type => type.replaceAll('-', '') === normalized);
+  if (!type) throw new McpError('MCP_JOB_TYPE'); return type;
+}
+export function itproSriLankaLocation(value) {
+  if (typeof value !== 'string' || !clean(value)) throw new McpError('MCP_JOB_LOCATION');
+  const text = clean(value);
+  // ITPro restricts its published opportunities to applicants able to work in Sri Lanka.
+  if (/^(?:remote|remote\s*[-/,·]\s*sri lanka|sri lanka\s*[-/,·]\s*remote)$/i.test(text)) return true;
+  if (/\b(?:foreign|overseas|india|dubai|singapore|australia|canada|united kingdom|united states|remote|eu only|us only)\b/i.test(text)) return false;
+  return /\b(?:sri lanka|colombo|gampaha|kalutara|kandy|matale|nuwara eliya|galle|matara|hambantota|jaffna|kilinochchi|mannar|vavuniya|mullaitivu|batticaloa|ampara|trincomalee|kurunegala|puttalam|anuradhapura|polonnaruwa|badulla|monaragala|ratnapura|kegalle|dehiwala|nugegoda|maharagama|malabe|kaduwela|kadawatha|kadawata|wattala|moratuwa|panadura|horana|peliyagoda|kelaniya|katunayake|negombo|nawala|rajagiriya|battaramulla|thalawathugoda|pannipitiya|mount lavinia|boralesgamuwa|borella|athurugiriya|biyagama|seeduwa|ragama|thulhiriya|embilipitiya)\b/i.test(text);
+}
+function searchCandidate(row, now) {
+  const id = jobId(row?.id);
+  if (typeof row.title !== 'string' || !clean(row.title)) throw new McpError('MCP_JOB_TITLE');
+  const title = clean(row.title);
+  if (!groupsFor({title}).length) return null;
+  const postedAt = itproPostedAt(row.created_on);
+  if (!isRecentPosting(postedAt, now)) return null;
+  const employmentType = employment(row.type);
+  if (row.type_var_name != null && employment(row.type_var_name) !== employmentType) throw new McpError('MCP_JOB_TYPE');
+  const sriLankaEligible = itproSriLankaLocation(row.location);
+  if (!sriLankaEligible || !groupsFor({title,employmentType}).length) return null;
+  const listingUrl = cleanListing(row.job_url);
+  if (listingIdentity(listingUrl).id !== `itpro:${id}`) throw new McpError('MCP_JOB_ID');
+  if (row.company != null && typeof row.company !== 'string') throw new McpError('MCP_JOB_COMPANY');
+  return { id, title, company: clean(row.company), listingUrl, postedAt, employmentType, location: clean(row.location), sriLankaEligible };
+}
+async function search(client, query, now, diagnostic) {
+  // Relevance/spotlight ordering is not chronological. Every page must be read.
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const ids = new Set(), candidates = new Map(); let changed = false;
+    for (let page = 1; ; page++) {
+      const data = await client.callTool('search_jobs', {query,page,per_page:20});
+      if (!Array.isArray(data.jobs) || data.page !== page || typeof data.has_more !== 'boolean' || !Number.isInteger(data.per_page) || data.per_page < 1 || data.jobs.length > data.per_page || data.count !== data.jobs.length || data.has_more && !data.jobs.length) throw new McpError('MCP_PAGINATION');
+      for (const row of data.jobs) {
+        const id = jobId(row?.id); if (ids.has(id)) { changed = true; break; } ids.add(id);
+        const candidate = searchCandidate(row, now); if (candidate) candidates.set(id,candidate);
       }
-      streams[key] = { outcome: 'success', complete: true, items, observations };
-    } catch (error) { streams[key] = { outcome: 'partial', complete: false, items: [], ...(error.code === 'SOURCE_CHALLENGE' ? { reason: 'security-challenge' } : {}) }; }
+      diagnostic({stage:'search',query,page,rows:data.jobs.length,candidates:candidates.size});
+      if (changed) break;
+      if (!data.has_more) return candidates;
+    }
+    if (attempt) throw new McpError('MCP_CATALOG_CHANGED');
+    diagnostic({stage:'retry-search',query});
   }
-  return streams;
+}
+export async function collectItpro({ client = createItproMcpClient(), now = Date.now(), categories = ITPRO_CATEGORIES, diagnostic = () => {} } = {}) {
+  const streams = Object.fromEntries(categories.map(category => [`itpro/${category}`,{outcome:'success',complete:true,items:[],observations:[]}]));
+  try {
+    if (categories.some(category => !ITPRO_CATEGORIES.includes(category))) throw new McpError('MCP_CATEGORY');
+    const candidates = new Map();
+    for (const query of ITPRO_SEARCH_TERMS) for (const [id,candidate] of await search(client,query,now,diagnostic)) {
+      if (candidates.has(id) && JSON.stringify(candidates.get(id)) !== JSON.stringify(candidate)) throw new McpError('MCP_CATALOG_CHANGED');
+      candidates.set(id,candidate);
+    }
+    for (const [id,candidate] of candidates) {
+      const data = await client.callTool('get_job_details',{job_id:id});
+      if (jobId(data.id) !== id || !Number.isSafeInteger(Number(data.category_id)) || Number(data.category_id) < 1) throw new McpError('MCP_JOB_ID');
+      const category = ITPRO_CATEGORY_IDS[Number(data.category_id)];
+      if (!category || !categories.includes(category)) continue;
+      const key = `itpro/${category}`, type = ITPRO_WORK_TYPES[Number(data.type_id)];
+      if (!type || typeof data.title !== 'string' || data.company != null && typeof data.company !== 'string' || clean(data.title) !== candidate.title || clean(data.company) !== candidate.company || itproPostedAt(data.created_on) !== candidate.postedAt || type !== candidate.employmentType) throw new McpError('MCP_CATALOG_CHANGED');
+      const {id:unused,...item} = candidate;
+      // Deliberately ignore description, website, logos and private/application fields.
+      streams[key].observations.push(item);
+      if (groupsFor(item,STREAMS[key].groups).length) streams[key].items.push(item);
+      diagnostic({stage:'detail',category});
+    }
+    diagnostic({stage:'complete',...client.stats?.(),jobs:Object.values(streams).reduce((sum,stream)=>sum+stream.items.length,0)});
+    return streams;
+  } catch (error) {
+    const known = error instanceof McpError ? error.code : error?.code === 'SOURCE_CHALLENGE' ? 'SOURCE_CHALLENGE' : 'MCP_COLLECTION';
+    diagnostic({stage:'incomplete',code:known,...client.stats?.()});
+    return Object.fromEntries(categories.map(category => [`itpro/${category}`,{outcome:'partial',complete:false,items:[],...(known==='SOURCE_CHALLENGE'?{reason:'security-challenge'}:{})}]));
+  }
 }

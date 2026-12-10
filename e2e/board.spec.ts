@@ -31,6 +31,21 @@ import { SOURCE_GROUPS } from '../shared/categories.mjs';
 import { emptyFeed } from '../shared/feed.mjs';
 import { reconcileSources } from '../collector/multi-pipeline.mjs';
 import { STREAMS } from '../shared/sources.mjs';
+test('refreshes recovered ITPro jobs and clears the former challenge and stale messages',async({page})=>{
+ const stamp='2026-12-10T12:00:00Z',later='2026-12-10T12:01:00Z';await page.clock.install({time:new Date(stamp)});
+ const results:Record<string,any>=Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+ const blocked={...results};for(const key of Object.keys(STREAMS).filter(key=>key.startsWith('itpro/')))blocked[key]={outcome:'partial',complete:false,reason:'security-challenge',items:[]};
+ let next=reconcileSources(emptyFeed(),{},blocked,stamp);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'9'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:next.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:next.status}));
+ await page.goto('/');await page.locator('details.source-health summary').click();await expect(page.getByText(/Source security challenge \(HTTP 403\)/)).toBeVisible();
+ results['itpro/software-engineering'].items=[{title:'Software Developer',company:'Synthetic',listingUrl:'https://itpro.lk/job/42/synthetic/',postedAt:stamp,employmentType:'full-time',location:'Colombo'}];
+ next=reconcileSources(next.feed,next.ledger,results,later,next.status);await page.clock.fastForward(60010);
+ await page.getByRole('button',{name:'Refresh feed'}).click();await expect(page.getByRole('heading',{name:'Software Developer',exact:true})).toBeVisible();
+ await expect(page.getByText(/Source security challenge \(HTTP 403\)/)).toHaveCount(0);
+ const itpro=page.locator('.source-health > div').filter({has:page.getByText('ITPro',{exact:true})});
+ await expect(itpro.getByText('software engineering: success',{exact:true})).toBeVisible();await expect(itpro).not.toContainText('Not yet refreshed');await expect(itpro).not.toContainText('Stale or unavailable');
+});
 test('renders multi-source date-only listings, pending providers, and filters seven dates',async({page})=>{
  const stamp='2026-12-08T06:30:00Z';await page.clock.install({time:new Date(stamp)});
  const results:Record<string,any>=Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
