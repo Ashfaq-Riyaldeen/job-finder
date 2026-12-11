@@ -41,6 +41,10 @@ it('retains failed-source jobs, first-seen dates, exact source provenance and pr
  expect(failed.feed.jobs).toEqual(first.feed.jobs);expect(sourceMembership(first.feed.jobs[0])).toEqual(['lever']);
  const expired=reconcileSources(first.feed,first.ledger,{},'2026-12-17T18:30:00Z',first.status);expect(expired.feed.jobs).toEqual([]);expect(expired.ledger.entries).toEqual({});
 });
+it('rejects a posting assigned to the wrong employer board',()=>{
+ const results=all();results['lever/rws'].items=[{title:'Software Engineer',company:'Synthetic',listingUrl:'https://jobs.lever.co/weloglobal/same-id',postedAt:date}];
+ const next=reconcileSources(emptyFeed(),{},results,stamp);expect(next.status.streams['lever/rws'].outcome).not.toBe('success');expect(next.feed.jobs).toEqual([]);
+});
 it('requires a real publication date and explicit Sri Lankan eligibility',()=>{
  for(const value of ['2026-12-10 12:00:00','2026-12-10T12:00:00',undefined,'yesterday'])expect(()=>sourceDate(value)).toThrow();
  expect(sourceDate('2026-12-10')).toEqual({postedOn:'2026-12-10'});expect(sourceDate(Date.parse(date))).toHaveProperty('postedAt');

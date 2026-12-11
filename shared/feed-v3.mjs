@@ -14,6 +14,7 @@ export function validateRecord(record, updatedAt) {
     || typeof record.title !== 'string' || !record.title.trim() || typeof record.company !== 'string'
     || !Array.isArray(record.sourceCategories) || !record.sourceCategories.length || new Set(record.sourceCategories).size !== record.sourceCategories.length
     || record.sourceCategories.some(key => STREAMS[key]?.source !== record.source)
+    || (['greenhouse','lever','smartrecruiters','workday'].includes(record.source) && record.sourceCategories.some(key=>recordKey(record).split(':')[1]!==STREAMS[key].category))
     || !postingDate(record.postedOn) || record.postedOn.length !== 10 || !isRecentPosting(record.postedAt || record.postedOn, Date.parse(updatedAt))
     || (record.postedAt != null && (!iso(record.postedAt) || postingDate(record.postedAt) !== record.postedOn))
     || (record.applyUrl != null && !url(record.applyUrl)) || ['location','employmentType','seniority'].some(key => record[key] != null && typeof record[key] !== 'string')
