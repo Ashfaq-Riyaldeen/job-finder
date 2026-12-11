@@ -6,7 +6,7 @@ import { reconcileSources } from '../collector/multi-pipeline.mjs';
 import { collectAts } from '../collector/ats.mjs';
 import { collectExpanded,runPool } from '../collector/expanded-sources.mjs';
 import { sourceDate,localLocation,embeddedJson,jsonLdJob,createExpandedTransport,approvedTarget,candidate } from '../collector/expanded-common.mjs';
-import { parseHotjobsDetail,parseIkmanListing,parseIkmanDetail,parseJobekaListing,parseGovernmentJobs,collectDreamjobs } from '../collector/job-boards.mjs';
+import { parseHotjobsDetail,parseIkmanListing,parseIkmanDetail,parseJobekaListing,parseGovernmentJobs,collectDreamjobs,collectJobeka } from '../collector/job-boards.mjs';
 
 const stamp='2026-12-11T10:00:00Z',now=Date.parse(stamp),date='2026-12-10T12:00:00+05:30';
 const data=(extra={})=>({'@type':'JobPosting',title:'Software Engineer',hiringOrganization:{name:'Synthetic'},datePosted:date,employmentType:'FULL_TIME',jobLocation:{address:{addressLocality:'Colombo',addressCountry:'LK'}},...extra});
@@ -106,6 +106,12 @@ it('reads JobEka next links and distinguishes an empty DreamJobs section from ch
 it('extracts GovernmentJobs publication dates without copying attachments or contacts',()=>{
  const html='<title>Government Job Vacancies</title><div class="grid-view product"><h5><a href="vacancy_details.php?aid=YWJj">Software Engineer - Synthetic Ministry</a></h5>Published Date: 2026-12-10 Closing Date: 2026-12-20 <a href="mailto:private@example.com">Email</a></div>';
  const row=parseGovernmentJobs(html)[0];expect(row.postedOn).toBe('2026-12-10');expect(row.company).toBe('Synthetic Ministry');expect(JSON.stringify(row)).not.toContain('private@');
+});
+it('traverses long JobEka history without mistaking a page cap for a complete scan',async()=>{
+ let pages=0;const request=async input=>{
+  const url=new URL(input),page=Number(url.searchParams.get('page')||1);if(url.searchParams.get('keyword')!=='engineer')return'<title>JobEka</title><p>No results found</p>';
+  pages++;return `<title>JobEka</title><div class="job-list-item"><a href="/jobs/old-software-engineer-${page}"><h2>Software Engineer</h2></a> 2020-01-01</div>${page<161?`<a rel="next" href="?keyword=engineer&page=${page+1}">Next</a>`:''}`;
+ };expect((await collectJobeka({request,now})).items).toEqual([]);expect(pages).toBe(161);
 });
 it('limits pool concurrency and contains individual collector errors',async()=>{
  let active=0,max=0;const tasks=Array.from({length:9},()=>async()=>{active++;max=Math.max(max,active);await new Promise(resolve=>setTimeout(resolve,1));active--;return{complete:true};});

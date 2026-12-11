@@ -42,9 +42,10 @@ export function parseJobekaListing(html,base){
 }
 export async function collectJobeka({request=createExpandedTransport(),now=Date.now()}={}){
  const found=new Map(),today=postingDate(new Date(now).toISOString());
- for(const term of TERMS){let url=`https://jobeka.lk/jobs?keyword=${term}`;const pages=new Set();
+ for(const term of TERMS){let url=`https://jobeka.lk/jobs?keyword=${term}`;const pages=new Set(),seen=new Set();
   for(let page=0;url;page++){
-   check(page<160&&!pages.has(url),'pagination');pages.add(url);const result=parseJobekaListing(await request(url),url);
+   check(page<300&&!pages.has(url),'pagination');pages.add(url);const result=parseJobekaListing(await request(url),url);
+   const fresh=result.rows.filter(row=>!seen.has(row.listingUrl));check(!result.rows.length||fresh.length,'pagination');result.rows.forEach(row=>seen.add(row.listingUrl));
    for(const row of result.rows)if(groupsFor(row).length&&!row.expired&&(!row.closesOn||row.closesOn>=today))found.set(listingIdentity(row.listingUrl).id,row);
    url=result.next;
   }
