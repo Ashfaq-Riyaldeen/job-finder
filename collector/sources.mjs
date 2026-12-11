@@ -3,12 +3,15 @@ import { collectItpro } from './itpro.mjs';
 import { collectTopjobs } from './topjobs.mjs';
 import { SOURCE_GROUPS } from '../shared/categories.mjs';
 import { ITPRO_CATEGORIES } from '../shared/sources.mjs';
+import { EXPANDED_KEYS,collectExpandedStream,runPool } from './expanded-sources.mjs';
 
 export async function collectSources() {
-  const results = await Promise.allSettled([collectAllEight5(), collectItpro({diagnostic:event=>console.log(`ITPro ${JSON.stringify(event)}`)}), collectTopjobs()]);
-  const failed = () => ({ outcome: 'failed', complete: false, items: [] });
-  const eight5 = results[0].status === 'fulfilled' ? results[0].value.categories : Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key => [key, failed()]));
-  const itpro = results[1].status === 'fulfilled' ? results[1].value : Object.fromEntries(ITPRO_CATEGORIES.map(key => [`itpro/${key}`, failed()]));
-  const topjobs = results[2].status === 'fulfilled' ? results[2].value : { 'topjobs/software': failed() };
-  return { streams: { ...Object.fromEntries(Object.entries(eight5).map(([key, value]) => [`eight5/${key}`, value])), ...itpro, ...topjobs } };
+ const failed=()=>({outcome:'failed',complete:false,items:[]}),deadline=Date.now()+55*60000;
+ const tasks=[
+  async()=>{try{const data=await collectAllEight5();return Object.fromEntries(Object.entries(data.categories).map(([key,value])=>[`eight5/${key}`,value]));}catch{return Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key=>[`eight5/${key}`,failed()]));}},
+  async()=>{try{return await collectItpro({diagnostic:event=>console.log(`ITPro ${JSON.stringify(event)}`)});}catch{return Object.fromEntries(ITPRO_CATEGORIES.map(key=>[`itpro/${key}`,failed()]));}},
+  async()=>{try{return await collectTopjobs();}catch{return{'topjobs/software':failed()};}},
+  ...EXPANDED_KEYS.map(key=>async()=>{const result=process.env.EXPANDED_SOURCES_ENABLED==='true'?await collectExpandedStream(key,{deadline}):{outcome:'pending',complete:false,items:[]};console.log(`Source ${JSON.stringify({source:key,outcome:result.outcome,jobs:result.items.length,reason:result.reason})}`);return{[key]:result};}),
+ ];
+ return{streams:Object.assign({},...await runPool(tasks,4))};
 }

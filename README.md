@@ -128,3 +128,38 @@ MCP `created_on` values are interpreted in Asia/Colombo (UTC+05:30), verified ag
 Run a read-only source check with `node collector/verify-itpro.mjs --connectivity`, or verify all five categories with `node collector/verify-itpro.mjs`. These commands print only safe progress/counts and never write data files or publish Git commits. Full collection can take several minutes because request spacing and complete pagination are intentional. The normal production command remains `npm run collect`, and GitHub Actions publishes only job-data.
 
 A successful complete refresh advances all five ITPro last-success timestamps, including categories with zero eligible jobs, and clears the former challenge warning. If the official public interface becomes unavailable, its errors remain separate from healthy providers and seven-day expiration still runs. No full descriptions, logos, contacts, session identifiers, credentials, or fixtures are published.
+
+## Expanded job sources
+
+The source inventory supplied by the owner is adapted to this board's existing four technology groups and associate/junior/graduate/regular levels. It is not a CV-matching or AI-scoring integration. There are 18 registered families including Eight5, with 14 explicitly configured employer boards. No AI model, OCR, paid API, database, browser profile, or downstream-site scraping is used.
+
+| Family | Method / configured employers | Availability |
+| --- | --- | --- |
+| Eight5, ITPro, TopJobs | Existing public collectors; ITPro uses plain read-only MCP HTTP | Retained |
+| ikmanJOBS | Public keyword searches; embedded JSON; `adDate`, never bump time | Enabled after runner verification |
+| HotJobs | Sitemap, identical duplicate JSON-LD and matching Next.js job record | Enabled after runner verification; structured country overrides misleading JSON-LD defaults |
+| JobEka | Keyword pagination, open cards and detail JSON-LD | Enabled after runner verification |
+| DreamJobs | Browse and industry pages; JobPosting metadata | Empty sections require explicit no-jobs evidence |
+| GovernmentJobs | All-vacancy cards with published date and institution | Relevant technology titles only; no ad transcription |
+| Greenhouse | INFUSE | Public board API; first publication, never update date |
+| Lever | FreeBalance, RWS TrainAI, Welo Global, Dijital Team | Public paginated postings, source creation timestamp |
+| SmartRecruiters | Q4US, IFS1, Navitas, BoschGroup | Sri Lanka filter plus country validation and released date |
+| Workday | LSEG, Sysco LABS, JLL, PwC, Unilever | Pending verification responses from the five public APIs |
+| XpressJobs | Public APIs responded locally; challenged on the GitHub runner | Pending source access and verified publication date/timezone; search dates can be null |
+| Rooster | Public POST search reachable | Pending verified publication timezone; updates do not reset publication age |
+| Ashby | No employer identifier supplied | Pending configuration |
+| Careers360 | HotJobs coming-soon page | No independent feed verified |
+| Jobber | Local timeout and HTTP 522 on the GitHub runner | Unavailable |
+| JobsNet | TLS certificate validation failed | Unavailable; TLS verification is not disabled |
+
+`shared/boards.mjs` contains the 14 public employer identifiers. `shared/sources.mjs` defines providers, streams and canonical identities. Employer IDs form part of ATS identities, and original provider memberships are retained. A source filter matches any provenance record on a deduplicated card. No fuzzy title/company merging is used.
+
+On 11 December 2026, a [read-only standard-runner verification](https://github.com/Ashfaq-Riyaldeen/job-finder/actions/runs/48774588989) completed all 14 expanded active streams, returning four eligible jobs: two JobEka and two Dijital Team postings. Other active streams completed with zero eligible jobs. JobEka exhausted 438 requests in about 17 minutes, including its 238-page engineer search history; source checks are intentionally bounded rather than truncated into a false complete snapshot. The runner also confirmed the pending-source limitations in the table above. An empty result is not a claim that the board has no jobs outside these title, seniority, country and publication-date filters.
+
+Only verified posting dates qualify for the current seven Sri Lankan calendar dates. No discovery-time, last-modified, expiry-date or undocumented timezone fallback is used. Image ads qualify only when sufficient title, employment, location and publication metadata exists outside the image. Missing required evidence is reported instead of invented. Relevant details are refreshed each day rather than permanently skipped after first discovery.
+
+There are four source workers. Expanded hosts use a shared sequential queue (1.5 seconds for HTML, 0.5 seconds for APIs), 20-second request timeouts, bounded 8 MiB responses, at most two retries with Retry-After, a 650-request/25-minute per-stream limit and a shared 55-minute collection deadline. Existing stricter budgets remain. The Actions job ceiling is 60 minutes. Pagination caps are incomplete results, never permission to remove unseen jobs. The site's current JSON/ledger retention and last-good-data rules remain unchanged.
+
+Read-only checks: `node collector/verify-sources.mjs` checks expanded active collectors; `--only lever/rws,hotjobs/technology` selects streams; `--pending` checks blocked/unconfigured families without publishing. The **Verify public job sources** workflow provides these checks on a standard GitHub runner with contents-read permission only. Tests use synthetic fixtures exclusively; they are never public results.
+
+Rollout: release the compatible website first, verify it reads the previous feed, then set the non-secret GitHub Actions repository variable `EXPANDED_SOURCES_ENABLED=true`. Before activation the new streams show pending and existing sources continue daily. The default remains false if the variable is absent. Only verified active providers participate in success/failure totals; pending families show their exact limitation separately. Daily refresh remains 06:30 UTC / noon Sri Lanka time on the public repository's free standard runner. Vercel Hobby hosts the static app; no Vercel function is used for the long scan, and job-data builds stay disabled.
