@@ -23,3 +23,17 @@ jobs:
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+  source-probe:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/feature/expanded-job-sources'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '22'
+      - run: npm ci --omit=dev --ignore-scripts
+      - run: node collector/verify-sources.mjs --pending
+      - run: node collector/verify-sources.mjs

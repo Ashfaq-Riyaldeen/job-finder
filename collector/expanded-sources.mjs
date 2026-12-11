@@ -13,11 +13,11 @@ export async function runPool(tasks,concurrency=4){
 }
 export async function collectExpandedStream(key,{now=Date.now(),deadline=Date.now()+55*60000,request=createExpandedTransport({deadline})}={}){
  const config=STREAMS[key];if(!config?.expanded)throw new Error('Unconfigured source');
- try{return collectors[config.source]?await collectors[config.source]({request,now}):await collectAts(BOARDS.find(b=>b.source===config.source&&b.id===config.category),{request,now});}catch(error){return incomplete(error);}
+ try{const result=collectors[config.source]?await collectors[config.source]({request,now}):await collectAts(BOARDS.find(b=>b.source===config.source&&b.id===config.category),{request,now});return{...result,...request.stats?.()};}catch(error){return{...incomplete(error),diagnostic:/^[a-z0-9-]{1,40}$/.test(error.code||'')?error.code:'structure',...request.stats?.()};}
 }
 export async function collectExpanded({enabled=process.env.EXPANDED_SOURCES_ENABLED==='true',keys=EXPANDED_KEYS,diagnostic=()=>{},now=Date.now()}={}){
  const deadline=Date.now()+55*60000;
- const results=await runPool(keys.map(key=>async()=>{const result=enabled?await collectExpandedStream(key,{now,deadline}):{outcome:'pending',complete:false,items:[]};diagnostic({source:key,outcome:result.outcome,jobs:result.items.length,...(result.reason?{reason:result.reason}:{})});return result;}));
+ const results=await runPool(keys.map(key=>async()=>{const result=enabled?await collectExpandedStream(key,{now,deadline}):{outcome:'pending',complete:false,items:[]};diagnostic({source:key,outcome:result.outcome,jobs:result.items.length,requests:result.requests,elapsedMs:result.elapsedMs,code:result.diagnostic,...(result.reason?{reason:result.reason}:{})});return result;}));
  return Object.fromEntries(keys.map((key,index)=>[key,results[index]]));
 }
 // Read-only checks for all entries which cannot currently supply verified jobs.

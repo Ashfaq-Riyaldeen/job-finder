@@ -70,6 +70,7 @@ export function createExpandedTransport({fetchImpl=fetch,wait=delay,clock=Date.n
   });hostTails.set(url.host,run.catch(()=>{}));return run;
  };
  request.json=async(url,options)=>{try{return JSON.parse(await request(url,options));}catch(error){if(error instanceof CollectionError)throw error;throw new CollectionError('json');}};
+ request.stats=()=>({requests:count,elapsedMs:clock()-started});
  return request;
 }
 export function embeddedJson(text,marker){
