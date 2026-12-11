@@ -46,8 +46,10 @@ export function reconcileSources(previous, previousLedger, results, now, priorSt
     if (success) for (const id of removed) disqualified.add(id);
     snapshots[key] = success ? items : old.filter(record => record.sourceCategories.includes(key)).map(record => ({...record,sourceCategories:[key]}));
     const priorTime = priorStatus.streams?.[key]?.lastSuccessfulRefreshAt || (config.source === 'eight5' ? priorStatus.categories?.[config.category]?.lastSuccessfulRefreshAt || (previous.schemaVersion < 3 ? previous.lastSuccessfulRefreshAt : null) : null);
-    const message = success ? 'Complete refresh.' : result?.reason === 'security-challenge' ? 'Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained.' : 'Previous eligible results retained; expired records removed.';
-    streams[key] = { outcome: success ? 'success' : result?.outcome === 'failed' || !result ? 'failed' : 'partial', lastAttemptAt: now, lastSuccessfulRefreshAt: success ? now : priorTime, message };
+    const pending=result?.outcome==='pending';
+    const reasons={'security-challenge':'Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained.','publication-date':'Publication date could not be verified for a relevant listing. Eligible previous results retained.','pagination':'Complete pagination could not be verified. Eligible previous results retained.','access':'Source request unavailable. Eligible previous results retained.'};
+    const message = success ? 'Complete refresh.' : pending?'Awaiting expanded-source activation.':reasons[result?.reason] || 'Previous eligible results retained; expired records removed.';
+    streams[key] = { outcome: success ? 'success' : pending?'pending':result?.outcome === 'failed' || !result ? 'failed' : 'partial', lastAttemptAt: now, lastSuccessfulRefreshAt: success ? now : priorTime, message };
   }
   const records = new Map();
   for (const [key,items] of Object.entries(snapshots)) for (const record of items) {
@@ -70,8 +72,9 @@ export function reconcileSources(previous, previousLedger, results, now, priorSt
     const firstSeenAt=[...members.map(record=>record.firstSeenAt),...previous.jobs.filter(job=>job.id===id).map(job=>job.firstSeenAt)].sort((a,b)=>Date.parse(a)-Date.parse(b))[0];
     for (const record of members) { record.firstSeenAt=firstSeenAt; entries[recordKey(record)]={firstSeenAt,postedOn:record.postedOn}; }
   }
-  const successful = Object.values(streams).filter(value=>value.outcome==='success').length;
-  const outcome = successful === Object.keys(STREAMS).length ? 'success' : successful ? 'partial' : 'failed';
+  const attempted=Object.values(streams).filter(value=>value.outcome!=='pending');
+  const successful = attempted.filter(value=>value.outcome==='success').length;
+  const outcome = successful === attempted.length && successful ? 'success' : successful ? 'partial' : 'failed';
   const feed = { schemaVersion:3,source:'multiple',updatedAt:now,lastSuccessfulRefreshAt:outcome==='success'?now:previous.lastSuccessfulRefreshAt,jobs:[...grouped.values()].map(makeJob).sort((a,b)=>b.postedOn.localeCompare(a.postedOn)||(b.postedAt?Date.parse(b.postedAt):0)-(a.postedAt?Date.parse(a.postedAt):0)||a.id.localeCompare(b.id)) };
   const status = {schemaVersion:3,source:'multiple',lastAttemptAt:now,outcome,message:outcome==='success'?'All active sources refreshed.':successful?'Some sources refreshed. Previous eligible results retained for others.':'Sources unavailable. Previous eligible results retained; expired data removed.',streams,providers:Object.fromEntries(Object.entries(PROVIDERS).map(([key,value])=>[key,{active:value.active,...(!value.active?{message:value.reason}:{})}]))};
   const ledger = {schemaVersion:3,entries};

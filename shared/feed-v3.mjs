@@ -1,4 +1,4 @@
-import { STREAMS, PROVIDERS, groupsFor, recordKey, originalKey, resolvedKey, cleanListing } from './sources.mjs';
+import { STREAMS, BASE_STREAMS, PROVIDERS, groupsFor, recordKey, originalKey, resolvedKey, cleanListing } from './sources.mjs';
 import { categoryLevels } from './categories.mjs';
 import { postingDate, isRecentPosting } from './eligibility.mjs';
 
@@ -14,6 +14,7 @@ export function validateRecord(record, updatedAt) {
     || typeof record.title !== 'string' || !record.title.trim() || typeof record.company !== 'string'
     || !Array.isArray(record.sourceCategories) || !record.sourceCategories.length || new Set(record.sourceCategories).size !== record.sourceCategories.length
     || record.sourceCategories.some(key => STREAMS[key]?.source !== record.source)
+    || (['greenhouse','lever','smartrecruiters','workday'].includes(record.source) && record.sourceCategories.some(key=>recordKey(record).split(':')[1]!==STREAMS[key].category))
     || !postingDate(record.postedOn) || record.postedOn.length !== 10 || !isRecentPosting(record.postedAt || record.postedOn, Date.parse(updatedAt))
     || (record.postedAt != null && (!iso(record.postedAt) || postingDate(record.postedAt) !== record.postedOn))
     || (record.applyUrl != null && !url(record.applyUrl)) || ['location','employmentType','seniority'].some(key => record[key] != null && typeof record[key] !== 'string')
@@ -21,8 +22,8 @@ export function validateRecord(record, updatedAt) {
   return record;
 }
 export function primaryRecord(records) {
-  const rank = {topjobs:0,itpro:1,eight5:2};
-  return [...records].sort((a,b) => Number(recordKey(b) === originalKey(b)) - Number(recordKey(a) === originalKey(a)) || rank[a.source]-rank[b.source] || a.listingUrl.localeCompare(b.listingUrl))[0];
+  const rank = {workday:-1,greenhouse:-1,lever:-1,smartrecruiters:-1,topjobs:0,itpro:1,eight5:2};
+  return [...records].sort((a,b) => Number(recordKey(b) === originalKey(b)) - Number(recordKey(a) === originalKey(a)) || (rank[a.source]??3)-(rank[b.source]??3) || a.listingUrl.localeCompare(b.listingUrl))[0];
 }
 export function makeJob(records) {
   const primary = primaryRecord(records), groups = groupsFor(primary,[...new Set(records.flatMap(recordGroups))]).sort();
@@ -47,15 +48,17 @@ export function validateMultiFeed(feed) {
 }
 export function validateMultiStatus(status) {
   if (!status || status.schemaVersion !== 3 || status.source !== 'multiple' || !iso(status.lastAttemptAt) || !['success','partial','failed'].includes(status.outcome) || typeof status.message !== 'string' || !status.streams || !status.providers) throw new Error('Invalid multi-source status');
-  for (const key of Object.keys(STREAMS)) {
+  if(BASE_STREAMS.some(key=>!status.streams[key])||Object.keys(status.streams).some(key=>!STREAMS[key]))throw new Error('Invalid source streams');
+  for (const key of Object.keys(status.streams)) {
     const stream = status.streams[key];
-    if (!stream || !['success','partial','failed'].includes(stream.outcome) || !iso(stream.lastAttemptAt) || !(stream.lastSuccessfulRefreshAt === null || iso(stream.lastSuccessfulRefreshAt)) || typeof stream.message !== 'string') throw new Error('Invalid source freshness');
+    if (!stream || !['success','partial','failed','pending'].includes(stream.outcome) || !iso(stream.lastAttemptAt) || !(stream.lastSuccessfulRefreshAt === null || iso(stream.lastSuccessfulRefreshAt)) || typeof stream.message !== 'string') throw new Error('Invalid source freshness');
   }
-  for (const [key, provider] of Object.entries(PROVIDERS)) if (!status.providers[key] || status.providers[key].active !== provider.active || (!provider.active && status.providers[key].message !== provider.reason)) throw new Error('Invalid provider status');
+  for (const [key,state] of Object.entries(status.providers)) if(!PROVIDERS[key]||typeof state.active!=='boolean'||state.message!=null&&typeof state.message!=='string')throw new Error('Invalid provider status');
+  if(['eight5','itpro','topjobs','rooster'].some(key=>!status.providers[key]))throw new Error('Missing provider status');
   return status;
 }
 export function validateLedger(ledger) {
   if (!ledger || ledger.schemaVersion !== 3 || !ledger.entries || Array.isArray(ledger.entries)) throw new Error('Invalid seen ledger');
-  for (const [id, value] of Object.entries(ledger.entries)) if (!/^(?:eight5|itpro|topjobs):[\w-]+$/.test(id) || !iso(value?.firstSeenAt) || !postingDate(value.postedOn) || value.postedOn.length !== 10 || Object.keys(value).some(key => !['firstSeenAt', 'postedOn'].includes(key))) throw new Error('Invalid seen entry');
+  for (const [id, value] of Object.entries(ledger.entries)) if (!PROVIDERS[id.split(':')[0]]?.active || !/^[a-z0-9]+:[\w.-]+(?::[\w-]+)?$/.test(id) || !iso(value?.firstSeenAt) || !postingDate(value.postedOn) || value.postedOn.length !== 10 || Object.keys(value).some(key => !['firstSeenAt', 'postedOn'].includes(key))) throw new Error('Invalid seen entry');
   return ledger;
 }
