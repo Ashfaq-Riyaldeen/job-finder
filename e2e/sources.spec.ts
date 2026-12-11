@@ -1,0 +1,32 @@
+import {test,expect} from '@playwright/test';
+import {emptyFeed} from '../shared/feed.mjs';
+import {STREAMS,BASE_STREAMS} from '../shared/sources.mjs';
+import {reconcileSources} from '../collector/multi-pipeline.mjs';
+const stamp='2026-12-11T10:00:00Z';
+const states=()=>Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+test('combines source, category, date and search filters with cross-source provenance',async({page})=>{
+ await page.clock.install({time:new Date(stamp)});const results:any=states();
+ results['lever/rws'].items=[{title:'Associate Software Engineer',company:'Synthetic ATS',location:'Colombo',postedAt:stamp,listingUrl:'https://jobs.lever.co/rws/test-job'}];
+ results['jobeka/technology'].items=[{title:'Associate Software Engineer',company:'Synthetic ATS',location:'Colombo',postedAt:stamp,listingUrl:'https://jobeka.lk/jobs/associate-software-engineer-42',applyUrl:'https://jobs.lever.co/rws/test-job'}];
+ results['itpro/ai-and-data'].items=[{title:'Junior Data Analyst',company:'Synthetic data',postedAt:stamp,listingUrl:'https://itpro.lk/job/42/test/'}];
+ const data=reconcileSources(emptyFeed(),{},results,stamp);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'a'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:data.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:data.status}));
+ await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
+ await page.getByRole('combobox',{name:'Job source',exact:true}).selectOption('jobeka');await expect(page.locator('article')).toHaveCount(1);
+ await expect(page.locator('article').getByText('Lever',{exact:true})).toBeVisible();await expect(page.locator('article').getByText('JobEka',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Associate',exact:true}).click();await page.getByRole('combobox',{name:'Listing date'}).selectOption('0');await page.getByRole('searchbox').fill('Synthetic ATS');await expect(page.locator('article')).toHaveCount(1);
+ await page.getByRole('button',{name:/^ML, AI/}).click();await expect(page.locator('article')).toHaveCount(0);
+ await page.getByRole('button',{name:'Clear filters',exact:true}).click();await expect(page.getByRole('combobox',{name:'Job source',exact:true})).toHaveValue('all');await expect(page.locator('article')).toHaveCount(2);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+test('reads the previous status format and labels added sources awaiting first refresh',async({page})=>{
+ await page.clock.install({time:new Date(stamp)});const data=reconcileSources(emptyFeed(),{},states(),stamp);
+ for(const key of Object.keys(data.status.streams))if(!BASE_STREAMS.includes(key))delete data.status.streams[key];
+ for(const key of Object.keys(data.status.providers))if(!['eight5','itpro','topjobs','rooster'].includes(key))delete data.status.providers[key];
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'b'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:data.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:data.status}));
+ await page.goto('/');await expect(page.getByRole('alert')).toHaveCount(0);await page.locator('details.source-health summary').click();
+ const jobeka=page.locator('.source-health > div').filter({has:page.getByText('JobEka',{exact:true})});await expect(jobeka).toContainText('Awaiting first refresh.');
+ await expect(page.getByText('Workday: pending',{exact:true})).toBeVisible();await expect(page.getByText('JobsNet: pending',{exact:true})).toBeVisible();
+});
