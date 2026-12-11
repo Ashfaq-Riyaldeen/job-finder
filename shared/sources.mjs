@@ -6,7 +6,7 @@ export const PROVIDERS = {
   itpro: { label: 'ITPro', url: 'https://itpro.lk/', active: true },
   topjobs: { label: 'TopJobs', url: 'https://www.topjobs.lk/', active: true },
   rooster: { label: 'Rooster', url: 'https://rooster.jobs/', active: false, reason: 'Pending: a reliable publication date and timezone have not been verified.' },
-  xpressjobs: {label:'XpressJobs',url:'https://xpress.jobs/',active:false,reason:'Pending: search dates are null and detail creation timestamps have no verified timezone/publication meaning.'},
+  xpressjobs: {label:'XpressJobs',url:'https://xpress.jobs/',active:false,reason:'Pending: the GitHub runner received a security challenge. Local search dates were null and detail timestamps have no verified timezone/publication meaning.'},
   ikman: {label:'ikmanJOBS',url:'https://ikman.lk/en/ads/sri-lanka/jobs',active:true},
   hotjobs: {label:'HotJobs',url:'https://hotjobs.lk/',active:true},
   jobeka: {label:'JobEka',url:'https://jobeka.lk/jobs',active:true},
@@ -18,7 +18,7 @@ export const PROVIDERS = {
   workday: {label:'Workday',url:'https://www.workday.com/',active:false,reason:'Pending: the five configured employer APIs returned verification responses (HTTP 429). No challenge bypass is attempted.'},
   ashby: {label:'Ashby',url:'https://jobs.ashbyhq.com/',active:false,reason:'Pending: no employer board was supplied. No organization identifier is guessed.'},
   careers360: {label:'Careers360',url:'https://careers360.lk/',active:false,reason:'Unavailable: the supplied site shows a HotJobs coming-soon page, not an independent job feed.'},
-  jobber: {label:'Jobber',url:'https://jobber.lk/',active:false,reason:'Unavailable: public requests timed out; no functioning listing interface has been verified.'},
+  jobber: {label:'Jobber',url:'https://jobber.lk/',active:false,reason:'Unavailable: local requests timed out and the GitHub runner received HTTP 522; no functioning feed has been verified.'},
   jobsnet: {label:'JobsNet',url:'https://jobsnet.lk/',active:false,reason:'Unavailable: TLS certificate validation failed. Certificate verification remains enabled.'},
 };
 export const ITPRO_CATEGORIES = ['software-engineering', 'web-development', 'information-technology', 'devops-cloud', 'ai-and-data'];

@@ -145,11 +145,11 @@ The source inventory supplied by the owner is adapted to this board's existing f
 | Lever | FreeBalance, RWS TrainAI, Welo Global, Dijital Team | Public paginated postings, source creation timestamp |
 | SmartRecruiters | Q4US, IFS1, Navitas, BoschGroup | Sri Lanka filter plus country validation and released date |
 | Workday | LSEG, Sysco LABS, JLL, PwC, Unilever | Pending verification responses from the five public APIs |
-| XpressJobs | Public search and published-job APIs reachable | Pending verified publication date/timezone; search dates can be null |
+| XpressJobs | Public APIs responded locally; challenged on the GitHub runner | Pending source access and verified publication date/timezone; search dates can be null |
 | Rooster | Public POST search reachable | Pending verified publication timezone; updates do not reset publication age |
 | Ashby | No employer identifier supplied | Pending configuration |
 | Careers360 | HotJobs coming-soon page | No independent feed verified |
-| Jobber | Public site timed out | Unavailable |
+| Jobber | Local timeout and HTTP 522 on the GitHub runner | Unavailable |
 | JobsNet | TLS certificate validation failed | Unavailable; TLS verification is not disabled |
 
 `shared/boards.mjs` contains the 14 public employer identifiers. `shared/sources.mjs` defines providers, streams and canonical identities. Employer IDs form part of ATS identities, and original provider memberships are retained. A source filter matches any provenance record on a deduplicated card. No fuzzy title/company merging is used.
