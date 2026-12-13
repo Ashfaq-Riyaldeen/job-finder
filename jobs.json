@@ -1,16 +1,16 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-12T08:42:56.363Z",
-  "lastSuccessfulRefreshAt": "2026-12-12T08:42:56.363Z",
+  "updatedAt": "2026-12-13T22:11:05.712Z",
+  "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
   "jobs": [
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=9&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Software Engineer",
       "company": "Aexis Medical Lanka (PVT) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-12",
+      "postedOn": "2026-12-13",
       "location": "Colombo 3",
       "id": "topjobs:1577020",
       "groups": [
@@ -22,66 +22,21 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=9&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
           "title": "Full Stack Software Engineer",
           "company": "Aexis Medical Lanka (PVT) Ltd",
           "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-12",
+          "postedOn": "2026-12-13",
           "location": "Colombo 3"
         }
       ]
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Associate Web Developer",
-      "company": "eBEYONDS (Pvt) Ltd",
-      "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-12",
-      "location": "Pannipitiya",
-      "id": "topjobs:1580939",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/bd528b64-1d00-482d-b19e-70779f4b883e",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Associate Web Developer",
-          "company": "eBEYONDS Pvt Ltd",
-          "firstSeenAt": "2026-12-10T13:24:17.926Z",
-          "postedOn": "2026-12-10",
-          "postedAt": "2026-12-10T10:06:08.213Z",
-          "location": " · Pannipitiya",
-          "seniority": "Junior",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ"
-        },
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Associate Web Developer",
-          "company": "eBEYONDS (Pvt) Ltd",
-          "firstSeenAt": "2026-12-10T13:24:17.926Z",
-          "postedOn": "2026-12-12",
-          "location": "Pannipitiya"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=10&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Embedded Software Engineer",
       "company": "Custom Denning Sri Lanka",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -97,7 +52,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=10&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -369,7 +324,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Information Security Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -385,7 +340,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -399,7 +354,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=18&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Agentic AI Software Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -416,7 +371,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=18&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -588,6 +543,42 @@
           "employmentType": "full-time",
           "seniority": "Junior (1+ yr)",
           "applyUrl": "https://www.linkedin.com/jobs/view/4499341808"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/bd528b64-1d00-482d-b19e-70779f4b883e",
+      "title": "Associate Web Developer",
+      "company": "eBEYONDS Pvt Ltd",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T10:06:08.213Z",
+      "location": " · Pannipitiya",
+      "seniority": "Junior",
+      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ",
+      "id": "topjobs:1580939",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/bd528b64-1d00-482d-b19e-70779f4b883e",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Associate Web Developer",
+          "company": "eBEYONDS Pvt Ltd",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T10:06:08.213Z",
+          "location": " · Pannipitiya",
+          "seniority": "Junior",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ"
         }
       ]
     },
@@ -930,7 +921,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Developer (Java & React)",
       "company": "Fortunaglobal (Pvt) Limited",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -963,7 +954,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1918,7 +1909,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=59&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=56&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
       "company": "KOMODO Development Pvt Ltd",
       "firstSeenAt": "2026-12-09T21:34:45.880Z",
@@ -1951,7 +1942,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=59&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=56&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1959,551 +1950,6 @@
           "company": "KOMODO Development Pvt Ltd",
           "firstSeenAt": "2026-12-09T21:34:45.880Z",
           "postedOn": "2026-12-08",
-          "location": "Colombo"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/1ea521c4-b226-4c31-a0f6-748786fe2f57",
-      "title": "Exceptional Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
-      "company": "Nextjob",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T16:18:55.000Z",
-      "location": " · Remote",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://rooster.jobs/jobs/520246",
-      "id": "rooster:520246",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/1ea521c4-b226-4c31-a0f6-748786fe2f57",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "Exceptional Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
-          "company": "Nextjob",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T16:18:55.000Z",
-          "location": " · Remote",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://rooster.jobs/jobs/520246"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/fa756599-e5af-4ad2-ade8-0a6597cf3b4f",
-      "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
-      "company": "Nextjob",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T16:11:40.000Z",
-      "location": " · Remote",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://rooster.jobs/jobs/520245",
-      "id": "rooster:520245",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/fa756599-e5af-4ad2-ade8-0a6597cf3b4f",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
-          "company": "Nextjob",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T16:11:40.000Z",
-          "location": " · Remote",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://rooster.jobs/jobs/520245"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/e1944a73-3a3c-4e8f-b0b9-0ad56ef8920f",
-      "title": "AI Engineer",
-      "company": "JIT Resourcing & Consultancy Services",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T10:59:12.000Z",
-      "location": " · Remote",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498426090",
-      "id": "eight5:e1944a73-3a3c-4e8f-b0b9-0ad56ef8920f",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/e1944a73-3a3c-4e8f-b0b9-0ad56ef8920f",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "AI Engineer",
-          "company": "JIT Resourcing & Consultancy Services",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T10:59:12.000Z",
-          "location": " · Remote",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4498426090"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/bf9497f6-3391-48b1-9bd5-d845c0508a2c",
-      "title": "Front-End Developer (React.js)",
-      "company": "Axionic Labs",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T10:50:15.000Z",
-      "location": " · Remote",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498421172",
-      "id": "eight5:bf9497f6-3391-48b1-9bd5-d845c0508a2c",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/bf9497f6-3391-48b1-9bd5-d845c0508a2c",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Front-End Developer (React.js)",
-          "company": "Axionic Labs",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T10:50:15.000Z",
-          "location": " · Remote",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4498421172"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/686b75d6-b3f3-4143-b23d-d33ffcd98902",
-      "title": "Software Engineer/ Senior Software Engineer (Java & React)",
-      "company": "Frontwalker Sri Lanka",
-      "firstSeenAt": "2026-12-07T10:56:44.299Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T07:39:28.000Z",
-      "location": " · Western Province",
-      "employmentType": "full-time",
-      "seniority": "Senior (2+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496436582",
-      "id": "eight5:686b75d6-b3f3-4143-b23d-d33ffcd98902",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/686b75d6-b3f3-4143-b23d-d33ffcd98902",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Software Engineer/ Senior Software Engineer (Java & React)",
-          "company": "Frontwalker Sri Lanka",
-          "firstSeenAt": "2026-12-07T10:56:44.299Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T07:39:28.000Z",
-          "location": " · Western Province",
-          "employmentType": "full-time",
-          "seniority": "Senior (2+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4496436582"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/83eae3aa-7735-4e76-bfd8-e87bad6aca8f",
-      "title": "Software Engineer - Frontend (React.js / Next.js)",
-      "company": "Lassana Group of Companies",
-      "firstSeenAt": "2026-12-07T10:56:44.299Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T06:25:50.000Z",
-      "location": " · Colombo District, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498078305",
-      "id": "eight5:83eae3aa-7735-4e76-bfd8-e87bad6aca8f",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/83eae3aa-7735-4e76-bfd8-e87bad6aca8f",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Software Engineer - Frontend (React.js / Next.js)",
-          "company": "Lassana Group of Companies",
-          "firstSeenAt": "2026-12-07T10:56:44.299Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T06:25:50.000Z",
-          "location": " · Colombo District, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4498078305"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/76a9ca66-bfe0-491e-ac0c-2f5c583b9472",
-      "title": "Associate Data Engineer",
-      "company": "CuSolid",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T05:48:38.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Junior",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499233039",
-      "id": "eight5:76a9ca66-bfe0-491e-ac0c-2f5c583b9472",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/76a9ca66-bfe0-491e-ac0c-2f5c583b9472",
-          "sourceCategories": [
-            "eight5/data_science"
-          ],
-          "title": "Associate Data Engineer",
-          "company": "CuSolid",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T05:48:38.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Junior",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4499233039"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16019/forward-deployed-ai-engineer-at-docupath/",
-      "title": "Forward Deployed AI Engineer",
-      "company": "Docupath",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T11:00:28+05:30",
-      "location": "Colombo",
-      "employmentType": "full-time",
-      "id": "itpro:16019",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/0ee47527-d21a-4560-bc90-51596cd90947",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "Forward Deployed AI Engineer",
-          "company": "Docupath",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T05:30:28.000Z",
-          "location": " · Colombo",
-          "employmentType": "full-time",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://itpro.lk/job/16019/"
-        },
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16019/forward-deployed-ai-engineer-at-docupath/",
-          "sourceCategories": [
-            "itpro/ai-and-data"
-          ],
-          "title": "Forward Deployed AI Engineer",
-          "company": "Docupath",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T11:00:28+05:30",
-          "location": "Colombo",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/ffc06621-4cfc-4955-ab0a-4dca12aa7b79",
-      "title": "Associate Consultant - Azure Kubernetes",
-      "company": "HCLTech Sri Lanka",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T05:16:16.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498072395",
-      "id": "eight5:ffc06621-4cfc-4955-ab0a-4dca12aa7b79",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/ffc06621-4cfc-4955-ab0a-4dca12aa7b79",
-          "sourceCategories": [
-            "eight5/cloud",
-            "eight5/devops"
-          ],
-          "title": "Associate Consultant - Azure Kubernetes",
-          "company": "HCLTech Sri Lanka",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T05:16:16.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4498072395"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/89590a98-7e69-4254-bc99-aa9960c1ba6e",
-      "title": "Machine Learning Engineer",
-      "company": "IronOne",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-07",
-      "postedAt": "2026-12-07T04:23:36.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Junior (1+ yr)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498035904",
-      "id": "eight5:89590a98-7e69-4254-bc99-aa9960c1ba6e",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/89590a98-7e69-4254-bc99-aa9960c1ba6e",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "Machine Learning Engineer",
-          "company": "IronOne",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-07",
-          "postedAt": "2026-12-07T04:23:36.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Junior (1+ yr)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4498035904"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16012/experienced-ai-automation-specialist-expression-of-interest-at-dc-group/",
-      "title": "Experienced AI Automation Specialist - Expression of Interest",
-      "company": "D&C Group",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-06",
-      "postedAt": "2026-12-06T15:41:10+05:30",
-      "location": "Remote",
-      "employmentType": "contract",
-      "id": "itpro:16012",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/ad118c08-60db-47c4-8a7a-c34b7400484f",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "Experienced AI Automation Specialist - Expression of Interest",
-          "company": "D&C Group",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-06",
-          "postedAt": "2026-12-06T10:11:10.000Z",
-          "location": " · Remote",
-          "applyUrl": "https://itpro.lk/job/16012/"
-        },
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16012/experienced-ai-automation-specialist-expression-of-interest-at-dc-group/",
-          "sourceCategories": [
-            "itpro/ai-and-data"
-          ],
-          "title": "Experienced AI Automation Specialist - Expression of Interest",
-          "company": "D&C Group",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-06",
-          "postedAt": "2026-12-06T15:41:10+05:30",
-          "location": "Remote",
-          "employmentType": "contract"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/9f018013-689c-411f-b12b-8e1c4ef622af",
-      "title": "System Engineer - Uga Resorts",
-      "company": "Uga Resorts",
-      "firstSeenAt": "2026-12-07T13:24:23.071Z",
-      "postedOn": "2026-12-06",
-      "postedAt": "2026-12-06T06:38:00.720Z",
-      "location": " · Colombo",
-      "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000439&jc=0001579270&ec=0000000581",
-      "id": "topjobs:1579270",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/9f018013-689c-411f-b12b-8e1c4ef622af",
-          "sourceCategories": [
-            "eight5/devops"
-          ],
-          "title": "System Engineer - Uga Resorts",
-          "company": "Uga Resorts",
-          "firstSeenAt": "2026-12-07T13:24:23.071Z",
-          "postedOn": "2026-12-06",
-          "postedAt": "2026-12-06T06:38:00.720Z",
-          "location": " · Colombo",
-          "employmentType": "full-time",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000439&jc=0001579270&ec=0000000581"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/a89794be-b8af-4a08-adf9-3cb2341e36f1",
-      "title": "Associate Software Engineer",
-      "company": "Nexentra",
-      "firstSeenAt": "2026-12-07T10:56:44.299Z",
-      "postedOn": "2026-12-06",
-      "postedAt": "2026-12-06T05:36:29.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Junior",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497785233",
-      "id": "eight5:a89794be-b8af-4a08-adf9-3cb2341e36f1",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/a89794be-b8af-4a08-adf9-3cb2341e36f1",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Associate Software Engineer",
-          "company": "Nexentra",
-          "firstSeenAt": "2026-12-07T10:56:44.299Z",
-          "postedOn": "2026-12-06",
-          "postedAt": "2026-12-06T05:36:29.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Junior",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4497785233"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=79&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "System Engineer - Uga Resorts (1)",
-      "company": "Uga Resorts",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-06",
-      "location": "Colombo",
-      "id": "topjobs:1579271",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001579271&ac=0000000439&ec=0000000581&rid=79&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "System Engineer - Uga Resorts (1)",
-          "company": "Uga Resorts",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-06",
           "location": "Colombo"
         }
       ]
