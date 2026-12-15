@@ -1,18 +1,57 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-13T22:11:05.712Z",
+  "updatedAt": "2026-12-15T02:32:41.010Z",
   "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
   "jobs": [
     {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=9&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Full Stack Software Engineer",
-      "company": "Aexis Medical Lanka (PVT) Ltd",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-13",
-      "location": "Colombo 3",
-      "id": "topjobs:1577020",
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/22f4b85a-7ff4-4c32-973a-9ef1121f3744",
+      "title": "Data Analyst",
+      "company": "Sri Lanka Insurance Life",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-15",
+      "postedAt": "2026-12-15T01:58:54.000Z",
+      "location": " · Colombo",
+      "seniority": "Junior (1+ yr)",
+      "applyUrl": "https://jobseeker.lk/?p=40265",
+      "id": "eight5:22f4b85a-7ff4-4c32-973a-9ef1121f3744",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/22f4b85a-7ff4-4c32-973a-9ef1121f3744",
+          "sourceCategories": [
+            "eight5/data_science"
+          ],
+          "title": "Data Analyst",
+          "company": "Sri Lanka Insurance Life",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-15",
+          "postedAt": "2026-12-15T01:58:54.000Z",
+          "location": " · Colombo",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://jobseeker.lk/?p=40265"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/0d8e8050-2ade-4144-990c-31f35063a9b2",
+      "title": "Full Stack Developer (Next.js)",
+      "company": "Purplenimo",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-15",
+      "postedAt": "2026-12-14T21:35:30.000Z",
+      "location": " · Remote",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502238305",
+      "id": "eight5:0d8e8050-2ade-4144-990c-31f35063a9b2",
       "groups": [
         "engineering"
       ],
@@ -21,22 +60,227 @@
       ],
       "sourceRecords": [
         {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001577020&ac=DEFZZZ&ec=DEFZZZ&rid=9&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/0d8e8050-2ade-4144-990c-31f35063a9b2",
           "sourceCategories": [
-            "topjobs/software"
+            "eight5/fullstack"
           ],
-          "title": "Full Stack Software Engineer",
-          "company": "Aexis Medical Lanka (PVT) Ltd",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-13",
-          "location": "Colombo 3"
+          "title": "Full Stack Developer (Next.js)",
+          "company": "Purplenimo",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-15",
+          "postedAt": "2026-12-14T21:35:30.000Z",
+          "location": " · Remote",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4502238305"
         }
       ]
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=10&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=4&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Associate Web Developer",
+      "company": "eBEYONDS (Pvt) Ltd",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-15",
+      "location": "Pannipitiya",
+      "id": "topjobs:1580939",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/bd528b64-1d00-482d-b19e-70779f4b883e",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Associate Web Developer",
+          "company": "eBEYONDS Pvt Ltd",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T10:06:08.213Z",
+          "location": " · Pannipitiya",
+          "seniority": "Junior",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ"
+        },
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=4&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Associate Web Developer",
+          "company": "eBEYONDS (Pvt) Ltd",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-15",
+          "location": "Pannipitiya"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/0e1c67d3-0500-4bd1-9df6-d20a159fa5f4",
+      "title": "NETWORK ENGINEER -NOC OPERATOR",
+      "company": "Synex Group",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-14",
+      "postedAt": "2026-12-14T13:24:48.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Mid (2+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501231444",
+      "id": "eight5:0e1c67d3-0500-4bd1-9df6-d20a159fa5f4",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/0e1c67d3-0500-4bd1-9df6-d20a159fa5f4",
+          "sourceCategories": [
+            "eight5/devops"
+          ],
+          "title": "NETWORK ENGINEER -NOC OPERATOR",
+          "company": "Synex Group",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-14",
+          "postedAt": "2026-12-14T13:24:48.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4501231444"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/5153a9b7-c6dc-4aa0-8973-4d8c57924d9e",
+      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+      "company": "ORYSYS Limited",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-14",
+      "postedAt": "2026-12-14T07:29:52.970Z",
+      "location": " · Colombo 3",
+      "seniority": "Senior (3+ yrs)",
+      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581895&ec=DEFZZZ",
+      "id": "topjobs:1581895",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/5153a9b7-c6dc-4aa0-8973-4d8c57924d9e",
+          "sourceCategories": [
+            "eight5/fullstack"
+          ],
+          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+          "company": "ORYSYS Limited",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-14",
+          "postedAt": "2026-12-14T07:29:52.970Z",
+          "location": " · Colombo 3",
+          "seniority": "Senior (3+ yrs)",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581895&ec=DEFZZZ"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/d5cde391-0098-4679-bf82-2ef3e37699ad",
+      "title": "Security Operations Consultant",
+      "company": "DeltaSpike",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-14",
+      "postedAt": "2026-12-14T07:02:20.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior (1+ yr)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500966122",
+      "id": "eight5:d5cde391-0098-4679-bf82-2ef3e37699ad",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/d5cde391-0098-4679-bf82-2ef3e37699ad",
+          "sourceCategories": [
+            "eight5/security"
+          ],
+          "title": "Security Operations Consultant",
+          "company": "DeltaSpike",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-14",
+          "postedAt": "2026-12-14T07:02:20.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4500966122"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Data Analyst",
+      "company": "SLIC Life Limited",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-14",
+      "location": "Colombo 2",
+      "id": "topjobs:1581854",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/76b63823-0df0-4a53-85c2-a5064d68a38f",
+          "sourceCategories": [
+            "eight5/data_science"
+          ],
+          "title": "Data Analyst",
+          "company": "SLIC Life Limited",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-14",
+          "postedAt": "2026-12-14T07:29:52.970Z",
+          "location": " · Colombo 2",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581854&ec=DEFZZZ"
+        },
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Data Analyst",
+          "company": "SLIC Life Limited",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-14",
+          "location": "Colombo 2"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=26&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Embedded Software Engineer",
       "company": "Custom Denning Sri Lanka",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -52,7 +296,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=10&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=26&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -324,7 +568,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=41&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Information Security Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -340,7 +584,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=41&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -354,7 +598,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Agentic AI Software Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -371,7 +615,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -543,42 +787,6 @@
           "employmentType": "full-time",
           "seniority": "Junior (1+ yr)",
           "applyUrl": "https://www.linkedin.com/jobs/view/4499341808"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/bd528b64-1d00-482d-b19e-70779f4b883e",
-      "title": "Associate Web Developer",
-      "company": "eBEYONDS Pvt Ltd",
-      "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-10",
-      "postedAt": "2026-12-10T10:06:08.213Z",
-      "location": " · Pannipitiya",
-      "seniority": "Junior",
-      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ",
-      "id": "topjobs:1580939",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/bd528b64-1d00-482d-b19e-70779f4b883e",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Associate Web Developer",
-          "company": "eBEYONDS Pvt Ltd",
-          "firstSeenAt": "2026-12-10T13:24:17.926Z",
-          "postedOn": "2026-12-10",
-          "postedAt": "2026-12-10T10:06:08.213Z",
-          "location": " · Pannipitiya",
-          "seniority": "Junior",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ"
         }
       ]
     },
@@ -921,7 +1129,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=44&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Developer (Java & React)",
       "company": "Fortunaglobal (Pvt) Limited",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -954,7 +1162,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=44&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1485,472 +1693,6 @@
           "postedAt": "2026-12-09T00:28:43+05:30",
           "location": "Colombo",
           "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/cdcf7bc8-56c1-403f-ae59-e8d392b2d7ae",
-      "title": "AI / ML Engineer",
-      "company": "Surge Global",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T15:31:02.000Z",
-      "location": " · Colombo",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://rooster.jobs/jobs/520258",
-      "id": "rooster:520258",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/cdcf7bc8-56c1-403f-ae59-e8d392b2d7ae",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "AI / ML Engineer",
-          "company": "Surge Global",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T15:31:02.000Z",
-          "location": " · Colombo",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://rooster.jobs/jobs/520258"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/6138bd2d-23eb-48fb-98e3-9abd80398fc7",
-      "title": "Web Developer",
-      "company": "THE SM RECORDS",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T13:16:42.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "part-time",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499002075",
-      "id": "eight5:6138bd2d-23eb-48fb-98e3-9abd80398fc7",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/6138bd2d-23eb-48fb-98e3-9abd80398fc7",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Web Developer",
-          "company": "THE SM RECORDS",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T13:16:42.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "part-time",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4499002075"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/3838454c-c3b6-4104-bae8-9fb4be7a4aed",
-      "title": "Full Stack Software Engineer",
-      "company": "Aexis Medical Lanka (Pvt) Ltd",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T13:01:35.000Z",
-      "location": "",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://jobseeker.lk/?p=39913",
-      "id": "eight5:3838454c-c3b6-4104-bae8-9fb4be7a4aed",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/3838454c-c3b6-4104-bae8-9fb4be7a4aed",
-          "sourceCategories": [
-            "eight5/fullstack",
-            "eight5/software_engineering"
-          ],
-          "title": "Full Stack Software Engineer",
-          "company": "Aexis Medical Lanka (Pvt) Ltd",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T13:01:35.000Z",
-          "location": "",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://jobseeker.lk/?p=39913"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/e9122d92-a462-4bfc-8d95-8b1e446b3181",
-      "title": "Associate System Engineer",
-      "company": "CBL Corporate Services (Pvt) Ltd",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T11:26:23.794Z",
-      "location": " · Pannipitiya",
-      "seniority": "Junior (1+ yr)",
-      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580020&ec=DEFZZZ",
-      "id": "topjobs:1580020",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/e9122d92-a462-4bfc-8d95-8b1e446b3181",
-          "sourceCategories": [
-            "eight5/devops"
-          ],
-          "title": "Associate System Engineer",
-          "company": "CBL Corporate Services (Pvt) Ltd",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T11:26:23.794Z",
-          "location": " · Pannipitiya",
-          "seniority": "Junior (1+ yr)",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580020&ec=DEFZZZ"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/90a6916f-e88a-4114-8edc-1cb9a1e71b50",
-      "title": "Database Administrator - MongoDB DBA | System Administrator - AWS | Linux | Windows",
-      "company": "KOMODO Development Pvt Ltd",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T11:26:23.794Z",
-      "location": " · Colombo",
-      "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580052&ec=DEFZZZ",
-      "id": "topjobs:1580052",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/90a6916f-e88a-4114-8edc-1cb9a1e71b50",
-          "sourceCategories": [
-            "eight5/devops"
-          ],
-          "title": "Database Administrator - MongoDB DBA | System Administrator - AWS | Linux | Windows",
-          "company": "KOMODO Development Pvt Ltd",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T11:26:23.794Z",
-          "location": " · Colombo",
-          "employmentType": "full-time",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580052&ec=DEFZZZ"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/75f643b1-c146-4f62-aa4e-a52b3803c33a",
-      "title": "Junior AI & Automation Specialist",
-      "company": "Disaster Care Capital",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T11:11:03.000Z",
-      "location": " · Remote",
-      "employmentType": "full-time",
-      "seniority": "Junior",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499864053",
-      "id": "eight5:75f643b1-c146-4f62-aa4e-a52b3803c33a",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "junior"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/75f643b1-c146-4f62-aa4e-a52b3803c33a",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "Junior AI & Automation Specialist",
-          "company": "Disaster Care Capital",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T11:11:03.000Z",
-          "location": " · Remote",
-          "employmentType": "full-time",
-          "seniority": "Junior",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4499864053"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/86175aa3-602c-42c4-8801-ec3db3ce865b",
-      "title": "Associate Software Engineer (MERN Stack & AI)",
-      "company": "ZinCaT Technology",
-      "firstSeenAt": "2026-12-08T10:40:11.964Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T09:56:31.000Z",
-      "location": " · Colombo District, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Junior",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496898947",
-      "id": "eight5:86175aa3-602c-42c4-8801-ec3db3ce865b",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/86175aa3-602c-42c4-8801-ec3db3ce865b",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Associate Software Engineer (MERN Stack & AI)",
-          "company": "ZinCaT Technology",
-          "firstSeenAt": "2026-12-08T10:40:11.964Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T09:56:31.000Z",
-          "location": " · Colombo District, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Junior",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4496898947"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16032/full-stack-software-engineer-at-aexis-medical-lanka-pvt-ltd/",
-      "title": "Full-Stack Software Engineer",
-      "company": "Aexis Medical Lanka (Pvt) Ltd",
-      "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T12:11:23+05:30",
-      "location": "Colombo",
-      "employmentType": "full-time",
-      "id": "itpro:16032",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16032/full-stack-software-engineer-at-aexis-medical-lanka-pvt-ltd/",
-          "sourceCategories": [
-            "itpro/software-engineering"
-          ],
-          "title": "Full-Stack Software Engineer",
-          "company": "Aexis Medical Lanka (Pvt) Ltd",
-          "firstSeenAt": "2026-12-10T13:24:17.926Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T12:11:23+05:30",
-          "location": "Colombo",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16029/software-engineer-java-net-at-vitalhub-innovations-lab/",
-      "title": "Software Engineer - Java / .NET",
-      "company": "VitalHub Innovations Lab",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T11:53:24+05:30",
-      "location": "Colombo",
-      "employmentType": "full-time",
-      "id": "itpro:16029",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/782ac40c-6ad7-4d2c-87eb-164423437df2",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Software Engineer - Java / .NET",
-          "company": "VitalHub Innovations Lab",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T06:23:24.000Z",
-          "location": " · Colombo",
-          "employmentType": "full-time",
-          "seniority": "Junior (1+ yr)",
-          "applyUrl": "https://itpro.lk/job/16029/"
-        },
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16029/software-engineer-java-net-at-vitalhub-innovations-lab/",
-          "sourceCategories": [
-            "itpro/software-engineering"
-          ],
-          "title": "Software Engineer - Java / .NET",
-          "company": "VitalHub Innovations Lab",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T11:53:24+05:30",
-          "location": "Colombo",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/758e3d9f-a440-4a46-81dc-7b93162951df",
-      "title": "Backend Developer (Java Spring Boot)",
-      "company": "Axionic Labs",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T03:36:46.000Z",
-      "location": " · Remote",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496832585",
-      "id": "eight5:758e3d9f-a440-4a46-81dc-7b93162951df",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/758e3d9f-a440-4a46-81dc-7b93162951df",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Backend Developer (Java Spring Boot)",
-          "company": "Axionic Labs",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T03:36:46.000Z",
-          "location": " · Remote",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4496832585"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/05bc59f3-c0e4-4d34-9fec-98b6286bd683",
-      "title": "DevOps Engineer",
-      "company": "Dijital Team",
-      "firstSeenAt": "2026-12-08T10:11:50.965Z",
-      "postedOn": "2026-12-08",
-      "postedAt": "2026-12-08T03:21:27.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498677543",
-      "id": "eight5:05bc59f3-c0e4-4d34-9fec-98b6286bd683",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/05bc59f3-c0e4-4d34-9fec-98b6286bd683",
-          "sourceCategories": [
-            "eight5/devops"
-          ],
-          "title": "DevOps Engineer",
-          "company": "Dijital Team",
-          "firstSeenAt": "2026-12-08T10:11:50.965Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T03:21:27.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4498677543"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=56&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
-      "company": "KOMODO Development Pvt Ltd",
-      "firstSeenAt": "2026-12-09T21:34:45.880Z",
-      "postedOn": "2026-12-08",
-      "location": "Colombo",
-      "id": "topjobs:1580058",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/62eaff69-5bad-4826-82c5-6a359b1261ff",
-          "sourceCategories": [
-            "eight5/fullstack",
-            "eight5/software_engineering"
-          ],
-          "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
-          "company": "KOMODO Development Pvt Ltd",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "postedAt": "2026-12-08T11:26:23.794Z",
-          "location": " · Colombo",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580058&ec=DEFZZZ"
-        },
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580058&ac=DEFZZZ&ec=DEFZZZ&rid=56&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Full Stack Backend Developer - PHP | Laravel | Full Stack Web Developer - ReactJS | Laravel | JavaScript",
-          "company": "KOMODO Development Pvt Ltd",
-          "firstSeenAt": "2026-12-09T21:34:45.880Z",
-          "postedOn": "2026-12-08",
-          "location": "Colombo"
         }
       ]
     }

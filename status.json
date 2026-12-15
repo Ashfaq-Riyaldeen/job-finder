@@ -1,86 +1,86 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-  "outcome": "success",
-  "message": "All active sources refreshed.",
+  "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+  "outcome": "partial",
+  "message": "Some sources refreshed. Previous eligible results retained for others.",
   "streams": {
     "eight5/software_engineering": {
-      "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
+      "outcome": "partial",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
       "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
-      "message": "Complete refresh."
+      "message": "Previous eligible results retained; expired records removed."
     },
     "eight5/fullstack": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "eight5/devops": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "eight5/cloud": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "eight5/ml_ai": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "eight5/data_science": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "eight5/security": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "itpro/software-engineering": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "itpro/web-development": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "itpro/information-technology": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "itpro/devops-cloud": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "itpro/ai-and-data": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     },
     "topjobs/software": {
       "outcome": "success",
-      "lastAttemptAt": "2026-12-13T22:11:05.712Z",
-      "lastSuccessfulRefreshAt": "2026-12-13T22:11:05.712Z",
+      "lastAttemptAt": "2026-12-15T02:32:41.010Z",
+      "lastSuccessfulRefreshAt": "2026-12-15T02:32:41.010Z",
       "message": "Complete refresh."
     }
   },
