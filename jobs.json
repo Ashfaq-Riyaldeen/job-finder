@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-16T12:15:17.083Z",
-  "lastSuccessfulRefreshAt": "2026-12-16T12:15:17.083Z",
+  "updatedAt": "2026-12-16T15:45:11.470Z",
+  "lastSuccessfulRefreshAt": "2026-12-16T15:45:11.470Z",
   "jobs": [
     {
       "source": "eight5",
@@ -343,7 +343,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=17&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Web Developer",
       "company": "eBEYONDS (Pvt) Ltd",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -374,7 +374,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=17&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -388,7 +388,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
       "company": "ORYSYS Limited",
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
@@ -420,7 +420,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -434,7 +434,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data & AI Engineer",
       "company": "Thevaki Industries (Pvt) Ltd",
       "firstSeenAt": "2026-12-16T12:15:17.083Z",
@@ -450,7 +450,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -459,6 +459,38 @@
           "firstSeenAt": "2026-12-16T12:15:17.083Z",
           "postedOn": "2026-12-16",
           "location": "Batticaloa, Colombo"
+        }
+      ]
+    },
+    {
+      "source": "workday",
+      "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Software-Engineer_R270991",
+      "title": "Software Engineer",
+      "company": "Sysco LABS",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-16",
+      "location": "Sysco LABS - Sri Lanka",
+      "employmentType": "Full time",
+      "id": "workday:sysco:R270991",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "workday",
+          "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Software-Engineer_R270991",
+          "sourceCategories": [
+            "workday/sysco"
+          ],
+          "title": "Software Engineer",
+          "company": "Sysco LABS",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-16",
+          "location": "Sysco LABS - Sri Lanka",
+          "employmentType": "Full time"
         }
       ]
     },
@@ -969,8 +1001,40 @@
       ]
     },
     {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=40531",
+      "title": "EXPERIENCED REACT NATIVE MOBILE APP DEVELOPER",
+      "company": "Nascent Grow (Pvt) Ltd",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-15",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:40531",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=40531",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "EXPERIENCED REACT NATIVE MOBILE APP DEVELOPER",
+          "company": "Nascent Grow (Pvt) Ltd",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-15",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data Analyst (AI & Business Analytics)",
       "company": "Company Name Withheld",
       "firstSeenAt": "2026-12-16T02:37:05.801Z",
@@ -1000,7 +1064,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1382,7 +1446,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=40&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data Analyst",
       "company": "SLIC Life Limited",
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
@@ -1413,7 +1477,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=40&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1427,7 +1491,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=50&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=47&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Embedded Software Engineer",
       "company": "Custom Denning Sri Lanka",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -1443,7 +1507,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=50&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=47&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1715,7 +1779,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=61&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Information Security Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -1731,7 +1795,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=61&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1745,7 +1809,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=52&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Agentic AI Software Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -1762,7 +1826,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=52&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1771,6 +1835,38 @@
           "firstSeenAt": "2026-12-12T08:42:56.363Z",
           "postedOn": "2026-12-11",
           "location": "Colombo 2"
+        }
+      ]
+    },
+    {
+      "source": "workday",
+      "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Engineer---Data-Engineering_R272633",
+      "title": "Engineer - Data Engineering",
+      "company": "Sysco LABS",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-11",
+      "location": "Sysco LABS - Sri Lanka",
+      "employmentType": "Full time",
+      "id": "workday:sysco:R272633",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "workday",
+          "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Engineer---Data-Engineering_R272633",
+          "sourceCategories": [
+            "workday/sysco"
+          ],
+          "title": "Engineer - Data Engineering",
+          "company": "Sysco LABS",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-11",
+          "location": "Sysco LABS - Sri Lanka",
+          "employmentType": "Full time"
         }
       ]
     },
@@ -2309,8 +2405,200 @@
       ]
     },
     {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38123",
+      "title": "TEST SOFTWARE ENGINEER",
+      "company": "Variosystems",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10",
+      "location": "Gampaha, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:38123",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38123",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "TEST SOFTWARE ENGINEER",
+          "company": "Variosystems",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-10",
+          "location": "Gampaha, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38134",
+      "title": "FULL?STACK DEVELOPER",
+      "company": "TECEZE",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10",
+      "location": "Jaffna, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:38134",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38134",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "FULL?STACK DEVELOPER",
+          "company": "TECEZE",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-10",
+          "location": "Jaffna, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38137",
+      "title": "FULL STACK ENGINEER",
+      "company": "Variosystems",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10",
+      "location": "Gampaha, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:38137",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38137",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "FULL STACK ENGINEER",
+          "company": "Variosystems",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-10",
+          "location": "Gampaha, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38142",
+      "title": "NETWORK OPERATIONS ENGINEER",
+      "company": "Envoy Ortus",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:38142",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38142",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "NETWORK OPERATIONS ENGINEER",
+          "company": "Envoy Ortus",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-10",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38148",
+      "title": "SYSTEMS OPERATIONS ENGINEER",
+      "company": "GXA",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:38148",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38148",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "SYSTEMS OPERATIONS ENGINEER",
+          "company": "GXA",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-10",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38151",
+      "title": "NETWORK INFRASTRUCTURE ENGINEER",
+      "company": "Superloop",
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:38151",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=38151",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "NETWORK INFRASTRUCTURE ENGINEER",
+          "company": "Superloop",
+          "firstSeenAt": "2026-12-16T15:45:11.470Z",
+          "postedOn": "2026-12-10",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Developer (Java & React)",
       "company": "Fortunaglobal (Pvt) Limited",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -2343,7 +2631,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],

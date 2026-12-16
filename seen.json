@@ -296,6 +296,42 @@
     "smartrecruiters:IFS1:744000166868699": {
       "firstSeenAt": "2026-12-16T12:15:17.083Z",
       "postedOn": "2026-12-14"
+    },
+    "jobnest:40531": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-15"
+    },
+    "jobnest:38123": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10"
+    },
+    "jobnest:38134": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10"
+    },
+    "jobnest:38137": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10"
+    },
+    "jobnest:38148": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10"
+    },
+    "jobnest:38151": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10"
+    },
+    "jobnest:38142": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-10"
+    },
+    "workday:sysco:R270991": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-16"
+    },
+    "workday:sysco:R272633": {
+      "firstSeenAt": "2026-12-16T15:45:11.470Z",
+      "postedOn": "2026-12-11"
     }
   }
 }
