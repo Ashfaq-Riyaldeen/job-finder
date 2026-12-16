@@ -1,4 +1,4 @@
-import { STREAMS, BASE_STREAMS, PROVIDERS, groupsFor, recordKey, originalKey, resolvedKey, cleanListing } from './sources.mjs';
+import { STREAMS, BASE_STREAMS, PROVIDERS, RETIRED_PROVIDERS, groupsFor, recordKey, originalKey, resolvedKey, cleanListing } from './sources.mjs';
 import { categoryLevels } from './categories.mjs';
 import { postingDate, isRecentPosting } from './eligibility.mjs';
 
@@ -52,9 +52,9 @@ export function validateMultiStatus(status) {
   for (const key of Object.keys(status.streams)) {
     const stream = status.streams[key];
     if (!stream || !['success','partial','failed','pending'].includes(stream.outcome) || !iso(stream.lastAttemptAt) || !(stream.lastSuccessfulRefreshAt === null || iso(stream.lastSuccessfulRefreshAt)) || typeof stream.message !== 'string') throw new Error('Invalid source freshness');
-    if(stream.nextAllowedAt != null && (key!=='rooster/technology' || !iso(stream.nextAllowedAt)))throw new Error('Invalid source cooldown');
+    if(stream.nextAllowedAt != null && (!['rooster/technology','xpressjobs/technology','jobnest/technology','workday/sysco','workday/lseg'].includes(key) || !iso(stream.nextAllowedAt)))throw new Error('Invalid source cooldown');
   }
-  for (const [key,state] of Object.entries(status.providers)) if(!PROVIDERS[key]||typeof state.active!=='boolean'||state.message!=null&&typeof state.message!=='string')throw new Error('Invalid provider status');
+  for (const [key,state] of Object.entries(status.providers)) if((!PROVIDERS[key]&&!(RETIRED_PROVIDERS.includes(key)&&state.active===false))||typeof state.active!=='boolean'||state.message!=null&&typeof state.message!=='string')throw new Error('Invalid provider status');
   if(['eight5','itpro','topjobs','rooster'].some(key=>!status.providers[key]))throw new Error('Missing provider status');
   return status;
 }

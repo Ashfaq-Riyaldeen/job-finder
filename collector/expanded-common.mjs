@@ -32,11 +32,11 @@ export function candidate(item,now=Date.now()) {
  return isRecentPosting(date,now);
 }
 const hostTails=new Map();
-const htmlHosts=['ikman.lk','hotjobs.lk','jobeka.lk','dreamjobs.lk','governmentjobs.lk','xpress.jobs','api.rooster.jobs','careers360.lk','jobber.lk','jobsnet.lk'];
+const htmlHosts=['ikman.lk','hotjobs.lk','jobeka.lk','dreamjobs.lk','governmentjobs.lk','xpress.jobs','api.rooster.jobs'];
 export function approvedTarget(input){
  const url=new URL(input);check(url.protocol==='https:'&&!url.port&&!url.hash&&!url.username&&!url.password&&!/%|\\|;/.test(url.pathname),'target');
  // Rooster must use its isolated, DNS-pinned client, never this legacy transport.
- check(url.hostname!=='api.rooster.jobs','target');
+ check(!['api.rooster.jobs','xpress.jobs','www.jobnest.lk','jobnest.lk','wd5.myworkdaysite.com'].includes(url.hostname)&&!url.hostname.endsWith('.myworkdayjobs.com'),'target');
  const h=url.hostname,p=url.pathname;
  const api=(h==='boards-api.greenhouse.io'&&/^\/v1\/boards\/infuse\/jobs(?:\/\d+)?$/.test(p))||(h==='api.lever.co'&&BOARDS.some(b=>b.source==='lever'&&p===`/v0/postings/${b.id}`))||(h==='api.smartrecruiters.com'&&BOARDS.some(b=>b.source==='smartrecruiters'&&p.startsWith(`/v1/companies/${b.id}/postings`)))||BOARDS.some(b=>b.source==='workday'&&h===`${b.id}.${b.cluster}.myworkdayjobs.com`&&p.startsWith(`/wday/cxs/${b.id}/${b.site}/`));
  const html=htmlHosts.includes(h)&&(
@@ -46,7 +46,7 @@ export function approvedTarget(input){
  h==='dreamjobs.lk'&&/^\/(?:jobs(?:\/[\w-]+)?|industry\/[\w-]+)\/?$/.test(p)||
  h==='governmentjobs.lk'&&/^\/(?:index.php|vacancy_details.php)$/.test(p)||
  h==='xpress.jobs'&&/^\/(?:sitemap.xml|api\/jobs\/(?:searchJobs|publishedJob))$/.test(p)||
- h==='api.rooster.jobs'&&p==='/jobSearch/jobs/search'||['careers360.lk','jobber.lk','jobsnet.lk'].includes(h)&&p==='/');
+ h==='api.rooster.jobs'&&p==='/jobSearch/jobs/search');
  check(api||html,'target');
  const allowed=['page','keyword','query','ipp','aid','mode','skip','limit','offset','country','content','pageSize','locations','sectors','jobTypes','careerLevels','sortBy','byCVLess','byWalkIn','jobId'];
  check([...url.searchParams.keys()].every(key=>allowed.includes(key)),'target');return url;

@@ -42,5 +42,5 @@ test('reads the previous status format and labels added sources awaiting first r
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:data.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:data.status}));
  await page.goto('/');await expect(page.getByRole('alert')).toHaveCount(0);await page.locator('details.source-health summary').click();
  const jobeka=page.locator('.source-health > div').filter({has:page.getByText('JobEka',{exact:true})});await expect(jobeka).toContainText('Awaiting first refresh.');
- await expect(page.getByText('Workday: pending',{exact:true})).toBeVisible();await expect(page.getByText('JobsNet: pending',{exact:true})).toBeVisible();
+ await expect(page.getByText('JobsNet: pending',{exact:true})).toHaveCount(0);await expect(page.getByRole('combobox',{name:'Job source',exact:true}).locator('option[value=jobsnet]')).toHaveCount(0);
 });

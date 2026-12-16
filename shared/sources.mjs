@@ -1,12 +1,12 @@
 import { GROUPS, SOURCE_GROUPS, categoryLevels } from './categories.mjs';
-import { BOARDS, boardFor } from './boards.mjs';
+import { BOARDS, boardFor, LEGACY_WORKDAY_BOARDS } from './boards.mjs';
 
 export const PROVIDERS = {
   eight5: { label: 'Eight5', url: 'https://eight5.lk/jobs', active: true },
   itpro: { label: 'ITPro', url: 'https://itpro.lk/', active: true },
   topjobs: { label: 'TopJobs', url: 'https://www.topjobs.lk/', active: true },
   rooster: { label: 'Rooster', url: 'https://rooster.jobs/', active: true },
-  xpressjobs: {label:'XpressJobs',url:'https://xpress.jobs/',active:false,reason:'Pending: the GitHub runner received a security challenge. Local search dates were null and detail timestamps have no verified timezone/publication meaning.'},
+  xpressjobs: {label:'XpressJobs',url:'https://xpress.jobs/jobs/it-jobs?page=1&postedIn=7',active:true},
   ikman: {label:'ikmanJOBS',url:'https://ikman.lk/en/ads/sri-lanka/jobs',active:true},
   hotjobs: {label:'HotJobs',url:'https://hotjobs.lk/',active:true},
   jobeka: {label:'JobEka',url:'https://jobeka.lk/jobs',active:true},
@@ -15,20 +15,18 @@ export const PROVIDERS = {
   greenhouse: {label:'Greenhouse',url:'https://boards.greenhouse.io/infuse',active:true},
   lever: {label:'Lever',url:'https://jobs.lever.co/',active:true},
   smartrecruiters: {label:'SmartRecruiters',url:'https://jobs.smartrecruiters.com/',active:true},
-  workday: {label:'Workday',url:'https://www.workday.com/',active:false,reason:'Pending: the five configured employer APIs returned verification responses (HTTP 429). No challenge bypass is attempted.'},
-  ashby: {label:'Ashby',url:'https://jobs.ashbyhq.com/',active:false,reason:'Pending: no employer board was supplied. No organization identifier is guessed.'},
-  careers360: {label:'Careers360',url:'https://careers360.lk/',active:false,reason:'Unavailable: the supplied site shows a HotJobs coming-soon page, not an independent job feed.'},
-  jobber: {label:'Jobber',url:'https://jobber.lk/',active:false,reason:'Unavailable: local requests timed out and the GitHub runner received HTTP 522; no functioning feed has been verified.'},
-  jobsnet: {label:'JobsNet',url:'https://jobsnet.lk/',active:false,reason:'Unavailable: TLS certificate validation failed. Certificate verification remains enabled.'},
+  workday: {label:'Workday',url:'https://www.workday.com/',active:true},
+  jobnest: {label:'JobNest',url:'https://www.jobnest.lk/',active:true},
 };
+export const RETIRED_PROVIDERS = ['ashby','careers360','jobber','jobsnet'];
 export const ITPRO_CATEGORIES = ['software-engineering', 'web-development', 'information-technology', 'devops-cloud', 'ai-and-data'];
 export const STREAMS = {
   ...(PROVIDERS.rooster.active ? {'rooster/technology':{source:'rooster',category:'technology',groups:Object.keys(GROUPS),expanded:true}} : {}),
   ...Object.fromEntries(Object.entries(SOURCE_GROUPS).map(([key, group]) => [`eight5/${key}`, { source: 'eight5', category: key, groups: [group] }])),
   ...Object.fromEntries(ITPRO_CATEGORIES.map(key => [`itpro/${key}`, { source: 'itpro', category: key, groups: key === 'software-engineering' || key === 'web-development' ? ['engineering'] : key === 'ai-and-data' ? ['ai_data'] : ['devops_cloud', 'security'] }])),
   'topjobs/software': { source: 'topjobs', category: 'software', groups: Object.keys(GROUPS) },
-  ...Object.fromEntries(['ikman','hotjobs','jobeka','dreamjobs','governmentjobs'].map(source=>[`${source}/technology`,{source,category:'technology',groups:Object.keys(GROUPS),expanded:true}])),
-  ...Object.fromEntries(BOARDS.filter(board=>PROVIDERS[board.source].active).map(board=>[`${board.source}/${board.id}`,{source:board.source,category:board.id,label:board.label,groups:Object.keys(GROUPS),expanded:true}])),
+  ...Object.fromEntries(['ikman','hotjobs','jobeka','dreamjobs','governmentjobs','xpressjobs','jobnest'].filter(source=>PROVIDERS[source].active).map(source=>[`${source}/technology`,{source,category:'technology',groups:Object.keys(GROUPS),expanded:true}])),
+  ...Object.fromEntries(BOARDS.filter(board=>PROVIDERS[board.source].active&&board.enabled!==false).map(board=>[`${board.source}/${board.id}`,{source:board.source,category:board.id,label:board.label,groups:Object.keys(GROUPS),expanded:true}])),
 };
 export const BASE_STREAMS = Object.keys(STREAMS).filter(key=>!STREAMS[key].expanded);
 export const sourceMembership = job => [...new Set((job.sourceRecords || [{source:job.source || 'eight5'}]).map(record=>record.source))];
@@ -52,8 +50,9 @@ export function listingIdentity(value) {
   if(['boards.greenhouse.io','job-boards.greenhouse.io'].includes(url.hostname)&&(match=url.pathname.match(/^\/([\w.-]+)\/jobs\/(\d+)\/?$/))&&boardFor('greenhouse',match[1]))return{source:'greenhouse',id:`greenhouse:${match[1]}:${match[2]}`};
   if(url.hostname==='jobs.lever.co'&&(match=url.pathname.match(/^\/([\w.-]+)\/([\w-]+)(?:\/apply)?\/?$/))&&boardFor('lever',match[1]))return{source:'lever',id:`lever:${match[1]}:${match[2]}`};
   if(url.hostname==='jobs.smartrecruiters.com'&&(match=url.pathname.match(/^\/([\w.-]+)\/(\d+)(?:-[\w-]+)?\/?$/))&&boardFor('smartrecruiters',match[1]))return{source:'smartrecruiters',id:`smartrecruiters:${match[1]}:${match[2]}`};
-  const wd=BOARDS.find(board=>board.source==='workday'&&url.hostname===`${board.id}.${board.cluster}.myworkdayjobs.com`);
-  if(wd&&url.pathname.startsWith(`/${wd.site}/job/`)&&(match=url.pathname.match(/_([\w-]+)\/?$/)))return{source:'workday',id:`workday:${wd.id}:${match[1]}`};
+  if(['www.jobnest.lk','jobnest.lk'].includes(url.hostname)&&url.pathname==='/vacancy.php'&&/^\d+$/.test(url.searchParams.get('vacancy_id')||''))return{source:'jobnest',id:`jobnest:${url.searchParams.get('vacancy_id')}`};
+  const wd=[...BOARDS,...LEGACY_WORKDAY_BOARDS].find(board=>board.source==='workday'&&(url.hostname===new URL(board.publicBase).hostname || url.hostname===`${board.id}.${board.cluster}.myworkdayjobs.com`));
+  if(wd&&(url.pathname.startsWith(new URL(wd.publicBase).pathname+'/job/') || url.pathname.startsWith(`/${wd.site}/job/`))&&(match=url.pathname.match(/_([\w-]+)\/?$/)))return{source:'workday',id:`workday:${wd.id}:${match[1]}`};
   throw new Error('Unsupported listing');
 }
 export function cleanListing(value) {
@@ -66,7 +65,8 @@ export function cleanListing(value) {
     for (const key of ['ac', 'ec', 'rid']) if (url.searchParams.has(key) && !/^[\w-]+$/.test(url.searchParams.get(key))) throw new Error('Unsafe listing parameter');
     if (url.searchParams.has('pg') && url.searchParams.get('pg') !== 'applicant/vacancybyfunctionalarea.jsp') throw new Error('Unsafe listing context');
     url.hostname = 'www.topjobs.lk';
-  } else if(identity.source==='governmentjobs'){const aid=url.searchParams.get('aid');url.search='';url.searchParams.set('aid',aid);}
+  } else if(identity.source==='jobnest'){const id=url.searchParams.get('vacancy_id');url.hostname='www.jobnest.lk';url.search='';url.searchParams.set('vacancy_id',id);}
+  else if(identity.source==='governmentjobs'){const aid=url.searchParams.get('aid');url.search='';url.searchParams.set('aid',aid);}
   else url.search = '';
   return url.href;
 }
