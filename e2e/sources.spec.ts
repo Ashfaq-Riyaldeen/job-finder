@@ -4,6 +4,20 @@ import {STREAMS,BASE_STREAMS} from '../shared/sources.mjs';
 import {reconcileSources} from '../collector/multi-pipeline.mjs';
 const stamp='2026-12-11T10:00:00Z';
 const states=()=>Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
+
+test('shows Rooster publication time and original link with its source filter',async({page})=>{
+ await page.clock.install({time:new Date(stamp)});const results:any=states();
+ results['rooster/technology'].items=[{title:'Junior Software Engineer',company:'Synthetic Rooster',location:'Colombo',employmentType:'full-time',sriLankaEligible:true,postedAt:'2026-12-11T12:00:00+05:30',listingUrl:'https://rooster.jobs/jobs/42'}];
+ const data=reconcileSources(emptyFeed(),{},results,stamp);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'c'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:data.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:data.status}));
+ await page.goto('/');await page.getByRole('combobox',{name:'Job source',exact:true}).selectOption('rooster');
+ await expect(page.locator('article')).toHaveCount(1);
+ await expect(page.locator('article').getByText(/^Listed /)).toContainText('12:00');
+ const link=page.getByRole('link',{name:'View post',exact:true});await expect(link).toHaveAttribute('href','https://rooster.jobs/jobs/42');await expect(link).toHaveAttribute('rel','noopener noreferrer');
+ await expect(page.getByRole('link',{name:'Apply',exact:true})).toHaveCount(0);
+ await page.getByRole('combobox',{name:'Listing date'}).selectOption('1');await expect(page.locator('article')).toHaveCount(0);
+});
 test('combines source, category, date and search filters with cross-source provenance',async({page})=>{
  await page.clock.install({time:new Date(stamp)});const results:any=states();
  results['lever/rws'].items=[{title:'Associate Software Engineer',company:'Synthetic ATS',location:'Colombo',postedAt:stamp,listingUrl:'https://jobs.lever.co/rws/test-job'}];

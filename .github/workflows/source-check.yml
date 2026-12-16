@@ -5,7 +5,7 @@ on:
       scope:
         description: Read-only source verification
         type: choice
-        options: [expanded, pending]
+        options: [expanded, pending, rooster]
         default: expanded
 permissions:
   contents: read
@@ -21,6 +21,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --omit=dev --ignore-scripts
+      - name: Read persisted source cooldowns
+        uses: actions/checkout@v7.0.1
+        with:
+          ref: job-data
+          path: .cache/job-data
+          persist-credentials: false
       - name: Check public sources without publishing
         env:
           CHECK_SCOPE: ${{ inputs.scope }}
@@ -28,6 +34,8 @@ jobs:
         run: |
           if test "$CHECK_SCOPE" = pending; then
             node collector/verify-sources.mjs --pending
+          elif test "$CHECK_SCOPE" = rooster; then
+            node collector/verify-sources.mjs --only rooster/technology
           else
             node collector/verify-sources.mjs
           fi

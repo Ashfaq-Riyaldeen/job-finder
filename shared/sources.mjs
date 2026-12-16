@@ -5,7 +5,7 @@ export const PROVIDERS = {
   eight5: { label: 'Eight5', url: 'https://eight5.lk/jobs', active: true },
   itpro: { label: 'ITPro', url: 'https://itpro.lk/', active: true },
   topjobs: { label: 'TopJobs', url: 'https://www.topjobs.lk/', active: true },
-  rooster: { label: 'Rooster', url: 'https://rooster.jobs/', active: false, reason: 'Pending: a reliable publication date and timezone have not been verified.' },
+  rooster: { label: 'Rooster', url: 'https://rooster.jobs/', active: true },
   xpressjobs: {label:'XpressJobs',url:'https://xpress.jobs/',active:false,reason:'Pending: the GitHub runner received a security challenge. Local search dates were null and detail timestamps have no verified timezone/publication meaning.'},
   ikman: {label:'ikmanJOBS',url:'https://ikman.lk/en/ads/sri-lanka/jobs',active:true},
   hotjobs: {label:'HotJobs',url:'https://hotjobs.lk/',active:true},
@@ -23,6 +23,7 @@ export const PROVIDERS = {
 };
 export const ITPRO_CATEGORIES = ['software-engineering', 'web-development', 'information-technology', 'devops-cloud', 'ai-and-data'];
 export const STREAMS = {
+  ...(PROVIDERS.rooster.active ? {'rooster/technology':{source:'rooster',category:'technology',groups:Object.keys(GROUPS),expanded:true}} : {}),
   ...Object.fromEntries(Object.entries(SOURCE_GROUPS).map(([key, group]) => [`eight5/${key}`, { source: 'eight5', category: key, groups: [group] }])),
   ...Object.fromEntries(ITPRO_CATEGORIES.map(key => [`itpro/${key}`, { source: 'itpro', category: key, groups: key === 'software-engineering' || key === 'web-development' ? ['engineering'] : key === 'ai-and-data' ? ['ai_data'] : ['devops_cloud', 'security'] }])),
   'topjobs/software': { source: 'topjobs', category: 'software', groups: Object.keys(GROUPS) },
@@ -36,7 +37,7 @@ export function groupsFor(item, groups = Object.keys(GROUPS)) {
 }
 export function listingIdentity(value) {
   const url = new URL(value);
-  if (url.protocol !== 'https:' || url.username || url.password || /%|\\|;/.test(url.pathname)) throw new Error('Unsafe listing');
+  if (url.protocol !== 'https:' || url.port || url.username || url.password || /%|\\|;/.test(url.pathname)) throw new Error('Unsafe listing');
   let match;
   if (url.hostname === 'eight5.lk' && (match = url.pathname.match(/^\/jobs\/([\w-]+)\/?$/))) return { source: 'eight5', id: `eight5:${match[1]}` };
   if (url.hostname === 'itpro.lk' && (match = url.pathname.match(/^\/job\/(\d+)\/(?:[a-zA-Z0-9-]+\/?)?$/))) return { source: 'itpro', id: `itpro:${Number(match[1])}` };

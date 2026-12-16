@@ -50,6 +50,13 @@ export function reconcileSources(previous, previousLedger, results, now, priorSt
     const reasons={'security-challenge':'Source security challenge (HTTP 403). Live collection requires the source owner to allow automated access. Eligible previous results retained.','publication-date':'Publication date could not be verified for a relevant listing. Eligible previous results retained.','pagination':'Complete pagination could not be verified. Eligible previous results retained.','access':'Source request unavailable. Eligible previous results retained.'};
     const message = success ? 'Complete refresh.' : pending?'Awaiting expanded-source activation.':reasons[result?.reason] || 'Previous eligible results retained; expired records removed.';
     streams[key] = { outcome: success ? 'success' : pending?'pending':result?.outcome === 'failed' || !result ? 'failed' : 'partial', lastAttemptAt: now, lastSuccessfulRefreshAt: success ? now : priorTime, message };
+    if(config.source==='rooster'&&!success){
+      const nextAllowedAt=result?.nextAllowedAt || priorStatus.streams?.[key]?.nextAllowedAt;
+      if(isoDate(nextAllowedAt)&&Date.parse(nextAllowedAt)>Date.parse(now)){
+        streams[key].nextAllowedAt=nextAllowedAt;
+        streams[key].message=`Rooster rate limit: requests paused until ${nextAllowedAt}. Previous eligible results retained.`;
+      }
+    }
   }
   const records = new Map();
   for (const [key,items] of Object.entries(snapshots)) for (const record of items) {

@@ -11,7 +11,7 @@ export const clean=value=>String(value??'').replace(/\s+/g,' ').trim();
 export class CollectionError extends Error {constructor(code){super('Source collection incomplete');this.code=code;}}
 export const check=(value,code='structure')=>{if(!value)throw new CollectionError(code);};
 export const success=items=>({outcome:'success',complete:true,items});
-export const incomplete=error=>({outcome:'partial',complete:false,items:[],reason:['publication-date','pagination','security-challenge'].includes(error?.code)?error.code:'access'});
+export const incomplete=error=>({outcome:'partial',complete:false,items:[],reason:['publication-date','pagination','security-challenge','rate-limit'].includes(error?.code)?error.code:'access'});
 export function localLocation(value,country='') {
  const text=clean(value),code=clean(country);
  if(code&&!/^(?:lk|lka|sri lanka)$/i.test(code))return false;
@@ -34,7 +34,9 @@ export function candidate(item,now=Date.now()) {
 const hostTails=new Map();
 const htmlHosts=['ikman.lk','hotjobs.lk','jobeka.lk','dreamjobs.lk','governmentjobs.lk','xpress.jobs','api.rooster.jobs','careers360.lk','jobber.lk','jobsnet.lk'];
 export function approvedTarget(input){
- const url=new URL(input);check(url.protocol==='https:'&&!url.username&&!url.password&&!/%|\\|;/.test(url.pathname),'target');
+ const url=new URL(input);check(url.protocol==='https:'&&!url.port&&!url.hash&&!url.username&&!url.password&&!/%|\\|;/.test(url.pathname),'target');
+ // Rooster must use its isolated, DNS-pinned client, never this legacy transport.
+ check(url.hostname!=='api.rooster.jobs','target');
  const h=url.hostname,p=url.pathname;
  const api=(h==='boards-api.greenhouse.io'&&/^\/v1\/boards\/infuse\/jobs(?:\/\d+)?$/.test(p))||(h==='api.lever.co'&&BOARDS.some(b=>b.source==='lever'&&p===`/v0/postings/${b.id}`))||(h==='api.smartrecruiters.com'&&BOARDS.some(b=>b.source==='smartrecruiters'&&p.startsWith(`/v1/companies/${b.id}/postings`)))||BOARDS.some(b=>b.source==='workday'&&h===`${b.id}.${b.cluster}.myworkdayjobs.com`&&p.startsWith(`/wday/cxs/${b.id}/${b.site}/`));
  const html=htmlHosts.includes(h)&&(
@@ -53,6 +55,7 @@ export function createExpandedTransport({fetchImpl=fetch,wait=delay,clock=Date.n
  let count=0;const started=clock();
  const request=async(input,options={})=>{
   const url=approvedTarget(input),api=/^(?:api\.|boards-api\.)/.test(url.hostname)||url.pathname.startsWith('/wday/')||url.pathname.startsWith('/api/');
+  check(!options.headers || Object.keys(options.headers).length===0,'target');
   const prior=hostTails.get(url.host)||Promise.resolve();
   const run=prior.then(async()=>{
    for(let attempt=0;attempt<3;attempt++){

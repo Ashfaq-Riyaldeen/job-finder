@@ -52,6 +52,7 @@ export function validateMultiStatus(status) {
   for (const key of Object.keys(status.streams)) {
     const stream = status.streams[key];
     if (!stream || !['success','partial','failed','pending'].includes(stream.outcome) || !iso(stream.lastAttemptAt) || !(stream.lastSuccessfulRefreshAt === null || iso(stream.lastSuccessfulRefreshAt)) || typeof stream.message !== 'string') throw new Error('Invalid source freshness');
+    if(stream.nextAllowedAt != null && (key!=='rooster/technology' || !iso(stream.nextAllowedAt)))throw new Error('Invalid source cooldown');
   }
   for (const [key,state] of Object.entries(status.providers)) if(!PROVIDERS[key]||typeof state.active!=='boolean'||state.message!=null&&typeof state.message!=='string')throw new Error('Invalid provider status');
   if(['eight5','itpro','topjobs','rooster'].some(key=>!status.providers[key]))throw new Error('Missing provider status');

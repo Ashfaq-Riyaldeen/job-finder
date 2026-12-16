@@ -14,7 +14,8 @@ const ld=value=>`<script type="application/ld+json">${JSON.stringify(value)}</sc
 const all=()=>Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
 it('registers all 18 families and exactly the 14 supplied employer accounts',()=>{
  expect(Object.keys(PROVIDERS)).toHaveLength(18);expect(BOARDS).toHaveLength(14);expect(BASE_STREAMS).toHaveLength(13);
- for(const source of ['ashby','workday','careers360','jobber','jobsnet','rooster','xpressjobs']){expect(PROVIDERS[source].active).toBe(false);expect(PROVIDERS[source].reason).toBeTruthy();}
+ for(const source of ['ashby','workday','careers360','jobber','jobsnet','xpressjobs']){expect(PROVIDERS[source].active).toBe(false);expect(PROVIDERS[source].reason).toBeTruthy();}
+ expect(PROVIDERS.rooster.active).toBe(true);expect(STREAMS['rooster/technology'].expanded).toBe(true);
 });
 it('preserves old IDs, namespaces employer IDs and removes tracking parameters',()=>{
  expect(listingIdentity('https://itpro.lk/job/42/role/').id).toBe('itpro:42');
