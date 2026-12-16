@@ -1,6 +1,6 @@
 # Lanka Engineering Jobs
 
-A personal Sri Lankan software engineering job board built with React, Vite, and Node.js. The active providers are Eight5 (seven categories), ITPro (five categories through its official public MCP interface), and TopJobs (the supplied IT category). Rooster is pending verified publication dates and timezone information. Google Search is excluded because its robots rules disallow automatic search-page crawling. No account, alert system, database, or paid service is needed.
+A personal Sri Lankan software engineering job board built with React, Vite, and Node.js. Providers include Eight5, ITPro, TopJobs and the expanded job sources below, including Rooster with an owner-confirmed UTC+05:30 publication-date policy. Google Search is excluded because its robots rules disallow automatic search-page crawling. No account, alert system, database, or paid service is needed.
 
 ## Current source status
 
@@ -108,9 +108,11 @@ TopJobs uses public HTML from the supplied SDQ/OPEN category. Opening dates are 
 
 ITPro has a 20-minute deadline, at most 120 requests including protocol initialization/retries, ten-second spacing, 15-second request timeouts, and two retries for temporary network/server errors or throttling, respecting Retry-After. Responses are bounded to 2 MiB, and protocol sessions stay in memory. TopJobs retains its 100-request/15-minute budget and two-second spacing. Hosts run independently in parallel; requests within each host remain sequential. The existing Eight5 budget stays at 200 attempts/eight minutes. The Actions job has a 30-minute ceiling, uses a standard Ubuntu runner, and remains scheduled at **06:30 UTC / 12 noon Asia/Colombo** with workflow_dispatch. Scheduled runs can be delayed by GitHub.
 
-`jobs.json`, `status.json`, and `seen.json` now use schema version 3. Jobs preserve provider provenance and provider-specific identities; records merge only when approved canonical job links prove they refer to the same vacancy. Original provider metadata takes priority, not title/company similarity. The ledger stores only IDs, first-seen times, and source posting dates within the current seven-day window. Per-stream status records preserve last-success times; inactive Rooster does not count as an active-source failure. The browser still accepts legacy v1/v2 feeds during migration.
+`jobs.json`, `status.json`, and `seen.json` now use schema version 3. Jobs preserve provider provenance and provider-specific identities; records merge only when approved canonical job links prove they refer to the same vacancy. Original provider metadata takes priority, not title/company similarity. The ledger stores only IDs, first-seen times, and source posting dates within the current seven-day window. Per-stream status records preserve last-success times; Rooster participates in active-source outcomes when expanded collection is enabled. The browser still accepts legacy v1/v2 feeds during migration.
 
-Rooster's tested public search exposes a creation timestamp without a timezone, and the tested detail page omits a posting date. No discovery-time or undocumented-timezone fallback is used. Its source-unavailable explanation remains visible until reliable publication dates are established. Google search results are not collected. Neither source requires a paid API or account.
+Rooster is enabled through the existing expanded-source switch. It uses `updated_at` as the site's displayed listing date: the owner supplied four search cards whose Posted on dates match that field, while their `created_at` dates are December 7-8. UTC+05:30 is owner-confirmed. This is a source-displayed listing date, not a claim of original publication; Rooster cards say Listed. Timezone-free timestamps receive `+05:30`; explicit offsets are preserved. Missing dates are not replaced with creation or discovery time. Rooster's `class` field is an industry category, not seniority. Run `node collector/verify-rooster.mjs` for a five-row diagnostic or `node collector/verify-sources.mjs --only rooster/technology` for a complete read-only scan; neither publishes jobs. The budget remains 25 pages of 50 rows with ten-second spacing. The earlier zero-result scan used the wrong field for the site's display. The corrected read-only scan completed 19 pages and returned five eligible jobs on 16 December 2026. See [the source security review](SOURCE-SECURITY-REVIEW.md).
+
+Rooster rate-limit failures persist an optional `nextAllowedAt` UTC timestamp in schema-v3 stream status. Later scheduled runs skip requests until the later of Retry-After or 24 hours; successful collection clears the expired cooldown. Read-only commands load `.cache/job-data/status.json` when present, or accept `--status <path>` for another existing data directory. They never write cooldown state: if a manual check encounters throttling, honor its printed nextAllowedAt before another manual attempt. The source verification workflow reads the job-data status and offers a Rooster-only scope. Release the compatible website reader before publishing the new Rooster stream; existing feeds remain readable.
 
 Before the first v3 publication, temporarily disable the refresh workflow, release and verify the compatible Vercel reader, then re-enable the workflow and run a manual refresh. All publishing continues to be restricted to job-data. On total collection failure, the publisher independently recomputes permitted retention and rejects unrelated job edits or additions. No fixtures, response bodies, descriptions, personal contact data, credentials, or application submissions are published.
 
@@ -128,3 +130,38 @@ MCP `created_on` values are interpreted in Asia/Colombo (UTC+05:30), verified ag
 Run a read-only source check with `node collector/verify-itpro.mjs --connectivity`, or verify all five categories with `node collector/verify-itpro.mjs`. These commands print only safe progress/counts and never write data files or publish Git commits. Full collection can take several minutes because request spacing and complete pagination are intentional. The normal production command remains `npm run collect`, and GitHub Actions publishes only job-data.
 
 A successful complete refresh advances all five ITPro last-success timestamps, including categories with zero eligible jobs, and clears the former challenge warning. If the official public interface becomes unavailable, its errors remain separate from healthy providers and seven-day expiration still runs. No full descriptions, logos, contacts, session identifiers, credentials, or fixtures are published.
+
+## Expanded job sources
+
+The source inventory supplied by the owner is adapted to this board's existing four technology groups and associate/junior/graduate/regular levels. It is not a CV-matching or AI-scoring integration. There are 18 registered families including Eight5, with 14 explicitly configured employer boards. No AI model, OCR, paid API, database, browser profile, or downstream-site scraping is used.
+
+| Family | Method / configured employers | Availability |
+| --- | --- | --- |
+| Eight5, ITPro, TopJobs | Existing public collectors; ITPro uses plain read-only MCP HTTP | Retained |
+| ikmanJOBS | Public keyword searches; embedded JSON; `adDate`, never bump time | Enabled after runner verification |
+| HotJobs | Sitemap, identical duplicate JSON-LD and matching Next.js job record | Enabled after runner verification; structured country overrides misleading JSON-LD defaults |
+| JobEka | Keyword pagination, open cards and detail JSON-LD | Enabled after runner verification |
+| DreamJobs | Browse and industry pages; JobPosting metadata | Empty sections require explicit no-jobs evidence |
+| GovernmentJobs | All-vacancy cards with published date and institution | Relevant technology titles only; no ad transcription |
+| Greenhouse | INFUSE | Public board API; first publication, never update date |
+| Lever | FreeBalance, RWS TrainAI, Welo Global, Dijital Team | Public paginated postings, source creation timestamp |
+| SmartRecruiters | Q4US, IFS1, Navitas, BoschGroup | Sri Lanka filter plus country validation and released date |
+| Workday | LSEG, Sysco LABS, JLL, PwC, Unilever | Pending verification responses from the five public APIs |
+| XpressJobs | Public APIs responded locally; challenged on the GitHub runner | Pending source access and verified publication date/timezone; search dates can be null |
+| Rooster | Public POST search, bounded full traversal | Source-displayed listing date from updated_at / UTC+05:30; created_at is not used for recency |
+| Ashby | No employer identifier supplied | Pending configuration |
+| Careers360 | HotJobs coming-soon page | No independent feed verified |
+| Jobber | Local timeout and HTTP 522 on the GitHub runner | Unavailable |
+| JobsNet | TLS certificate validation failed | Unavailable; TLS verification is not disabled |
+
+`shared/boards.mjs` contains the 14 public employer identifiers. `shared/sources.mjs` defines providers, streams and canonical identities. Employer IDs form part of ATS identities, and original provider memberships are retained. A source filter matches any provenance record on a deduplicated card. No fuzzy title/company merging is used.
+
+On 11 December 2026, a [read-only standard-runner verification](https://github.com/Ashfaq-Riyaldeen/job-finder/actions/runs/48774588989) completed all 14 expanded active streams, returning four eligible jobs: two JobEka and two Dijital Team postings. Other active streams completed with zero eligible jobs. JobEka exhausted 438 requests in about 17 minutes, including its 238-page engineer search history; source checks are intentionally bounded rather than truncated into a false complete snapshot. The runner also confirmed the pending-source limitations in the table above. An empty result is not a claim that the board has no jobs outside these title, seniority, country and publication-date filters.
+
+Listing dates qualify for the current seven Sri Lankan calendar dates using each source's established policy. Rooster uses the updated_at date corresponding to its displayed Posted on label, with owner-confirmed UTC+05:30; other sources retain their existing publication/opening policies. No discovery-time or expiry-date fallback is used. Image ads require sufficient title, employment, location and listing metadata outside the image. Missing required evidence is reported instead of invented. Relevant details are refreshed each day.
+
+There are four source workers. Expanded hosts use a shared sequential queue (1.5 seconds for HTML, 0.5 seconds for APIs), 20-second request timeouts, bounded 8 MiB responses, at most two retries with Retry-After, a 650-request/25-minute per-stream limit and a shared 55-minute collection deadline. Existing stricter budgets remain. The Actions job ceiling is 60 minutes. Pagination caps are incomplete results, never permission to remove unseen jobs. The site's current JSON/ledger retention and last-good-data rules remain unchanged.
+
+Read-only checks: `node collector/verify-sources.mjs` checks expanded active collectors; `--only lever/rws,hotjobs/technology` selects streams; `--pending` checks blocked/unconfigured families without publishing. The **Verify public job sources** workflow provides these checks on a standard GitHub runner with contents-read permission only. Tests use synthetic fixtures exclusively; they are never public results.
+
+Rollout: release the compatible website first, verify it reads the previous feed, then set the non-secret GitHub Actions repository variable `EXPANDED_SOURCES_ENABLED=true`. Before activation the new streams show pending and existing sources continue daily. The default remains false if the variable is absent. Only verified active providers participate in success/failure totals; pending families show their exact limitation separately. Daily refresh remains 06:30 UTC / noon Sri Lanka time on the public repository's free standard runner. Vercel Hobby hosts the static app; no Vercel function is used for the long scan, and job-data builds stay disabled.

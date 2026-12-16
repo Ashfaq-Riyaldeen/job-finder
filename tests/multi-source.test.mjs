@@ -71,7 +71,7 @@ it('rejects unsafe and conflicting updates without removing good results',()=>{
 it('validates publication provenance and keeps unsupported sources out of production',()=>{
  const results=all();results['eight5/software_engineering']=good([item('safe')]);const a=reconcileSources(emptyFeed(),{},results,now);
  const corrupt=structuredClone(a.feed);corrupt.jobs[0].sourceRecords[0].credential='never accepted';
- expect(()=>validateFeed(corrupt)).toThrow();expect(a.status.providers.rooster.active).toBe(false);
+ expect(()=>validateFeed(corrupt)).toThrow();expect(a.status.providers.rooster.active).toBe(true);
  expect(()=>listingIdentity('https://itpro.lk/job/1/../../admin/')).toThrow();
  expect(()=>listingIdentity('https://user:secret@itpro.lk/job/1/slug/')).toThrow();
  expect(cleanListing('https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=00042&ac=DEFZZZ&session=private')).not.toContain('session');

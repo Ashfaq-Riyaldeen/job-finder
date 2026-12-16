@@ -11,7 +11,7 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
@@ -34,6 +34,8 @@ jobs:
       - name: Collect and reconcile
         id: collect
         continue-on-error: true
+        env:
+          EXPANDED_SOURCES_ENABLED: ${{ vars.EXPANDED_SOURCES_ENABLED }}
         run: node app/collector/refresh.mjs job-data
       - name: Publish data branch only
         env:
