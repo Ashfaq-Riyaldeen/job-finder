@@ -5,7 +5,7 @@ on:
       scope:
         description: Read-only source verification
         type: choice
-        options: [expanded, pending, rooster]
+        options: [expanded, pending, rooster, candidates]
         default: expanded
 permissions:
   contents: read
@@ -34,6 +34,8 @@ jobs:
         run: |
           if test "$CHECK_SCOPE" = pending; then
             node collector/verify-sources.mjs --pending
+          elif test "$CHECK_SCOPE" = candidates; then
+            node collector/verify-candidates.mjs
           elif test "$CHECK_SCOPE" = rooster; then
             node collector/verify-sources.mjs --only rooster/technology
           else
