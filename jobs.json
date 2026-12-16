@@ -1,9 +1,209 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-16T02:37:05.801Z",
-  "lastSuccessfulRefreshAt": "2026-12-16T02:37:05.801Z",
+  "updatedAt": "2026-12-16T12:15:17.083Z",
+  "lastSuccessfulRefreshAt": "2026-12-16T12:15:17.083Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/4bbc3163-ce98-4b75-a334-5aa34fb706a3",
+      "title": "GDS Consulting_Senior AI Engineer",
+      "company": "EY",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T10:50:02.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Mid (3+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501152643",
+      "id": "eight5:4bbc3163-ce98-4b75-a334-5aa34fb706a3",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/4bbc3163-ce98-4b75-a334-5aa34fb706a3",
+          "sourceCategories": [
+            "eight5/ml_ai"
+          ],
+          "title": "GDS Consulting_Senior AI Engineer",
+          "company": "EY",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T10:50:02.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Mid (3+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4501152643"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/faf5cf2f-2443-478f-a456-c7c25abc96de",
+      "title": "Associate Consultant - Azure DevOps",
+      "company": "HCLTech Sri Lanka",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T10:30:02.000Z",
+      "location": " · Colombo District, Western Province",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502119114",
+      "id": "eight5:faf5cf2f-2443-478f-a456-c7c25abc96de",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/faf5cf2f-2443-478f-a456-c7c25abc96de",
+          "sourceCategories": [
+            "eight5/devops"
+          ],
+          "title": "Associate Consultant - Azure DevOps",
+          "company": "HCLTech Sri Lanka",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T10:30:02.000Z",
+          "location": " · Colombo District, Western Province",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4502119114"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/18e12c69-dde5-4346-ae5c-f1db67ef9b34",
+      "title": "Information Security Analyst - PCO",
+      "company": "IFS",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T06:35:19.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior (1+ yr)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503045588",
+      "id": "eight5:18e12c69-dde5-4346-ae5c-f1db67ef9b34",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/18e12c69-dde5-4346-ae5c-f1db67ef9b34",
+          "sourceCategories": [
+            "eight5/security"
+          ],
+          "title": "Information Security Analyst - PCO",
+          "company": "IFS",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T06:35:19.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4503045588"
+        }
+      ]
+    },
+    {
+      "source": "smartrecruiters",
+      "listingUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-",
+      "title": "Information Security Analyst - PCO",
+      "company": "IFS",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T06:33:33.470Z",
+      "location": "Colombo, Western Province, Sri Lanka",
+      "employmentType": "Full-time",
+      "seniority": "Entry Level",
+      "applyUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-?oga=true",
+      "id": "smartrecruiters:IFS1:744000167365089",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "smartrecruiters",
+          "listingUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-",
+          "sourceCategories": [
+            "smartrecruiters/IFS1"
+          ],
+          "title": "Information Security Analyst - PCO",
+          "company": "IFS",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T06:33:33.470Z",
+          "location": "Colombo, Western Province, Sri Lanka",
+          "employmentType": "Full-time",
+          "seniority": "Entry Level",
+          "applyUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-?oga=true"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16117/web-developer-at-softvate-technologies/",
+      "title": "Web Developer",
+      "company": "Softvate Technologies",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T09:54:44+05:30",
+      "location": "Remote",
+      "employmentType": "full-time",
+      "id": "itpro:16117",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/2625057b-8104-4186-a27e-25de0505c04b",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Web Developer",
+          "company": "Softvate Technologies",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T04:24:44.000Z",
+          "location": " · Remote",
+          "employmentType": "full-time",
+          "seniority": "Mid (3+ yrs)",
+          "applyUrl": "https://itpro.lk/job/16117/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16117/web-developer-at-softvate-technologies/",
+          "sourceCategories": [
+            "itpro/web-development"
+          ],
+          "title": "Web Developer",
+          "company": "Softvate Technologies",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T09:54:44+05:30",
+          "location": "Remote",
+          "employmentType": "full-time"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/193ed599-1d77-4e38-a792-5feb49c4965b",
@@ -39,8 +239,111 @@
       ]
     },
     {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/520257",
+      "title": "API Security Engineer(BFSI)",
+      "company": "Surge Global",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T04:47:13+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:520257",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/520257",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "API Security Engineer(BFSI)",
+          "company": "Surge Global",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T04:47:13+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/520245",
+      "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
+      "company": "Nextjob",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T02:23:34+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:520245",
+      "groups": [
+        "ai_data",
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/520245",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
+          "company": "Nextjob",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T02:23:34+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/520246",
+      "title": "Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
+      "company": "Nextjob",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T02:23:21+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:520246",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/520246",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
+          "company": "Nextjob",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T02:23:21+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=2&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Web Developer",
       "company": "eBEYONDS (Pvt) Ltd",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -71,7 +374,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=2&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -80,6 +383,82 @@
           "firstSeenAt": "2026-12-10T13:24:17.926Z",
           "postedOn": "2026-12-16",
           "location": "Pannipitiya"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+      "company": "ORYSYS Limited",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-16",
+      "location": "Colombo 3",
+      "id": "topjobs:1581895",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/5153a9b7-c6dc-4aa0-8973-4d8c57924d9e",
+          "sourceCategories": [
+            "eight5/fullstack",
+            "eight5/software_engineering"
+          ],
+          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+          "company": "ORYSYS Limited",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-14",
+          "postedAt": "2026-12-14T07:29:52.970Z",
+          "location": " · Colombo 3",
+          "seniority": "Senior (3+ yrs)",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581895&ec=DEFZZZ"
+        },
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+          "company": "ORYSYS Limited",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-16",
+          "location": "Colombo 3"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Data & AI Engineer",
+      "company": "Thevaki Industries (Pvt) Ltd",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-16",
+      "location": "Batticaloa, Colombo",
+      "id": "topjobs:1582973",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Data & AI Engineer",
+          "company": "Thevaki Industries (Pvt) Ltd",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-16",
+          "location": "Batticaloa, Colombo"
         }
       ]
     },
@@ -154,6 +533,41 @@
           "location": " · Gampaha, Western Province",
           "employmentType": "full-time",
           "applyUrl": "https://www.linkedin.com/jobs/view/4501470018"
+        }
+      ]
+    },
+    {
+      "source": "ikman",
+      "listingUrl": "https://ikman.lk/en/ad/ai-based-web-developer-colombo",
+      "title": "AI Based Web Developer",
+      "company": "Broledco",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-15",
+      "postedAt": "2026-12-15T15:24:35+05:30",
+      "location": "Colombo 3",
+      "employmentType": "Full Time",
+      "id": "ikman:ai-based-web-developer-colombo",
+      "groups": [
+        "ai_data",
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "ikman",
+          "listingUrl": "https://ikman.lk/en/ad/ai-based-web-developer-colombo",
+          "sourceCategories": [
+            "ikman/technology"
+          ],
+          "title": "AI Based Web Developer",
+          "company": "Broledco",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-15",
+          "postedAt": "2026-12-15T15:24:35+05:30",
+          "location": "Colombo 3",
+          "employmentType": "Full Time"
         }
       ]
     },
@@ -448,6 +862,40 @@
       ]
     },
     {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/520256",
+      "title": "Full Stack Engineer (Event Streaming) - BFSI",
+      "company": "Surge Global",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-15",
+      "postedAt": "2026-12-15T08:54:39+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:520256",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/520256",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "Full Stack Engineer (Event Streaming) - BFSI",
+          "company": "Surge Global",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-15",
+          "postedAt": "2026-12-15T08:54:39+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/22f4b85a-7ff4-4c32-973a-9ef1121f3744",
       "title": "Data Analyst",
@@ -522,7 +970,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data Analyst (AI & Business Analytics)",
       "company": "Company Name Withheld",
       "firstSeenAt": "2026-12-16T02:37:05.801Z",
@@ -552,7 +1000,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -639,6 +1087,40 @@
       ]
     },
     {
+      "source": "ikman",
+      "listingUrl": "https://ikman.lk/en/ad/system-with-network-administrator-male-colombo-7",
+      "title": "System With Network Administrator (Male)",
+      "company": "Realtime Solutions",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-14",
+      "postedAt": "2026-12-14T16:37:48+05:30",
+      "location": "Colombo 3",
+      "employmentType": "Full Time",
+      "id": "ikman:system-with-network-administrator-male-colombo-7",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "ikman",
+          "listingUrl": "https://ikman.lk/en/ad/system-with-network-administrator-male-colombo-7",
+          "sourceCategories": [
+            "ikman/technology"
+          ],
+          "title": "System With Network Administrator (Male)",
+          "company": "Realtime Solutions",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-14",
+          "postedAt": "2026-12-14T16:37:48+05:30",
+          "location": "Colombo 3",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/4d9a7401-b528-4247-bc2b-e69af9182b7d",
       "title": "Software Engineer",
@@ -671,43 +1153,6 @@
           "location": " · kandy, Central Province",
           "employmentType": "full-time",
           "applyUrl": "https://www.linkedin.com/jobs/view/4500953237"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/5153a9b7-c6dc-4aa0-8973-4d8c57924d9e",
-      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-      "company": "ORYSYS Limited",
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-14",
-      "postedAt": "2026-12-14T07:29:52.970Z",
-      "location": " · Colombo 3",
-      "seniority": "Senior (3+ yrs)",
-      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581895&ec=DEFZZZ",
-      "id": "topjobs:1581895",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/5153a9b7-c6dc-4aa0-8973-4d8c57924d9e",
-          "sourceCategories": [
-            "eight5/fullstack",
-            "eight5/software_engineering"
-          ],
-          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-          "company": "ORYSYS Limited",
-          "firstSeenAt": "2026-12-15T02:32:41.010Z",
-          "postedOn": "2026-12-14",
-          "postedAt": "2026-12-14T07:29:52.970Z",
-          "location": " · Colombo 3",
-          "seniority": "Senior (3+ yrs)",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581895&ec=DEFZZZ"
         }
       ]
     },
@@ -898,8 +1343,46 @@
       ]
     },
     {
+      "source": "smartrecruiters",
+      "listingUrl": "https://jobs.smartrecruiters.com/IFS1/744000166868699-ifs-software-engineer-senior-ifs-software-engineer-igt1-",
+      "title": "IFS Software Engineer / Senior IFS Software Engineer (IGT1)",
+      "company": "IFS",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-14",
+      "postedAt": "2026-12-14T03:12:51.332Z",
+      "location": "Port City, WESTERN PROVINCE, Sri Lanka",
+      "employmentType": "Full-time",
+      "seniority": "Mid-Senior Level",
+      "applyUrl": "https://jobs.smartrecruiters.com/IFS1/744000166868699-ifs-software-engineer-senior-ifs-software-engineer-igt1-?oga=true",
+      "id": "smartrecruiters:IFS1:744000166868699",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "smartrecruiters",
+          "listingUrl": "https://jobs.smartrecruiters.com/IFS1/744000166868699-ifs-software-engineer-senior-ifs-software-engineer-igt1-",
+          "sourceCategories": [
+            "smartrecruiters/IFS1"
+          ],
+          "title": "IFS Software Engineer / Senior IFS Software Engineer (IGT1)",
+          "company": "IFS",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-14",
+          "postedAt": "2026-12-14T03:12:51.332Z",
+          "location": "Port City, WESTERN PROVINCE, Sri Lanka",
+          "employmentType": "Full-time",
+          "seniority": "Mid-Senior Level",
+          "applyUrl": "https://jobs.smartrecruiters.com/IFS1/744000166868699-ifs-software-engineer-senior-ifs-software-engineer-igt1-?oga=true"
+        }
+      ]
+    },
+    {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data Analyst",
       "company": "SLIC Life Limited",
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
@@ -930,7 +1413,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -944,7 +1427,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=32&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=50&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Embedded Software Engineer",
       "company": "Custom Denning Sri Lanka",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -960,7 +1443,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=32&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=50&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1232,7 +1715,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=46&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Information Security Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -1248,7 +1731,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=46&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1262,7 +1745,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=37&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Agentic AI Software Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -1279,7 +1762,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=37&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1756,6 +2239,40 @@
       ]
     },
     {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/516987",
+      "title": "Full Stack Engineer (BFSII)",
+      "company": "Surge Global",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-10",
+      "postedAt": "2026-12-10T04:37:31+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:516987",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/516987",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "Full Stack Engineer (BFSII)",
+          "company": "Surge Global",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-10",
+          "postedAt": "2026-12-10T04:37:31+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/d35c0574-e67a-404f-8456-4399510e108f",
       "title": "Web Developer",
@@ -1793,7 +2310,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=49&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Developer (Java & React)",
       "company": "Fortunaglobal (Pvt) Limited",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -1826,7 +2343,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=49&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
