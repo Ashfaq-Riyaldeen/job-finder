@@ -6,7 +6,7 @@ export const PROVIDERS = {
   itpro: { label: 'ITPro', url: 'https://itpro.lk/', active: true },
   topjobs: { label: 'TopJobs', url: 'https://www.topjobs.lk/', active: true },
   rooster: { label: 'Rooster', url: 'https://rooster.jobs/', active: true },
-  xpressjobs: {label:'XpressJobs',url:'https://xpress.jobs/jobs/it-jobs?page=1&postedIn=7',active:true},
+  xpressjobs: {label:'XpressJobs',url:'https://xpress.jobs/jobs/it-jobs?page=1&postedIn=7',active:false,visible:false,reason:'The GitHub runner received a security challenge. Provider access for this runner must be resolved before activation.'},
   ikman: {label:'ikmanJOBS',url:'https://ikman.lk/en/ads/sri-lanka/jobs',active:true},
   hotjobs: {label:'HotJobs',url:'https://hotjobs.lk/',active:true},
   jobeka: {label:'JobEka',url:'https://jobeka.lk/jobs',active:true},

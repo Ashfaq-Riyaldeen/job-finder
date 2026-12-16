@@ -51,3 +51,7 @@ Sysco's supplied Workdaysite host returned 44 Sri Lanka jobs. A Software Enginee
 JobNest's public listing POST and vacancy.php detail GET returned ordinary HTML without authentication. Only category filters, numeric paging, explicit Posted dates and matching details are parsed; all account/applicant/notification/sharing functions and embedded resources are ignored. The exact IT category slugs and all-valued defaults were observed in the public page.
 
 Native transport protections are shared with Rooster and new paths have separate strict policies. The four retired unavailable families have no HTTP targets or probes. Legacy status decoding does not restore collection permissions. Candidate activation requires complete read-only verification from the GitHub runner; local reachability alone is not production evidence.
+## Production runner verification — 16 December 2026
+
+Read-only GitHub Actions run 49829617566 completed JobNest collection (seven eligible jobs, 26 requests) and Sysco LABS collection (two eligible jobs, nine requests). These adapters may be activated. XpressJobs returned a security challenge on its first request; keep it disabled and hidden, without retrying or bypassing the challenge. LSEG remains disabled following its earlier HTTP 429 challenge. These observations verify bounded public extraction behavior; they are not a guarantee that a third-party website has no vulnerabilities.
+

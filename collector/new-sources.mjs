@@ -69,7 +69,7 @@ export async function collectXpress({request=createNewTransport('xpressjobs'),no
  }check(false,'pagination');
 }
 export function jobnestDate(text){const m=text.match(/Posted:\s*(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})/i);check(m,'publication-date');const month=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(m[2].toLowerCase())+1;return sourceDate(`${m[3]}-${String(month).padStart(2,'0')}-${m[1].padStart(2,'0')}`);}
-export function jobnestCards(html){const $=inertHtml(html),cards=$('article.job-card');if(!cards.length){check(/No vacancies found\./.test($.text()));return [];}
+export function jobnestCards(html){const $=inertHtml(html);$('script,style,form,iframe,noscript').remove();const cards=$('article.job-card');if(!cards.length){check($.text().replace(/\s+/g,' ').trim()==='No vacancies found.');return [];}
  return cards.map((_,e)=>{const c=$(e),m=(c.attr('onclick')||'').match(/^viewVacancy\(event,\s*(\d+)\);?$/);check(m&&int(m[1],1,Number.MAX_SAFE_INTEGER));return{id:Number(m[1]),title:clean(c.find('.job-title').text(),300),...jobnestDate(c.text())};}).get();}
 export async function collectJobnest({request=createNewTransport('jobnest'),now=Date.now()}={}){
  const rows=new Map();let pages=0,details=0;

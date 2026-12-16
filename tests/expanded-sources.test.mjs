@@ -16,6 +16,7 @@ it('registers retained sources and only the requested Workday accounts',()=>{
  expect(Object.keys(PROVIDERS)).toHaveLength(15);expect(BOARDS).toHaveLength(11);expect(BASE_STREAMS).toHaveLength(13);
  for(const source of ['ashby','careers360','jobber','jobsnet'])expect(PROVIDERS[source]).toBeUndefined();
  expect(STREAMS['workday/sysco']).toBeTruthy();expect(STREAMS['workday/lseg']).toBeUndefined();
+ expect(PROVIDERS.xpressjobs.active).toBe(false);expect(PROVIDERS.xpressjobs.visible).toBe(false);expect(STREAMS['xpressjobs/technology']).toBeUndefined();
  expect(PROVIDERS.rooster.active).toBe(true);expect(STREAMS['rooster/technology'].expanded).toBe(true);
 });
 it('preserves old IDs, namespaces employer IDs and removes tracking parameters',()=>{

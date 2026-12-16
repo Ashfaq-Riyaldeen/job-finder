@@ -147,4 +147,6 @@ New source clients share Rooster's protected native HTTPS transport: exact per-s
 
 Run `node collector/verify-candidates.mjs` for read-only XpressJobs, JobNest and Sysco checks. LSEG is skipped unless explicitly requested with `--only workday/lseg --allow-lseg-check` after its cooldown/provider allowance. The source-check workflow has a candidates scope for verification on the production runner before activation. Read-only checks honor existing status and print newly encountered cooldowns without publishing data. Never bypass provider challenges.
 
+Runner verification on 16 December 2026 (run 49829617566) succeeded for JobNest (seven eligible jobs, 26 requests) and Sysco LABS (two eligible jobs, nine requests), so these sources are enabled. XpressJobs stopped on its first request with a security challenge and remains disabled and hidden from the public UI. Its corrected adapter is retained for recovery once provider access for the runner is resolved. LSEG also remains disabled. A successful local fetch does not override a runner access restriction.
+
 Release the compatible reader before publishing new source data. Standard-runner failures keep candidates hidden rather than displaying obsolete generic pending explanations. See SOURCE-SECURITY-REVIEW.md for evidence and known limitations.

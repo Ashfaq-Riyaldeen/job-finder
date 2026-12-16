@@ -44,3 +44,19 @@ test('reads the previous status format and labels added sources awaiting first r
  const jobeka=page.locator('.source-health > div').filter({has:page.getByText('JobEka',{exact:true})});await expect(jobeka).toContainText('Awaiting first refresh.');
  await expect(page.getByText('JobsNet: pending',{exact:true})).toHaveCount(0);await expect(page.getByRole('combobox',{name:'Job source',exact:true}).locator('option[value=jobsnet]')).toHaveCount(0);
 });
+
+test('shows verified JobNest and Sysco cards and hides blocked and retired sources',async({page})=>{
+ await page.clock.install({time:new Date(stamp)});const results:any=states();
+ results['jobnest/technology'].items=[{title:'Mobile App Developer',company:'Synthetic JobNest',location:'Colombo, Sri Lanka',postedOn:'2026-12-11',listingUrl:'https://www.jobnest.lk/vacancy.php?vacancy_id=42'}];
+ results['workday/sysco'].items=[{title:'Software Engineer',company:'Sysco LABS',location:'Colombo, Sri Lanka',postedOn:'2026-12-11',listingUrl:'https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sri-Lanka/Software-Engineer_R42'}];
+ const data=reconcileSources(emptyFeed(),{},results,stamp);
+ await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'d'.repeat(40)}}}));
+ await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:data.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:data.status}));
+ await page.goto('/');const source=page.getByRole('combobox',{name:'Job source',exact:true});
+ for(const value of ['xpressjobs','ashby','careers360','jobber','jobsnet'])await expect(source.locator(`option[value=${value}]`)).toHaveCount(0);
+ for(const [value,title,url]of [['jobnest','Mobile App Developer','https://www.jobnest.lk/vacancy.php?vacancy_id=42'],['workday','Software Engineer','https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sri-Lanka/Software-Engineer_R42']]){
+  await source.selectOption(value);await expect(page.locator('article')).toHaveCount(1);await expect(page.getByRole('heading',{name:title,exact:true})).toBeVisible();
+  await expect(page.getByRole('link',{name:'View post',exact:true})).toHaveAttribute('href',url);
+ }
+ await expect(page.getByRole('alert')).toHaveCount(0);
+});

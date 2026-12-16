@@ -86,7 +86,7 @@ export function createPublicTransport({ buildRequest, maxRequests=25, lookupImpl
                 const error = new PublicSourceError('rate-limit'); error.nextAllowedAt = new Date(host.cooldownUntil).toISOString();
                 res.destroy(); reject(error); return;
               }
-              if ([401,403].includes(res.statusCode)) return fail('security-challenge');
+              if ([401,403].includes(res.statusCode)||res.headers['cf-mitigated']==='challenge') return fail('security-challenge');
               if (res.statusCode < 200 || res.statusCode >= 300) return fail('http');
               if (!(spec.type==='json'?/^application\/json(?:\s*;|$)/i:/^text\/html(?:\s*;|$)/i).test(res.headers['content-type'] || '') ||
                   (res.headers['content-encoding'] && res.headers['content-encoding'] !== 'identity')) return fail('content-type');
