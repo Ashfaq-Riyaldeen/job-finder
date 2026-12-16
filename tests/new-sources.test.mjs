@@ -37,6 +37,7 @@ const card=(id,title='Mobile App Developer')=>`<article class="job-card" onclick
 it('parses JobNest handlers as literals, validates dates and handles explicit empty pages',()=>{
  expect(jobnestCards(card(42))[0]).toEqual({id:42,title:'Mobile App Developer',postedOn:'2026-12-15'});
  expect(jobnestCards('No vacancies found.')).toEqual([]);
+ expect(()=>jobnestCards('<div>'.repeat(110)+card(42)+'</div>'.repeat(110))).toThrow();
  for(const html of ['<p>Error</p>',card(1).replace('15 Dec','31 Feb'),card(1).replace('viewVacancy(event, 1);','eval(secret)')])expect(()=>jobnestCards(html)).toThrow();
 });
 it('collects JobNest mobile roles and malformed full-stack spelling without submitting forms',async()=>{
