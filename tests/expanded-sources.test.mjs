@@ -12,9 +12,11 @@ const stamp='2026-12-11T10:00:00Z',now=Date.parse(stamp),date='2026-12-10T12:00:
 const data=(extra={})=>({'@type':'JobPosting',title:'Software Engineer',hiringOrganization:{name:'Synthetic'},datePosted:date,employmentType:'FULL_TIME',jobLocation:{address:{addressLocality:'Colombo',addressCountry:'LK'}},...extra});
 const ld=value=>`<script type="application/ld+json">${JSON.stringify(value)}</script>`;
 const all=()=>Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
-it('registers all 18 families and exactly the 14 supplied employer accounts',()=>{
- expect(Object.keys(PROVIDERS)).toHaveLength(18);expect(BOARDS).toHaveLength(14);expect(BASE_STREAMS).toHaveLength(13);
- for(const source of ['ashby','workday','careers360','jobber','jobsnet','xpressjobs']){expect(PROVIDERS[source].active).toBe(false);expect(PROVIDERS[source].reason).toBeTruthy();}
+it('registers retained sources and only the requested Workday accounts',()=>{
+ expect(Object.keys(PROVIDERS)).toHaveLength(15);expect(BOARDS).toHaveLength(11);expect(BASE_STREAMS).toHaveLength(13);
+ for(const source of ['ashby','careers360','jobber','jobsnet'])expect(PROVIDERS[source]).toBeUndefined();
+ expect(STREAMS['workday/sysco']).toBeTruthy();expect(STREAMS['workday/lseg']).toBeUndefined();
+ expect(PROVIDERS.xpressjobs.active).toBe(false);expect(PROVIDERS.xpressjobs.visible).toBe(false);expect(STREAMS['xpressjobs/technology']).toBeUndefined();
  expect(PROVIDERS.rooster.active).toBe(true);expect(STREAMS['rooster/technology'].expanded).toBe(true);
 });
 it('preserves old IDs, namespaces employer IDs and removes tracking parameters',()=>{

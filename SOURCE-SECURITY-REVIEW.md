@@ -41,3 +41,17 @@ The legacy expanded transport accepted nonstandard ports, fragments and arbitrar
 The older transports still need a separately tested migration to DNS pinning, adapter-specific method/query schemas, stricter parser/response limits and conservative rate-limit handling. Their existing exact-host restrictions reduce exposure but are not equivalent to those controls. Do not use their existing active flags as new security approval.
 
 `npm audit --package-lock-only --ignore-scripts --json` reported zero known vulnerabilities in the full lockfile during this review. No dependencies were added. This is an advisory check, not a guarantee against unknown vulnerabilities. Daily collection remains on the existing isolated GitHub runner, with browser profiles absent and publishing credentials supplied only to the publish step. No deployment or production data publication is part of this local change.
+
+## Follow-up source implementation ? 16 December 2026
+
+The owner confirmed automated JobNest collection/display permission despite its published scraping restriction, and confirmed XpressJobs rights and UTC+05:30. XpressJobs pages are JavaScript shells; first-party code was inspected as inert text only during discovery. No scripts are fetched or executed by scheduled collection. Its public request includes postedIn, IT sector 30, and the detail top-level createdDate is used by its own JobPosting code. Seven-day/24-hour searches returned 59/22 listings locally; the new adapter returned four eligible roles. Null list dates and the site's fallback to today are never used.
+
+Sysco's supplied Workdaysite host returned 44 Sri Lanka jobs. A Software Engineer detail (R270991) established the board, absolute startDate and public posting route. LSEG's supplied page still returned HTTP 429 with cf-mitigated challenge; no further LSEG requests or challenge bypass were attempted. JLL/PwC/Unilever are removed from network configuration, with historical public-link recognition only.
+
+JobNest's public listing POST and vacancy.php detail GET returned ordinary HTML without authentication. Only category filters, numeric paging, explicit Posted dates and matching details are parsed; all account/applicant/notification/sharing functions and embedded resources are ignored. The exact IT category slugs and all-valued defaults were observed in the public page.
+
+Native transport protections are shared with Rooster and new paths have separate strict policies. The four retired unavailable families have no HTTP targets or probes. Legacy status decoding does not restore collection permissions. Candidate activation requires complete read-only verification from the GitHub runner; local reachability alone is not production evidence.
+## Production runner verification — 16 December 2026
+
+Read-only GitHub Actions run 49829617566 completed JobNest collection (seven eligible jobs, 26 requests) and Sysco LABS collection (two eligible jobs, nine requests). These adapters may be activated. XpressJobs returned a security challenge on its first request; keep it disabled and hidden, without retrying or bypassing the challenge. LSEG remains disabled following its earlier HTTP 429 challenge. These observations verify bounded public extraction behavior; they are not a guarantee that a third-party website has no vulnerabilities.
+

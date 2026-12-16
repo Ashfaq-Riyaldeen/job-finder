@@ -2,14 +2,14 @@ export const GROUPS = { engineering: 'Software Engineering & Full Stack', devops
 export const SOURCE_GROUPS = { software_engineering: 'engineering', fullstack: 'engineering', devops: 'devops_cloud', cloud: 'devops_cloud', ml_ai: 'ai_data', data_science: 'ai_data', security: 'security' };
 export const categoryUrl = category => `https://eight5.lk/jobs?category=${category}&posted=week`;
 const families = {
- engineering: /\b(?:software\s+(?:engineers?|developers?)|web\s+developers?|full[ -]?stack(?:\s+software)?\s+(?:developers?|engineers?)|(?:front[ -]?end|back[ -]?end|mobile|application)(?:\s+software)?\s+(?:developers?|engineers?))\b/i,
+ engineering: /\b(?:software\s+(?:engineers?|developers?)|web\s+developers?|full[ -]?stack(?:\s+software)?\s+(?:developers?|engineers?)|(?:front[ -]?end|back[ -]?end|mobile(?: app)?|android|ios|application)(?:\s+software)?\s+(?:developers?|engineers?))\b/i,
  devops_cloud: /\b(?:devops|devsecops|sre|site reliability|platform|infrastructure|systems?|network|cloud|azure|aws|gcp|kubernetes)\b/i,
  ai_data: /\b(?:ai|ml|machine learning|genai|generative ai|data|analytics|business intelligence|bi|power bi)\b/i,
  security: /\b(?:cyber[ -]?security|security|soc|devsecops|appsec)\b/i,
 };
 export function categoryLevels(title, employmentType = '', group = 'engineering', seniority = '') {
  if (typeof title !== 'string' || !families[group]) return [];
- const text=title.normalize('NFKC').toLowerCase().replace(/\b(?:sr|snr)\.?(?=\s|\/)/g,'senior');
+ const text=title.normalize('NFKC').toLowerCase().replace(/\bfull\?stack\b/g,'full stack').replace(/[\u2010-\u2015]/g,'-').replace(/\b(?:sr|snr)\.?(?=\s|\/)/g,'senior');
  if (/\b(?:intern(?:ship)?s?|trainee|lead(?:er)?|staff|principal|architect|manager|director|head|chief|lecturer|teacher|instructor|demonstrator|recruiter|sales|guard|secretary|receptionist)\b/.test(text)
   || /\b(?:intern(?:ship)?s?|trainee)\b/i.test(employmentType)
   || /\b(?:lead|staff|principal|architect|manager|director|head|chief|executive)\b/i.test(seniority)) return [];
