@@ -1,9 +1,97 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-16T15:45:11.470Z",
-  "lastSuccessfulRefreshAt": "2026-12-16T15:45:11.470Z",
+  "updatedAt": "2026-12-16T17:47:31.899Z",
+  "lastSuccessfulRefreshAt": "2026-12-16T17:47:31.899Z",
   "jobs": [
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16127/cybersecurity-analyst-at-kangaro-tech/",
+      "title": "Cybersecurity Analyst",
+      "company": "Kangaro Tech",
+      "firstSeenAt": "2026-12-16T17:47:31.899Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T22:30:11+05:30",
+      "location": "Remote",
+      "employmentType": "full-time",
+      "id": "itpro:16127",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/d36ec48c-783b-40a2-85bb-e9147d0ce036",
+          "sourceCategories": [
+            "eight5/security"
+          ],
+          "title": "Cybersecurity Analyst",
+          "company": "Kangaro Tech",
+          "firstSeenAt": "2026-12-16T17:47:31.899Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T17:00:11.000Z",
+          "location": "",
+          "employmentType": "full-time",
+          "seniority": "Entry",
+          "applyUrl": "https://itpro.lk/job/16127/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16127/cybersecurity-analyst-at-kangaro-tech/",
+          "sourceCategories": [
+            "itpro/devops-cloud"
+          ],
+          "title": "Cybersecurity Analyst",
+          "company": "Kangaro Tech",
+          "firstSeenAt": "2026-12-16T17:47:31.899Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T22:30:11+05:30",
+          "location": "Remote",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/b09c9ac3-2be2-44e1-8543-023cacaaa418",
+      "title": "Associate Data Engineer",
+      "company": "iLabs",
+      "firstSeenAt": "2026-12-16T17:47:31.899Z",
+      "postedOn": "2026-12-16",
+      "postedAt": "2026-12-16T16:37:57.000Z",
+      "location": " · Battaramulla, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior (1+ yr)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502146869",
+      "id": "eight5:b09c9ac3-2be2-44e1-8543-023cacaaa418",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/b09c9ac3-2be2-44e1-8543-023cacaaa418",
+          "sourceCategories": [
+            "eight5/data_science"
+          ],
+          "title": "Associate Data Engineer",
+          "company": "iLabs",
+          "firstSeenAt": "2026-12-16T17:47:31.899Z",
+          "postedOn": "2026-12-16",
+          "postedAt": "2026-12-16T16:37:57.000Z",
+          "location": " · Battaramulla, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4502146869"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/4bbc3163-ce98-4b75-a334-5aa34fb706a3",
@@ -343,7 +431,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=17&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Web Developer",
       "company": "eBEYONDS (Pvt) Ltd",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -374,7 +462,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=17&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -388,7 +476,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
       "company": "ORYSYS Limited",
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
@@ -420,7 +508,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=15&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -434,7 +522,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data & AI Engineer",
       "company": "Thevaki Industries (Pvt) Ltd",
       "firstSeenAt": "2026-12-16T12:15:17.083Z",
@@ -450,7 +538,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=0&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=3&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1034,7 +1122,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data Analyst (AI & Business Analytics)",
       "company": "Company Name Withheld",
       "firstSeenAt": "2026-12-16T02:37:05.801Z",
@@ -1064,7 +1152,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=28&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582498&ac=DEFZZZ&ec=DEFZZZ&rid=31&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1446,7 +1534,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=40&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Data Analyst",
       "company": "SLIC Life Limited",
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
@@ -1477,7 +1565,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=40&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581854&ac=DEFZZZ&ec=DEFZZZ&rid=43&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1491,7 +1579,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=47&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=50&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Embedded Software Engineer",
       "company": "Custom Denning Sri Lanka",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -1507,7 +1595,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=47&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581494&ac=DEFZZZ&ec=DEFZZZ&rid=50&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1779,7 +1867,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=61&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Information Security Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-08T10:11:50.965Z",
@@ -1795,7 +1883,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=61&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001539697&ac=0000000271&ec=0000000350&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1809,7 +1897,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=52&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Agentic AI Software Engineer (1)",
       "company": "CMS (Pvt) Ltd",
       "firstSeenAt": "2026-12-12T08:42:56.363Z",
@@ -1826,7 +1914,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=52&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581512&ac=0000000271&ec=0000000350&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -2598,7 +2686,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Full Stack Developer (Java & React)",
       "company": "Fortunaglobal (Pvt) Limited",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -2631,7 +2719,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=64&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580943&ac=DEFZZZ&ec=DEFZZZ&rid=67&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
