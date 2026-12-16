@@ -10,7 +10,7 @@ const families = {
 export function categoryLevels(title, employmentType = '', group = 'engineering', seniority = '') {
  if (typeof title !== 'string' || !families[group]) return [];
  const text=title.normalize('NFKC').toLowerCase().replace(/\b(?:sr|snr)\.?(?=\s|\/)/g,'senior');
- if (/\b(?:intern(?:ship)?s?|trainee|lead(?:er)?|staff|principal|architect|manager|director|head|chief|lecturer|teacher|instructor|demonstrator|recruiter|sales|guard)\b/.test(text)
+ if (/\b(?:intern(?:ship)?s?|trainee|lead(?:er)?|staff|principal|architect|manager|director|head|chief|lecturer|teacher|instructor|demonstrator|recruiter|sales|guard|secretary|receptionist)\b/.test(text)
   || /\b(?:intern(?:ship)?s?|trainee)\b/i.test(employmentType)
   || /\b(?:lead|staff|principal|architect|manager|director|head|chief|executive)\b/i.test(seniority)) return [];
  if (!families[group].test(text)) return [];

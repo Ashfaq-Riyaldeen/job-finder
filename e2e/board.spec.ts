@@ -58,7 +58,10 @@ test('renders multi-source date-only listings, pending providers, and filters se
  await expect(page.locator('article').getByText(/^Opened (?:8 Dec 2026|Dec 8, 2026)$/)).toBeVisible();
  const card=page.locator('article').filter({has:page.getByRole('heading',{name:'Web Developer',exact:true})});
  await expect(card.getByText(/^Posted (?:2 Dec 2026|Dec 2, 2026)$/)).toBeVisible();await expect(card.getByText('ITPro',{exact:true})).toBeVisible();
- await page.getByText('Source refresh details',{exact:false}).click();await expect(page.getByText('Rooster: pending',{exact:true})).toBeVisible();
+ await page.getByText('Source refresh details',{exact:false}).click();
+ const rooster=page.locator('.source-health > div').filter({has:page.getByText('Rooster',{exact:true})});
+ await expect(rooster).toContainText('technology: success');
+ await expect(page.getByText('Rooster: pending',{exact:true})).toHaveCount(0);
  await page.getByRole('combobox',{name:'Listing date'}).selectOption('6');await expect(page.locator('article')).toHaveCount(1);
  await page.getByRole('combobox',{name:'Listing date'}).selectOption('all');await page.getByRole('button',{name:'Junior',exact:true}).click();
  await expect(page.locator('article')).toHaveCount(1);await expect(page.getByRole('heading',{name:'Junior Cloud Engineer'})).toBeVisible();

@@ -21,17 +21,16 @@ export async function refresh({ directory, collect = collectSources, now }) {
   try {
     const previous = await readJson(file('jobs.json'), emptyFeed());
     const ledger = await readJson(file('seen.json'), {});
+    const priorStatus = await readJson(file('status.json'), {});
     let result;
-    try { result = await collect(); } catch { if(previous.schemaVersion===3 || collect===collectSources) result = { streams: {} }; else throw new Error('Collection failed'); }
+    try { result = await collect({priorStatus}); } catch { if(previous.schemaVersion===3 || collect===collectSources) result = { streams: {} }; else throw new Error('Collection failed'); }
     now ??= new Date().toISOString();
     if(result?.streams || previous.schemaVersion===3){
-      const priorStatus=await readJson(file('status.json'),{});
       const next=reconcileSources(previous,ledger,result?.streams || {},now,priorStatus);
       await writeFile(file('jobs.json'),encode(next.feed));
       await writeFile(file('seen.json'),encode(next.ledger));
       await writeFile(file('status.json'),encode(next.status));return next.status;
     } else if(result?.categories){
-      const priorStatus=await readJson(file('status.json'),{});
       const next=reconcileGroups(previous,ledger,result.categories,now,priorStatus);
       if(next.writeFeed){await writeFile(file('jobs.json'),encode(next.feed));await writeFile(file('seen.json'),encode(next.ledger));}
       await writeFile(file('status.json'),encode(next.status));return next.status;

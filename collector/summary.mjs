@@ -19,6 +19,7 @@ export function formatRefreshSummary(status) {
     ...keys.map(key => `| ${key} | ${states[key].outcome} | ${states[key].lastSuccessfulRefreshAt || 'Never'} |`),
     '',
   );
+  if(status.providers)lines.push('Unavailable or pending sources:','',...Object.entries(status.providers).filter(([,provider])=>!provider.active).map(([key,provider])=>`- ${key}: ${provider.message}`),'');
   return lines.join('\n');
 }
 
