@@ -59,4 +59,11 @@ test('shows verified JobNest and Sysco cards and hides blocked and retired sourc
   await expect(page.getByRole('link',{name:'View post',exact:true})).toHaveAttribute('href',url);
  }
  await expect(page.getByRole('alert')).toHaveCount(0);
+ await expect(page.locator('.hero-meta')).toContainText('Scheduled at 9 a.m. and 4 p.m.');
+ await page.locator('details.source-health summary').click();
+ const lseg=page.getByRole('link',{name:'LSEG careers',exact:true});
+ await expect(lseg).toHaveAttribute('href','https://lseg.wd3.myworkdayjobs.com/Careers?locationCountry=db69e062446c11de98360015c5e6daf6');
+ await expect(lseg).toHaveAttribute('target','_blank');await expect(lseg).toHaveAttribute('rel','noopener noreferrer');
+ await expect(lseg.locator('..')).toContainText('Automatic import unavailable.');
+ await expect(page.locator('.source-health')).not.toContainText('lseg: success');
 });
