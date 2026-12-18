@@ -55,3 +55,9 @@ Native transport protections are shared with Rooster and new paths have separate
 
 Read-only GitHub Actions run 49829617566 completed JobNest collection (seven eligible jobs, 26 requests) and Sysco LABS collection (two eligible jobs, nine requests). These adapters may be activated. XpressJobs returned a security challenge on its first request; keep it disabled and hidden, without retrying or bypassing the challenge. LSEG remains disabled following its earlier HTTP 429 challenge. These observations verify bounded public extraction behavior; they are not a guarantee that a third-party website has no vulnerabilities.
 
+## LSEG and twice-daily scheduling — 18 December 2026
+
+After the earlier cooldown elapsed, one read-only native-client LSEG request again returned HTTP 429. The diagnostic printed nextAllowedAt 2026-12-19T14:30:31.377Z (approximately 8 p.m. Sri Lanka time). This check does not persist status; operators must honor the printed cooldown before another explicit check. LSEG remains disabled, with only the fixed, owner-supplied Sri Lanka careers URL shown for manual browsing and labeled Automatic import unavailable. No additional LSEG requests are made in this release, and Sysco collection remains independent.
+
+The owner approved two daily collection starts at 09:00 and 16:00 Asia/Colombo, accepting GitHub's best-effort scheduling. The UTC cron is 30 3,10 * * *. Existing per-run budgets, request gaps and persisted 24-hour/Retry-After cooldowns remain enforced; a throttled source may therefore skip a later daily run. The collector continues running on the isolated public GitHub runner rather than on Vercel. No new source host, credential, dependency or job-feed schema is introduced by these presentation and scheduling changes.
+

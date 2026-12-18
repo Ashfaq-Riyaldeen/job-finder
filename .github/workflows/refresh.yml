@@ -1,7 +1,8 @@
 name: Refresh job data
 on:
   schedule:
-    - cron: '30 6 * * *'
+    # 09:00 and 16:00 Asia/Colombo (UTC+05:30); GitHub may delay starts.
+    - cron: '30 3,10 * * *'
   workflow_dispatch:
 permissions: {}
 concurrency:
