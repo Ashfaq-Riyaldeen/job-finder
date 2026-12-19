@@ -1,9 +1,16 @@
 name: Refresh job data
+run-name: ${{ inputs.target_at && format('Refresh target {0}', inputs.target_at) || 'Manual job refresh' }}
 on:
-  schedule:
-    # 09:00 and 16:00 Asia/Colombo (UTC+05:30); GitHub may delay starts.
-    - cron: '30 3,10 * * *'
   workflow_dispatch:
+    inputs:
+      target_at:
+        description: Optional intended publication target in UTC (09:00 or 16:00 Asia/Colombo)
+        type: string
+        required: false
+      execution_id:
+        description: Vercel execution ID; leave empty for a manual recovery
+        type: string
+        required: false
 permissions: {}
 concurrency:
   group: production-job-data
@@ -15,6 +22,7 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: write
+      actions: read
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -32,13 +40,22 @@ jobs:
       - name: Install collector dependencies
         working-directory: app
         run: npm ci --omit=dev --ignore-scripts
+      - name: Admit refresh target and skip duplicates
+        id: prepare
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REFRESH_TARGET_AT: ${{ inputs.target_at }}
+          REFRESH_EXECUTION_ID: ${{ inputs.execution_id }}
+        run: node app/collector/prepare-refresh.mjs job-data
       - name: Collect and reconcile
+        if: steps.prepare.outputs.collect == 'true'
         id: collect
         continue-on-error: true
         env:
           EXPANDED_SOURCES_ENABLED: ${{ vars.EXPANDED_SOURCES_ENABLED }}
         run: node app/collector/refresh.mjs job-data
       - name: Publish data branch only
+        if: steps.prepare.outputs.collect == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
