@@ -2,28 +2,24 @@ import { PROVIDERS, STREAMS, sourceMembership } from '../shared/sources.mjs';
 import { BOARDS } from '../shared/boards.mjs';
 import { GROUPS, SOURCE_GROUPS, jobGroups, jobLevels } from '../shared/categories.mjs';
 import { useEffect, useMemo, useState } from 'react';
+import { useFeed } from './useFeed';
+import { refreshTiming } from '../shared/refresh-schedule.mjs';
 import { VISIBLE_ROLE_LABELS as ROLE_LABELS } from '../shared/eligibility.mjs';
-import { validateFeed, validateStatus } from '../shared/feed.mjs';
 import { nextCalendarBoundary, matchesPostingDay, recentDateOptions, postingDate } from '../shared/eligibility.mjs';
 
 export type Job = { id: string; title: string; company: string; location?: string; employmentType?: string; levels: string[]; firstSeenAt: string; postedAt?: string; listingUrl: string; applyUrl?: string; groups?: string[]; sourceCategories?: string[]; seniority?: string; source?: string; postedOn?: string; sourceRecords?: Array<{source: string; listingUrl: string}> };
-type Feed = { schemaVersion: number; source: string; lastSuccessfulRefreshAt: string | null; updatedAt?: string; jobs: Job[] };
+export type Feed = { schemaVersion: number; source: string; lastSuccessfulRefreshAt: string | null; updatedAt?: string; jobs: Job[] };
 type SourceState = {outcome: string; lastSuccessfulRefreshAt: string | null; message: string};
-type Status = { outcome: string; message: string; lastAttemptAt: string; categories?: Record<string, SourceState>; streams?: Record<string, SourceState>; providers?: Record<string, {active: boolean; message?: string}> };
+export type Status = { outcome: string; message: string; lastAttemptAt: string; categories?: Record<string, SourceState>; streams?: Record<string, SourceState>; providers?: Record<string, {active: boolean; message?: string}>; refreshRun?: {trigger:string;targetAt?:string;startedAt:string;completedAt:string;runId:string} };
 export const dateLabel = (value: string) => new Intl.DateTimeFormat('en-LK', { timeZone: 'Asia/Colombo', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(value));
 
 export function App() {
-  const [feed, setFeed] = useState<Feed | null>(null);
-  const [status, setStatus] = useState<Status | null>(null);
-  const [error, setError] = useState(false);
-  const [statusError, setStatusError] = useState(false);
-  const [loading, setLoading] = useState(true);
+  const {feed,status,error,loading,refresh} = useFeed();
   const [query, setQuery] = useState('');
   const [group, setGroup] = useState('all');
   const [source, setSource] = useState('all');
   const [day, setDay] = useState('all');
   const [roles, setRoles] = useState<string[]>([]);
-  const [refresh, setRefresh] = useState(0);
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
     let boundary: ReturnType<typeof setTimeout>;
@@ -37,34 +33,7 @@ export function App() {
     window.addEventListener('focus', tick); document.addEventListener('visibilitychange', tick);
     return () => { clearInterval(timer); clearTimeout(boundary); window.removeEventListener('focus', tick); document.removeEventListener('visibilitychange', tick); };
   }, []);
-  useEffect(() => {
-    let active = true;
-    const abort = new AbortController();
-    const timeout = setTimeout(() => abort.abort(), 15000);
-    setLoading(true); setError(false); setStatusError(false);
-    const stamp = Date.now();
-    // Resolve one snapshot for both files: raw branch URLs can stay stale at
-    // GitHub's CDN even when requested with no-store and a fresh query string.
-    const revision = fetch(`/data/revision?t=${stamp}`, { cache: 'no-store', signal: abort.signal }).then(async response => {
-      if (!response.ok) throw new Error('Feed revision unavailable');
-      const ref = await response.json();
-      if (typeof ref.object?.sha !== 'string' || !/^[a-f0-9]{40}$/.test(ref.object.sha)) throw new Error('Invalid feed revision');
-      return ref.object.sha as string;
-    });
-    const get = async (file: string) => {
-      const sha = await revision;
-      const response = await fetch(`/data/${sha}/${file}?t=${stamp}`, { cache: 'no-store', signal: abort.signal });
-      if (!response.ok) throw new Error('Feed unavailable');
-      return response.json();
-    };
-    Promise.allSettled([get('jobs.json').then(validateFeed), get('status.json').then(validateStatus)]).then(([jobs, state]) => {
-      if (!active) return;
-      if (jobs.status === 'fulfilled') setFeed(jobs.value); else setError(true);
-      if (state.status === 'fulfilled') setStatus(state.value); else setStatusError(true);
-      setLoading(false);
-    }).finally(() => clearTimeout(timeout));
-    return () => { active = false; clearTimeout(timeout); abort.abort(); };
-  }, [refresh]);
+  const timing = status ? refreshTiming(status,now) : null;
   const jobs = useMemo(() => (feed?.jobs || []).filter(job =>
     jobLevels(job).length > 0 &&
     matchesPostingDay(job.postedAt || job.postedOn, day, now) &&
@@ -80,9 +49,9 @@ export function App() {
   return <>
     <header className="topbar"><a className="brand" href="/" aria-label="Lanka Engineering Jobs home"><span className="brand-mark">lj.</span><span>Lanka<span className="brand-light"> Engineering Jobs</span></span></a><span className="personal">A personal job board</span></header>
     <main>
-      <section className="hero"><p className="eyebrow">SOFTWARE ENGINEERING · SRI LANKA</p><h1>Your next chapter,<br/><span>one opportunity away.</span></h1><p className="intro">A focused place for engineering, cloud, AI, data, and security roles. Find an opportunity, then head to the original listing to take the next step.</p><div className="hero-meta"><span className="dot"/> Job boards and employer careers. Scheduled at 9 a.m. and 4 p.m.<span className="timezone">All times in Sri Lanka</span></div></section>
+      <section className="hero"><p className="eyebrow">SOFTWARE ENGINEERING · SRI LANKA</p><h1>Your next chapter,<br/><span>one opportunity away.</span></h1><p className="intro">A focused place for engineering, cloud, AI, data, and security roles. Find an opportunity, then head to the original listing to take the next step.</p><div className="hero-meta"><span className="dot"/> Job boards and employer careers. Target updates by 9 a.m. and 4 p.m.<span className="timezone">All times in Sri Lanka</span></div></section>
       <section className="board" aria-label="Job board">
-        <div className="board-heading"><div><p className="eyebrow">LISTINGS FROM THE LAST SEVEN DAYS</p><h2>Find your fit</h2></div><button className="refresh" disabled={loading} onClick={() => setRefresh(v => v + 1)}>{loading ? 'Checking…' : '↻ Refresh feed'}</button></div>
+        <div className="board-heading"><div><p className="eyebrow">LISTINGS FROM THE LAST SEVEN DAYS</p><h2>Find your fit</h2></div><button className="refresh" disabled={loading} onClick={refresh}>{loading ? 'Checking…' : '↻ Refresh feed'}</button></div>
         <label className="search"><span aria-hidden="true">⌕</span><input type="search" aria-label="Search jobs" placeholder="Search by title, company, or location" value={query} onChange={e => setQuery(e.target.value)}/><kbd aria-hidden="true">SEARCH</kbd></label>
         <label className="date-filter">Listing date<select aria-label="Listing date" value={day} onChange={e => setDay(e.target.value)}><option value="all">Last 7 days</option>{recentDateOptions(now).map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
         <label className="date-filter">Job source<select aria-label="Job source" value={source} onChange={e=>setSource(e.target.value)}><option value="all">All sources</option>{Object.entries(PROVIDERS).filter(([,p])=>!('visible' in p)||p.visible!==false).map(([key,provider])=><option key={key} value={key}>{provider.label}{provider.active?'':' (pending)'}</option>)}</select></label>
@@ -91,6 +60,8 @@ export function App() {
         <div className="feed-health" aria-live="polite">
           <span>{feed?.updatedAt ? `Feed updated: ${dateLabel(feed.updatedAt)}` : feed?.lastSuccessfulRefreshAt ? `Last successful refresh: ${dateLabel(feed.lastSuccessfulRefreshAt)}` : 'No successful source refresh yet'}</span>
           {status && <span>Last attempt: {dateLabel(status.lastAttemptAt)}</span>}
+          {status?.refreshRun && <span>Collection started: {dateLabel(status.refreshRun.startedAt)}{status.refreshRun.targetAt ? ` · Target: ${dateLabel(status.refreshRun.targetAt)}` : ' · Manual refresh'}</span>}
+          {timing?.message && <strong className="schedule-health">{timing.message}</strong>}
           {stale && <strong>Stale data — last successful refresh was over 36 hours ago.</strong>}
           {!status?.categories && !status?.streams && (status?.outcome === 'failed' || status?.outcome === 'partial') && <strong>The latest refresh did not complete. Showing the last good feed.</strong>}
           {status?.categories && group!=='all' && Object.entries(status.categories).filter(([key])=>(SOURCE_GROUPS as Record<string,string>)[key]===group).every(([,value])=>!value.lastSuccessfulRefreshAt) && <strong>This category has no successful source refresh yet.</strong>}
@@ -102,7 +73,6 @@ export function App() {
             return <div key={source}><b>{provider.label}</b>{[...new Set(states.filter(([,state])=>state.outcome!=='success').map(([,state])=>state.message))].map(message=><p className="source-reason" key={message}>{message}</p>)}{states.map(([key, state]) => <p key={key}><strong>{key.split('/')[1].replaceAll('_',' ').replaceAll('-',' ')}: {state.outcome}</strong> · Last successful: {state.lastSuccessfulRefreshAt ? dateLabel(state.lastSuccessfulRefreshAt) : 'Not yet refreshed'}{state.outcome!=='pending'&&(!state.lastSuccessfulRefreshAt || now-Date.parse(state.lastSuccessfulRefreshAt)>36*3600000) ? ' · Stale or unavailable' : ''}</p>)}{BOARDS.filter(board=>board.source===source).map(board=>'enabled' in board && board.enabled===false && 'browseUrl' in board ? <p key={board.id}><a href={String(board.browseUrl)} target="_blank" rel="noopener noreferrer">{board.label} careers</a> · Automatic import unavailable.</p> : null)}</div>;
           })}</details>}
           {status?.streams && status.outcome !== 'success' && <strong>{status.message}</strong>}
-          {statusError && <strong>Refresh status is unavailable.</strong>}
         </div>
         {error && <div className="notice" role="alert">The published feed could not be loaded. {feed ? 'Previously loaded results remain below.' : 'Please try refreshing again.'}</div>}
         {loading && !feed ? <div className="empty" role="status"><div className="empty-icon">↻</div><h3>Checking the board…</h3><p>Loading the latest published feed.</p></div> : <>

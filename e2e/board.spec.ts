@@ -6,7 +6,7 @@ test('filters individual dates and combines date, category and role controls',as
  const results:Record<string,any>=Object.fromEntries(Object.keys(SOURCE_GROUPS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
  results.devops.items=[{...job('today-cloud','Junior Cloud Engineer',['junior']),postedAt:'2026-12-07T02:00:00Z'},{...job('old-cloud','Associate Cloud Engineer',['associate']),postedAt:'2026-12-01T02:00:00Z'}];
  const result=reconcileGroups(emptyFeed(),{},results,'2026-12-07T10:00:00Z');
- await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'e'.repeat(40)}}}));
+ await page.route('**/data/revision{,?*}',r=>r.fulfill({json:{object:{sha:'e'.repeat(40)}}}));
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:result.feed}));
  await page.route('**/data/*/status.json?*',r=>r.fulfill({json:result.status}));
  await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
@@ -19,7 +19,7 @@ test('filters individual dates and combines date, category and role controls',as
 });
 test('shows unavailable source rather than successful empty results when every category fails',async({page})=>{
  const failed=reconcileGroups(emptyFeed(),{},{},now);
- await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'d'.repeat(40)}}}));
+ await page.route('**/data/revision{,?*}',r=>r.fulfill({json:{object:{sha:'d'.repeat(40)}}}));
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:failed.feed}));
  await page.route('**/data/*/status.json?*',r=>r.fulfill({json:failed.status}));
  await page.goto('/');await expect(page.getByText('Eight5 source unavailable',{exact:true})).toBeVisible();
@@ -35,12 +35,12 @@ test('refreshes recovered ITPro jobs and clears the former challenge and stale m
  const stamp='2026-12-10T12:00:00Z',later='2026-12-10T12:01:00Z';await page.clock.install({time:new Date(stamp)});
  const results:Record<string,any>=Object.fromEntries(Object.keys(STREAMS).map(key=>[key,{outcome:'success',complete:true,items:[]}]));
  const blocked={...results};for(const key of Object.keys(STREAMS).filter(key=>key.startsWith('itpro/')))blocked[key]={outcome:'partial',complete:false,reason:'security-challenge',items:[]};
- let next=reconcileSources(emptyFeed(),{},blocked,stamp);
- await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'9'.repeat(40)}}}));
+ let next=reconcileSources(emptyFeed(),{},blocked,stamp),revision='9';
+ await page.route('**/data/revision{,?*}',r=>r.fulfill({json:{object:{sha:revision.repeat(40)}}}));
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:next.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:next.status}));
  await page.goto('/');await page.locator('details.source-health summary').click();await expect(page.getByText(/Source security challenge \(HTTP 403\)/)).toBeVisible();
  results['itpro/software-engineering'].items=[{title:'Software Developer',company:'Synthetic',listingUrl:'https://itpro.lk/job/42/synthetic/',postedAt:stamp,employmentType:'full-time',location:'Colombo'}];
- next=reconcileSources(next.feed,next.ledger,results,later,next.status);await page.clock.fastForward(60010);
+ next=reconcileSources(next.feed,next.ledger,results,later,next.status);revision='8';await page.clock.fastForward(60010);
  await page.getByRole('button',{name:'Refresh feed'}).click();await expect(page.getByRole('heading',{name:'Software Developer',exact:true})).toBeVisible();
  await expect(page.getByText(/Source security challenge \(HTTP 403\)/)).toHaveCount(0);
  const itpro=page.locator('.source-health > div').filter({has:page.getByText('ITPro',{exact:true})});
@@ -52,7 +52,7 @@ test('renders multi-source date-only listings, pending providers, and filters se
  results['itpro/web-development'].items=[{title:'Web Developer',company:'Synthetic',listingUrl:'https://itpro.lk/job/42/synthetic/',postedOn:'2026-12-02'}];
  results['topjobs/software'].items=[{title:'Junior Cloud Engineer',company:'Synthetic',listingUrl:'https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=00099',postedOn:'2026-12-08'}];
  const next=reconcileSources(emptyFeed(),{},results,stamp);
- await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'f'.repeat(40)}}}));
+ await page.route('**/data/revision{,?*}',r=>r.fulfill({json:{object:{sha:'f'.repeat(40)}}}));
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:next.feed}));await page.route('**/data/*/status.json?*',r=>r.fulfill({json:next.status}));
  await page.goto('/');await expect(page.locator('article')).toHaveCount(2);
  await expect(page.locator('article').getByText(/^Opened (?:8 Dec 2026|Dec 8, 2026)$/)).toBeVisible();
@@ -75,7 +75,7 @@ test('groups related roles, deduplicates cross-listed jobs, and shows source-spe
  results.data_science.items=[job('data','Junior Data Analyst',['junior'])];
  const first=reconcileGroups(emptyFeed(),{},results,now);
  const partial=reconcileGroups(first.feed,first.ledger,{...results,cloud:{complete:false}},now,first.status);
- await page.route('**/data/revision?*',r=>r.fulfill({json:{object:{sha:'c'.repeat(40)}}}));
+ await page.route('**/data/revision{,?*}',r=>r.fulfill({json:{object:{sha:'c'.repeat(40)}}}));
  await page.route('**/data/*/jobs.json?*',r=>r.fulfill({json:partial.feed}));
  await page.route('**/data/*/status.json?*',r=>r.fulfill({json:partial.status}));
  await page.goto('/');await expect(page.locator('article')).toHaveCount(3);
@@ -107,7 +107,7 @@ test('expires older calendar postings at Sri Lankan midnight without fetching ne
 // Synthetic records exist only in test interception, never in public/ or the app bundle.
 const job = (id: string, title: string, levels: string[]) => ({ id: `https://eight5.lk/jobs/${id}`, title, levels, company: 'Synthetic Test Company', location: 'Colombo', firstSeenAt: now, postedAt: now, listingUrl: `https://eight5.lk/jobs/${id}` });
 async function mockFeed(page: import('@playwright/test').Page, jobs: object[] = [], outcome = 'success', refreshed: string | null = now) {
-  await page.route('**/data/revision?*', route => route.fulfill({ json: { object: { sha: 'a'.repeat(40) } } }));
+  await page.route('**/data/revision{,?*}', route => route.fulfill({ json: { object: { sha: 'a'.repeat(40) } } }));
   await page.route('**/data/*/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: refreshed, jobs } }));
   await page.route('**/data/*/status.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastAttemptAt: now, outcome, message: 'Synthetic test state' } }));
 }
@@ -157,10 +157,11 @@ test('distinguishes successful empty results, loading, and network failure', asy
 test('reads a fresh response on refresh without navigating or changing code', async ({ page }) => {
   await mockFeed(page);
   await page.goto('/');
+  await expect(page.getByRole('button', { name: 'Refresh feed' })).toBeEnabled();
   await expect(page.locator('article')).toHaveCount(0);
   await page.unroute('**/data/*/jobs.json?*');
-  await page.unroute('**/data/revision?*');
-  await page.route('**/data/revision?*', route => route.fulfill({ json: { object: { sha: 'b'.repeat(40) } } }));
+  await page.unroute('**/data/revision{,?*}');
+  await page.route('**/data/revision{,?*}', route => route.fulfill({ json: { object: { sha: 'b'.repeat(40) } } }));
   await page.route('**/data/*/jobs.json?*', route => route.fulfill({ json: { schemaVersion: 1, source: 'eight5', lastSuccessfulRefreshAt: now, jobs: [job('fresh', 'Graduate Software Engineer', ['graduate'])] } }));
   const snapshot = page.waitForRequest(request => request.url().includes(`/data/${'b'.repeat(40)}/jobs.json`));
   await page.getByRole('button', { name: 'Refresh feed' }).click();
@@ -172,8 +173,8 @@ test('invalid or rate-limited revision lookup preserves previously loaded result
   await mockFeed(page, [job('retained', 'Software Engineer', ['regular'])]);
   await page.goto('/');
   await expect(page.locator('article')).toHaveCount(1);
-  await page.unroute('**/data/revision?*');
-  await page.route('**/data/revision?*', route => route.fulfill({ status: 403, json: { message: 'Rate limit' } }));
+  await page.unroute('**/data/revision{,?*}');
+  await page.route('**/data/revision{,?*}', route => route.fulfill({ status: 403, json: { message: 'Rate limit' } }));
   await page.getByRole('button', { name: 'Refresh feed' }).click();
   await expect(page.getByRole('alert')).toContainText('Previously loaded results remain');
   await expect(page.locator('article')).toHaveCount(1);

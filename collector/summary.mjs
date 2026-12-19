@@ -13,6 +13,7 @@ export function formatRefreshSummary(status) {
     `Outcome: ${status.outcome}`, '', status.message, '',
     `Last attempt: ${status.lastAttemptAt}`, '',
   ];
+  if(status.refreshRun)lines.push(`Trigger: ${status.refreshRun.trigger}`,`Target (UTC): ${status.refreshRun.targetAt||'Manual refresh'}`,`Started (UTC): ${status.refreshRun.startedAt}`,`Completed (UTC): ${status.refreshRun.completedAt}`,`Actions run: ${status.refreshRun.runId}`,'');
   if (keys.length) lines.push(
     '| Source / category | Outcome | Last successful refresh (UTC) |',
     '| --- | --- | --- |',

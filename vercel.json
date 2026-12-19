@@ -4,9 +4,14 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "git": { "deploymentEnabled": { "job-data": false } },
-  "headers": [{ "source": "/data/:path*", "headers": [{ "key": "Cache-Control", "value": "no-store, max-age=0" }, { "key": "Vercel-CDN-Cache-Control", "value": "no-store" }] }],
+  "functions": { "api/dispatch-refresh.ts": { "experimentalTriggers": [{ "type": "schedule/v1beta" }], "maxDuration": 30 } },
+  "schedules": {
+    "refresh-morning": { "function": "api/dispatch-refresh", "schedule": "15 8 * * *", "timezone": "Asia/Colombo", "jitter": 15 },
+    "refresh-afternoon": { "function": "api/dispatch-refresh", "schedule": "15 15 * * *", "timezone": "Asia/Colombo", "jitter": 15 }
+  },
+  "headers": [{ "source": "/data/:revision([a-f0-9]{40})/:file", "headers": [{ "key": "Cache-Control", "value": "no-store, max-age=0" }, { "key": "Vercel-CDN-Cache-Control", "value": "no-store" }] }],
   "rewrites": [
-    { "source": "/data/revision", "destination": "https://api.github.com/repos/Ashfaq-Riyaldeen/job-finder/git/ref/heads/job-data" },
+    { "source": "/data/revision", "destination": "/api/feed-revision" },
     { "source": "/data/:revision([a-f0-9]{40})/jobs.json", "destination": "https://raw.githubusercontent.com/Ashfaq-Riyaldeen/job-finder/:revision/jobs.json" },
     { "source": "/data/:revision([a-f0-9]{40})/status.json", "destination": "https://raw.githubusercontent.com/Ashfaq-Riyaldeen/job-finder/:revision/status.json" }
   ]
