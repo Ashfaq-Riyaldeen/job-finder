@@ -4,7 +4,8 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { SOURCE_UNAVAILABLE_REASON } from './eight5.mjs';
 import { reconcile } from './pipeline.mjs';
-import { emptyFeed } from '../shared/feed.mjs';
+import { emptyFeed, validateStatus } from '../shared/feed.mjs';
+import { validateRefreshRun } from '../shared/refresh-schedule.mjs';
 import { collectSources } from './sources.mjs';
 import { reconcileSources } from './multi-pipeline.mjs';
 
@@ -13,9 +14,18 @@ async function readJson(file, initial) {
   catch (error) { if (error.code === 'ENOENT') return initial; throw error; }
 }
 const encode = value => JSON.stringify(value, null, 2) + '\n';
-export async function refresh({ directory, collect = collectSources, now }) {
+export async function refresh({ directory, collect = collectSources, now, refreshRun }) {
   await mkdir(directory, { recursive: true });
   const file = name => resolve(directory, name);
+  const saveStatus = async status => {
+    if (refreshRun) {
+      status.refreshRun = {...refreshRun, completedAt:status.lastAttemptAt};
+      validateRefreshRun(status.refreshRun,status.lastAttemptAt);
+    }
+    validateStatus(status);
+    await writeFile(file('status.json'),encode(status));
+    return status;
+  };
   let outcome = 'failed';
   let message = 'Refresh failed. The last good feed has been preserved.';
   try {
@@ -29,11 +39,11 @@ export async function refresh({ directory, collect = collectSources, now }) {
       const next=reconcileSources(previous,ledger,result?.streams || {},now,priorStatus);
       await writeFile(file('jobs.json'),encode(next.feed));
       await writeFile(file('seen.json'),encode(next.ledger));
-      await writeFile(file('status.json'),encode(next.status));return next.status;
+      return await saveStatus(next.status);
     } else if(result?.categories){
       const next=reconcileGroups(previous,ledger,result.categories,now,priorStatus);
       if(next.writeFeed){await writeFile(file('jobs.json'),encode(next.feed));await writeFile(file('seen.json'),encode(next.ledger));}
-      await writeFile(file('status.json'),encode(next.status));return next.status;
+      return await saveStatus(next.status);
     } else if (result?.outcome === 'source-unavailable') {
       outcome = 'source-unavailable'; message = SOURCE_UNAVAILABLE_REASON;
       // Initial empty data is a real unavailable state, never a fixture.
@@ -49,13 +59,13 @@ export async function refresh({ directory, collect = collectSources, now }) {
     }
   } catch { /* Never publish source response bodies, credentials, or contact data in errors. */ }
   const status = { schemaVersion: 1, source: 'eight5', lastAttemptAt: now || new Date().toISOString(), outcome, message };
-  await writeFile(file('status.json'), encode(status));
-  return status;
+  return saveStatus(status);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const directory = resolve(process.argv[2] || '.cache/job-data');
-  const status = await refresh({ directory });
+  const refreshRun = process.env.REFRESH_RUN_METADATA ? JSON.parse(process.env.REFRESH_RUN_METADATA) : undefined;
+  const status = await refresh({ directory, refreshRun });
   console.log(`${status.outcome}: ${status.message}`);
   if (['failed', 'partial'].includes(status.outcome)) process.exitCode = 1;
 }
