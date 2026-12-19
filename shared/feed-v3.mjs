@@ -1,6 +1,7 @@
 import { STREAMS, BASE_STREAMS, PROVIDERS, RETIRED_PROVIDERS, groupsFor, recordKey, originalKey, resolvedKey, cleanListing } from './sources.mjs';
 import { categoryLevels } from './categories.mjs';
 import { postingDate, isRecentPosting } from './eligibility.mjs';
+import { validateRefreshRun } from './refresh-schedule.mjs';
 
 const iso = value => typeof value === 'string' && /^\d{4}-\d\d-\d\dT.*(?:Z|[+-]\d\d:\d\d)$/.test(value) && Number.isFinite(Date.parse(value));
 const url = value => { try { const u = new URL(value); return ['http:', 'https:'].includes(u.protocol) && !u.username && !u.password; } catch { return false; } };
@@ -49,6 +50,7 @@ export function validateMultiFeed(feed) {
 export function validateMultiStatus(status) {
   if (!status || status.schemaVersion !== 3 || status.source !== 'multiple' || !iso(status.lastAttemptAt) || !['success','partial','failed'].includes(status.outcome) || typeof status.message !== 'string' || !status.streams || !status.providers) throw new Error('Invalid multi-source status');
   if(BASE_STREAMS.some(key=>!status.streams[key])||Object.keys(status.streams).some(key=>!STREAMS[key]))throw new Error('Invalid source streams');
+  if(status.refreshRun != null)validateRefreshRun(status.refreshRun,status.lastAttemptAt);
   for (const key of Object.keys(status.streams)) {
     const stream = status.streams[key];
     if (!stream || !['success','partial','failed','pending'].includes(stream.outcome) || !iso(stream.lastAttemptAt) || !(stream.lastSuccessfulRefreshAt === null || iso(stream.lastSuccessfulRefreshAt)) || typeof stream.message !== 'string') throw new Error('Invalid source freshness');
