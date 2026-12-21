@@ -3,35 +3,15 @@
   "entries": {
     "topjobs:1580939": {
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-20"
-    },
-    "eight5:5153a9b7-c6dc-4aa0-8973-4d8c57924d9e": {
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-14"
+      "postedOn": "2026-12-21"
     },
     "eight5:0d8e8050-2ade-4144-990c-31f35063a9b2": {
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
       "postedOn": "2026-12-15"
     },
-    "eight5:0e1c67d3-0500-4bd1-9df6-d20a159fa5f4": {
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-14"
-    },
     "eight5:22f4b85a-7ff4-4c32-973a-9ef1121f3744": {
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
       "postedOn": "2026-12-15"
-    },
-    "eight5:76b63823-0df0-4a53-85c2-a5064d68a38f": {
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-14"
-    },
-    "eight5:d5cde391-0098-4679-bf82-2ef3e37699ad": {
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-14"
-    },
-    "topjobs:1581854": {
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-14"
     },
     "eight5:193ed599-1d77-4e38-a792-5feb49c4965b": {
       "firstSeenAt": "2026-12-16T02:37:05.801Z",
@@ -44,30 +24,6 @@
     "eight5:d8e1d6be-4590-4631-98f5-4296c9bbf465": {
       "firstSeenAt": "2026-12-16T02:37:05.801Z",
       "postedOn": "2026-12-15"
-    },
-    "eight5:de6855b4-39bf-417d-aeb4-9625f3487037": {
-      "firstSeenAt": "2026-12-16T02:37:05.801Z",
-      "postedOn": "2026-12-14"
-    },
-    "eight5:4d9a7401-b528-4247-bc2b-e69af9182b7d": {
-      "firstSeenAt": "2026-12-16T02:37:05.801Z",
-      "postedOn": "2026-12-14"
-    },
-    "eight5:7d550f1b-e857-4f2c-83d5-ae941ae5f32c": {
-      "firstSeenAt": "2026-12-16T02:37:05.801Z",
-      "postedOn": "2026-12-14"
-    },
-    "eight5:212b80c1-0a0c-4738-a8e6-998fd6ea3d10": {
-      "firstSeenAt": "2026-12-16T02:37:05.801Z",
-      "postedOn": "2026-12-14"
-    },
-    "eight5:38a6b71f-3d45-4a7a-ba83-f8a6211d5861": {
-      "firstSeenAt": "2026-12-16T02:37:05.801Z",
-      "postedOn": "2026-12-14"
-    },
-    "eight5:e0304a6a-a85c-4061-b982-9b7738c8a0ab": {
-      "firstSeenAt": "2026-12-16T02:37:05.801Z",
-      "postedOn": "2026-12-14"
     },
     "eight5:19c00b5d-7145-4a6b-87ed-107e29f148e1": {
       "firstSeenAt": "2026-12-16T02:37:05.801Z",
@@ -151,23 +107,15 @@
     },
     "topjobs:1581895": {
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-20"
+      "postedOn": "2026-12-21"
     },
     "ikman:ai-based-web-developer-colombo": {
       "firstSeenAt": "2026-12-16T12:15:17.083Z",
       "postedOn": "2026-12-15"
     },
-    "ikman:system-with-network-administrator-male-colombo-7": {
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-14"
-    },
     "smartrecruiters:IFS1:744000167365089": {
       "firstSeenAt": "2026-12-16T12:15:17.083Z",
       "postedOn": "2026-12-16"
-    },
-    "smartrecruiters:IFS1:744000166868699": {
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-14"
     },
     "jobnest:40531": {
       "firstSeenAt": "2026-12-16T15:45:11.470Z",
@@ -240,6 +188,18 @@
     "topjobs:1583328": {
       "firstSeenAt": "2026-12-17T13:57:34.356Z",
       "postedOn": "2026-12-17"
+    },
+    "eight5:7cce76c5-aa70-4850-b115-e4c497002d54": {
+      "firstSeenAt": "2026-12-21T03:06:47.740Z",
+      "postedOn": "2026-12-20"
+    },
+    "eight5:c06da0e3-bb59-4341-98f0-88debd444923": {
+      "firstSeenAt": "2026-12-21T03:06:47.740Z",
+      "postedOn": "2026-12-20"
+    },
+    "itpro:16164": {
+      "firstSeenAt": "2026-12-21T03:06:47.740Z",
+      "postedOn": "2026-12-20"
     }
   }
 }
