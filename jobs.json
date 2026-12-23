@@ -1,9 +1,155 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-22T10:08:51.695Z",
-  "lastSuccessfulRefreshAt": "2026-12-22T10:08:51.695Z",
+  "updatedAt": "2026-12-23T03:06:14.706Z",
+  "lastSuccessfulRefreshAt": "2026-12-23T03:06:14.706Z",
   "jobs": [
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16210/junior-software-developer-at-kreethya/",
+      "title": "Junior Software Developer",
+      "company": "Kreethya",
+      "firstSeenAt": "2026-12-23T03:06:14.706Z",
+      "postedOn": "2026-12-23",
+      "postedAt": "2026-12-23T02:26:49+05:30",
+      "location": "Kandy",
+      "employmentType": "full-time",
+      "id": "itpro:16210",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/484aaf24-7910-46a3-93c3-4bd339a23c2b",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Junior Software Developer",
+          "company": "Kreethya",
+          "firstSeenAt": "2026-12-23T03:06:14.706Z",
+          "postedOn": "2026-12-23",
+          "postedAt": "2026-12-22T20:56:49.000Z",
+          "location": " · Kandy",
+          "employmentType": "full-time",
+          "seniority": "Junior",
+          "applyUrl": "https://itpro.lk/job/16210/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16210/junior-software-developer-at-kreethya/",
+          "sourceCategories": [
+            "itpro/software-engineering"
+          ],
+          "title": "Junior Software Developer",
+          "company": "Kreethya",
+          "firstSeenAt": "2026-12-23T03:06:14.706Z",
+          "postedOn": "2026-12-23",
+          "postedAt": "2026-12-23T02:26:49+05:30",
+          "location": "Kandy",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=6&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Associate Web Developer",
+      "company": "eBEYONDS (Pvt) Ltd",
+      "firstSeenAt": "2026-12-10T13:24:17.926Z",
+      "postedOn": "2026-12-23",
+      "location": "Pannipitiya",
+      "id": "topjobs:1580939",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=6&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Associate Web Developer",
+          "company": "eBEYONDS (Pvt) Ltd",
+          "firstSeenAt": "2026-12-10T13:24:17.926Z",
+          "postedOn": "2026-12-23",
+          "location": "Pannipitiya"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+      "company": "ORYSYS Limited",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-23",
+      "location": "Colombo 3",
+      "id": "topjobs:1581895",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+          "company": "ORYSYS Limited",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-23",
+          "location": "Colombo 3"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/613e7807-5128-46c9-a8c7-1319fe7a6054",
+      "title": "Applied ML Engineer",
+      "company": "Digital Turtles",
+      "firstSeenAt": "2026-12-23T03:06:14.706Z",
+      "postedOn": "2026-12-22",
+      "postedAt": "2026-12-22T16:17:15.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503522257",
+      "id": "eight5:613e7807-5128-46c9-a8c7-1319fe7a6054",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/613e7807-5128-46c9-a8c7-1319fe7a6054",
+          "sourceCategories": [
+            "eight5/ml_ai"
+          ],
+          "title": "Applied ML Engineer",
+          "company": "Digital Turtles",
+          "firstSeenAt": "2026-12-23T03:06:14.706Z",
+          "postedOn": "2026-12-22",
+          "postedAt": "2026-12-22T16:17:15.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4503522257"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/f886b388-b2d1-4be1-86f6-ce0353d646df",
@@ -228,66 +374,6 @@
           "postedAt": "2026-12-22T01:07:06+05:30",
           "location": "Colombo, Sri Lanka",
           "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Associate Web Developer",
-      "company": "eBEYONDS (Pvt) Ltd",
-      "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-22",
-      "location": "Pannipitiya",
-      "id": "topjobs:1580939",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=19&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Associate Web Developer",
-          "company": "eBEYONDS (Pvt) Ltd",
-          "firstSeenAt": "2026-12-10T13:24:17.926Z",
-          "postedOn": "2026-12-22",
-          "location": "Pannipitiya"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=14&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-      "company": "ORYSYS Limited",
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-22",
-      "location": "Colombo 3",
-      "id": "topjobs:1581895",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=14&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-          "company": "ORYSYS Limited",
-          "firstSeenAt": "2026-12-15T02:32:41.010Z",
-          "postedOn": "2026-12-22",
-          "location": "Colombo 3"
         }
       ]
     },
@@ -597,7 +683,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=27&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "PHP - Software Engineer",
       "company": "Senska (Private) Limited",
       "firstSeenAt": "2026-12-21T10:09:09.461Z",
@@ -628,7 +714,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=27&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=25&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1158,7 +1244,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001583328&ac=DEFZZZ&ec=DEFZZZ&rid=49&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001583328&ac=DEFZZZ&ec=DEFZZZ&rid=47&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate - Information Security Analyst",
       "company": "MBSL Insurance Co. Ltd",
       "firstSeenAt": "2026-12-17T13:57:34.356Z",
@@ -1189,7 +1275,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001583328&ac=DEFZZZ&ec=DEFZZZ&rid=49&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001583328&ac=DEFZZZ&ec=DEFZZZ&rid=47&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1198,412 +1284,6 @@
           "firstSeenAt": "2026-12-17T13:57:34.356Z",
           "postedOn": "2026-12-17",
           "location": "Colombo 10"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/d36ec48c-783b-40a2-85bb-e9147d0ce036",
-      "title": "Cybersecurity Analyst",
-      "company": "Kangaro Tech",
-      "firstSeenAt": "2026-12-16T17:47:31.899Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T17:00:11.000Z",
-      "location": "",
-      "employmentType": "full-time",
-      "seniority": "Entry",
-      "applyUrl": "https://itpro.lk/job/16127/",
-      "id": "itpro:16127",
-      "groups": [
-        "security"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/d36ec48c-783b-40a2-85bb-e9147d0ce036",
-          "sourceCategories": [
-            "eight5/security"
-          ],
-          "title": "Cybersecurity Analyst",
-          "company": "Kangaro Tech",
-          "firstSeenAt": "2026-12-16T17:47:31.899Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T17:00:11.000Z",
-          "location": "",
-          "employmentType": "full-time",
-          "seniority": "Entry",
-          "applyUrl": "https://itpro.lk/job/16127/"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/b09c9ac3-2be2-44e1-8543-023cacaaa418",
-      "title": "Associate Data Engineer",
-      "company": "iLabs",
-      "firstSeenAt": "2026-12-16T17:47:31.899Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T16:37:57.000Z",
-      "location": " · Battaramulla, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Junior (1+ yr)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502146869",
-      "id": "eight5:b09c9ac3-2be2-44e1-8543-023cacaaa418",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/b09c9ac3-2be2-44e1-8543-023cacaaa418",
-          "sourceCategories": [
-            "eight5/data_science"
-          ],
-          "title": "Associate Data Engineer",
-          "company": "iLabs",
-          "firstSeenAt": "2026-12-16T17:47:31.899Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T16:37:57.000Z",
-          "location": " · Battaramulla, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Junior (1+ yr)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4502146869"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/4bbc3163-ce98-4b75-a334-5aa34fb706a3",
-      "title": "GDS Consulting_Senior AI Engineer",
-      "company": "EY",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T10:50:02.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501152643",
-      "id": "eight5:4bbc3163-ce98-4b75-a334-5aa34fb706a3",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/4bbc3163-ce98-4b75-a334-5aa34fb706a3",
-          "sourceCategories": [
-            "eight5/ml_ai"
-          ],
-          "title": "GDS Consulting_Senior AI Engineer",
-          "company": "EY",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T10:50:02.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4501152643"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/faf5cf2f-2443-478f-a456-c7c25abc96de",
-      "title": "Associate Consultant - Azure DevOps",
-      "company": "HCLTech Sri Lanka",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T10:30:02.000Z",
-      "location": " · Colombo District, Western Province",
-      "employmentType": "full-time",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502119114",
-      "id": "eight5:faf5cf2f-2443-478f-a456-c7c25abc96de",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/faf5cf2f-2443-478f-a456-c7c25abc96de",
-          "sourceCategories": [
-            "eight5/devops"
-          ],
-          "title": "Associate Consultant - Azure DevOps",
-          "company": "HCLTech Sri Lanka",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T10:30:02.000Z",
-          "location": " · Colombo District, Western Province",
-          "employmentType": "full-time",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4502119114"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/18e12c69-dde5-4346-ae5c-f1db67ef9b34",
-      "title": "Information Security Analyst - PCO",
-      "company": "IFS",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T06:35:19.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Junior (1+ yr)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503045588",
-      "id": "eight5:18e12c69-dde5-4346-ae5c-f1db67ef9b34",
-      "groups": [
-        "security"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/18e12c69-dde5-4346-ae5c-f1db67ef9b34",
-          "sourceCategories": [
-            "eight5/security"
-          ],
-          "title": "Information Security Analyst - PCO",
-          "company": "IFS",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T06:35:19.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Junior (1+ yr)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4503045588"
-        }
-      ]
-    },
-    {
-      "source": "smartrecruiters",
-      "listingUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-",
-      "title": "Information Security Analyst - PCO",
-      "company": "IFS",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T06:33:33.470Z",
-      "location": "Colombo, Western Province, Sri Lanka",
-      "employmentType": "Full-time",
-      "seniority": "Entry Level",
-      "applyUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-?oga=true",
-      "id": "smartrecruiters:IFS1:744000167365089",
-      "groups": [
-        "security"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "smartrecruiters",
-          "listingUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-",
-          "sourceCategories": [
-            "smartrecruiters/IFS1"
-          ],
-          "title": "Information Security Analyst - PCO",
-          "company": "IFS",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T06:33:33.470Z",
-          "location": "Colombo, Western Province, Sri Lanka",
-          "employmentType": "Full-time",
-          "seniority": "Entry Level",
-          "applyUrl": "https://jobs.smartrecruiters.com/IFS1/744000167365089-information-security-analyst-pco-?oga=true"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16117/web-developer-at-softvate-technologies/",
-      "title": "Web Developer",
-      "company": "Softvate Technologies",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T09:54:44+05:30",
-      "location": "Remote",
-      "employmentType": "full-time",
-      "id": "itpro:16117",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/2625057b-8104-4186-a27e-25de0505c04b",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Web Developer",
-          "company": "Softvate Technologies",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T04:24:44.000Z",
-          "location": " · Remote",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://itpro.lk/job/16117/"
-        },
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16117/web-developer-at-softvate-technologies/",
-          "sourceCategories": [
-            "itpro/web-development"
-          ],
-          "title": "Web Developer",
-          "company": "Softvate Technologies",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T09:54:44+05:30",
-          "location": "Remote",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/193ed599-1d77-4e38-a792-5feb49c4965b",
-      "title": "Executive- Software Engineer",
-      "company": "Hayleys Aventura (Pvt.) Ltd.",
-      "firstSeenAt": "2026-12-16T02:37:05.801Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-15T23:38:04.000Z",
-      "location": " · Colombo 10",
-      "applyUrl": "https://jobseeker.lk/?p=40339",
-      "id": "eight5:193ed599-1d77-4e38-a792-5feb49c4965b",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/193ed599-1d77-4e38-a792-5feb49c4965b",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Executive- Software Engineer",
-          "company": "Hayleys Aventura (Pvt.) Ltd.",
-          "firstSeenAt": "2026-12-16T02:37:05.801Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-15T23:38:04.000Z",
-          "location": " · Colombo 10",
-          "applyUrl": "https://jobseeker.lk/?p=40339"
-        }
-      ]
-    },
-    {
-      "source": "rooster",
-      "listingUrl": "https://rooster.jobs/jobs/520257",
-      "title": "API Security Engineer(BFSI)",
-      "company": "Surge Global",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-16",
-      "postedAt": "2026-12-16T04:47:13+05:30",
-      "location": "Colombo, Sri Lanka",
-      "employmentType": "full-time",
-      "id": "rooster:520257",
-      "groups": [
-        "security"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "rooster",
-          "listingUrl": "https://rooster.jobs/jobs/520257",
-          "sourceCategories": [
-            "rooster/technology"
-          ],
-          "title": "API Security Engineer(BFSI)",
-          "company": "Surge Global",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "postedAt": "2026-12-16T04:47:13+05:30",
-          "location": "Colombo, Sri Lanka",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Data & AI Engineer",
-      "company": "Thevaki Industries (Pvt) Ltd",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-16",
-      "location": "Batticaloa, Colombo",
-      "id": "topjobs:1582973",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001582973&ac=DEFZZZ&ec=DEFZZZ&rid=55&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Data & AI Engineer",
-          "company": "Thevaki Industries (Pvt) Ltd",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-16",
-          "location": "Batticaloa, Colombo"
-        }
-      ]
-    },
-    {
-      "source": "workday",
-      "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Software-Engineer_R270991",
-      "title": "Software Engineer",
-      "company": "Sysco LABS",
-      "firstSeenAt": "2026-12-16T15:45:11.470Z",
-      "postedOn": "2026-12-16",
-      "location": "Sysco LABS - Sri Lanka",
-      "employmentType": "Full time",
-      "id": "workday:sysco:R270991",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "workday",
-          "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Software-Engineer_R270991",
-          "sourceCategories": [
-            "workday/sysco"
-          ],
-          "title": "Software Engineer",
-          "company": "Sysco LABS",
-          "firstSeenAt": "2026-12-16T15:45:11.470Z",
-          "postedOn": "2026-12-16",
-          "location": "Sysco LABS - Sri Lanka",
-          "employmentType": "Full time"
         }
       ]
     }
