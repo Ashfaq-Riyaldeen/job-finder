@@ -1,12 +1,62 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-24T03:06:04.895Z",
-  "lastSuccessfulRefreshAt": "2026-12-24T03:06:04.895Z",
+  "updatedAt": "2026-12-24T10:08:37.763Z",
+  "lastSuccessfulRefreshAt": "2026-12-24T10:08:37.763Z",
   "jobs": [
     {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16221/junior-software-engineer-backend-development-at-zecureright-pty-ltd/",
+      "title": "Junior Software Engineer – Backend Development",
+      "company": "ZecureRight Pty Ltd",
+      "firstSeenAt": "2026-12-24T10:08:37.763Z",
+      "postedOn": "2026-12-24",
+      "postedAt": "2026-12-24T12:42:55+05:30",
+      "location": "Remote",
+      "employmentType": "full-time",
+      "id": "itpro:16221",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/d62dfb3f-32a1-43b6-ac2e-2a93a096080d",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Junior Software Engineer – Backend Development",
+          "company": "ZecureRight Pty Ltd",
+          "firstSeenAt": "2026-12-24T10:08:37.763Z",
+          "postedOn": "2026-12-24",
+          "postedAt": "2026-12-24T07:12:55.000Z",
+          "location": "",
+          "employmentType": "full-time",
+          "seniority": "Junior",
+          "applyUrl": "https://itpro.lk/job/16221/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16221/junior-software-engineer-backend-development-at-zecureright-pty-ltd/",
+          "sourceCategories": [
+            "itpro/software-engineering"
+          ],
+          "title": "Junior Software Engineer – Backend Development",
+          "company": "ZecureRight Pty Ltd",
+          "firstSeenAt": "2026-12-24T10:08:37.763Z",
+          "postedOn": "2026-12-24",
+          "postedAt": "2026-12-24T12:42:55+05:30",
+          "location": "Remote",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=10&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Associate Web Developer",
       "company": "eBEYONDS (Pvt) Ltd",
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
@@ -22,7 +72,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=10&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -36,7 +86,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=5&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=8&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
       "company": "ORYSYS Limited",
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
@@ -52,7 +102,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=5&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=8&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -234,6 +284,75 @@
           "postedAt": "2026-12-23T11:53:28+05:30",
           "location": "Remote",
           "employmentType": "freelance"
+        }
+      ]
+    },
+    {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/520245",
+      "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
+      "company": "Nextjob",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-23",
+      "postedAt": "2026-12-23T06:00:04+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:520245",
+      "groups": [
+        "ai_data",
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/520245",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
+          "company": "Nextjob",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-23",
+          "postedAt": "2026-12-23T06:00:04+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/520246",
+      "title": "Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
+      "company": "Nextjob",
+      "firstSeenAt": "2026-12-16T12:15:17.083Z",
+      "postedOn": "2026-12-23",
+      "postedAt": "2026-12-23T05:59:54+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:520246",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/520246",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
+          "company": "Nextjob",
+          "firstSeenAt": "2026-12-16T12:15:17.083Z",
+          "postedOn": "2026-12-23",
+          "postedAt": "2026-12-23T05:59:54+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
         }
       ]
     },
@@ -787,7 +906,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=29&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=33&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "PHP - Software Engineer",
       "company": "Senska (Private) Limited",
       "firstSeenAt": "2026-12-21T10:09:09.461Z",
@@ -818,7 +937,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=29&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=33&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
