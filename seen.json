@@ -3,7 +3,7 @@
   "entries": {
     "topjobs:1580939": {
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-23"
+      "postedOn": "2026-12-24"
     },
     "rooster:520245": {
       "firstSeenAt": "2026-12-16T12:15:17.083Z",
@@ -15,39 +15,7 @@
     },
     "topjobs:1581895": {
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-23"
-    },
-    "eight5:77c938e1-64cf-405a-85e7-e4723c4fdd84": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
-    },
-    "eight5:703bfe27-e081-432e-9a03-426f04d9dc46": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
-    },
-    "eight5:91f32115-533f-4759-b15e-b2d64b91a615": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
-    },
-    "eight5:798fc8ed-472c-4e5f-b471-5d5528557c79": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
-    },
-    "eight5:98cd917e-dca8-45b7-9618-6232e6f77749": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
-    },
-    "eight5:e142fa5c-72b3-4684-a727-6e3e1bd9ca6e": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
-    },
-    "eight5:2026cf26-0b37-46fe-8e01-3302b368350b": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
-    },
-    "itpro:16130": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
+      "postedOn": "2026-12-24"
     },
     "eight5:d3672e70-0fd0-444b-9630-e7cdba455994": {
       "firstSeenAt": "2026-12-18T13:29:50.959Z",
@@ -64,10 +32,6 @@
     "itpro:16141": {
       "firstSeenAt": "2026-12-18T13:29:50.959Z",
       "postedOn": "2026-12-18"
-    },
-    "topjobs:1583328": {
-      "firstSeenAt": "2026-12-17T13:57:34.356Z",
-      "postedOn": "2026-12-17"
     },
     "eight5:7cce76c5-aa70-4850-b115-e4c497002d54": {
       "firstSeenAt": "2026-12-21T03:06:47.740Z",
@@ -163,6 +127,22 @@
     },
     "itpro:16215": {
       "firstSeenAt": "2026-12-23T10:08:23.059Z",
+      "postedOn": "2026-12-23"
+    },
+    "eight5:a4026db8-7343-410f-bee2-a94a28cc1d09": {
+      "firstSeenAt": "2026-12-24T03:06:04.895Z",
+      "postedOn": "2026-12-23"
+    },
+    "eight5:b7b5958d-ab59-4b50-818a-0b914ca4cf25": {
+      "firstSeenAt": "2026-12-24T03:06:04.895Z",
+      "postedOn": "2026-12-23"
+    },
+    "eight5:753de858-862b-4dad-bde4-b595abf44143": {
+      "firstSeenAt": "2026-12-24T03:06:04.895Z",
+      "postedOn": "2026-12-23"
+    },
+    "itpro:16218": {
+      "firstSeenAt": "2026-12-24T03:06:04.895Z",
       "postedOn": "2026-12-23"
     }
   }
