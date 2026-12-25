@@ -1,9 +1,76 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-24T10:08:37.763Z",
-  "lastSuccessfulRefreshAt": "2026-12-24T10:08:37.763Z",
+  "updatedAt": "2026-12-25T03:06:35.798Z",
+  "lastSuccessfulRefreshAt": "2026-12-25T03:06:35.798Z",
   "jobs": [
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=7&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+      "company": "ORYSYS Limited",
+      "firstSeenAt": "2026-12-15T02:32:41.010Z",
+      "postedOn": "2026-12-25",
+      "location": "Colombo 3",
+      "id": "topjobs:1581895",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=7&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
+          "company": "ORYSYS Limited",
+          "firstSeenAt": "2026-12-15T02:32:41.010Z",
+          "postedOn": "2026-12-25",
+          "location": "Colombo 3"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/8d961680-4885-497f-996d-170a010e452d",
+      "title": "Full-Stack Web Developer",
+      "company": "NovoNex Software Solutions",
+      "firstSeenAt": "2026-12-25T03:06:35.798Z",
+      "postedOn": "2026-12-24",
+      "postedAt": "2026-12-24T16:22:26.000Z",
+      "location": " · Remote",
+      "employmentType": "contractor",
+      "applyUrl": "https://jobseeker.lk/?p=40740",
+      "id": "eight5:8d961680-4885-497f-996d-170a010e452d",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/8d961680-4885-497f-996d-170a010e452d",
+          "sourceCategories": [
+            "eight5/fullstack",
+            "eight5/software_engineering"
+          ],
+          "title": "Full-Stack Web Developer",
+          "company": "NovoNex Software Solutions",
+          "firstSeenAt": "2026-12-25T03:06:35.798Z",
+          "postedOn": "2026-12-24",
+          "postedAt": "2026-12-24T16:22:26.000Z",
+          "location": " · Remote",
+          "employmentType": "contractor",
+          "applyUrl": "https://jobseeker.lk/?p=40740"
+        }
+      ]
+    },
     {
       "source": "itpro",
       "listingUrl": "https://itpro.lk/job/16221/junior-software-engineer-backend-development-at-zecureright-pty-ltd/",
@@ -51,66 +118,6 @@
           "postedAt": "2026-12-24T12:42:55+05:30",
           "location": "Remote",
           "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Associate Web Developer",
-      "company": "eBEYONDS (Pvt) Ltd",
-      "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-24",
-      "location": "Pannipitiya",
-      "id": "topjobs:1580939",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "associate"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001580939&ac=DEFZZZ&ec=DEFZZZ&rid=13&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Associate Web Developer",
-          "company": "eBEYONDS (Pvt) Ltd",
-          "firstSeenAt": "2026-12-10T13:24:17.926Z",
-          "postedOn": "2026-12-24",
-          "location": "Pannipitiya"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=8&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-      "company": "ORYSYS Limited",
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-24",
-      "location": "Colombo 3",
-      "id": "topjobs:1581895",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=8&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-          "company": "ORYSYS Limited",
-          "firstSeenAt": "2026-12-15T02:32:41.010Z",
-          "postedOn": "2026-12-24",
-          "location": "Colombo 3"
         }
       ]
     },
@@ -906,7 +913,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=33&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=30&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "PHP - Software Engineer",
       "company": "Senska (Private) Limited",
       "firstSeenAt": "2026-12-21T10:09:09.461Z",
@@ -937,7 +944,7 @@
         },
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=33&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001584357&ac=DEFZZZ&ec=DEFZZZ&rid=30&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
@@ -1062,150 +1069,6 @@
           "firstSeenAt": "2026-12-21T10:09:09.461Z",
           "postedOn": "2026-12-20",
           "location": "Sri Lanka"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/9cccf2fd-7bff-4752-b81e-20ce3979407d",
-      "title": "Data Analyst",
-      "company": "Michelin",
-      "firstSeenAt": "2026-12-18T13:29:50.959Z",
-      "postedOn": "2026-12-18",
-      "postedAt": "2026-12-18T11:22:36.000Z",
-      "location": " · Kotugoda, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Mid (3+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502916763",
-      "id": "eight5:9cccf2fd-7bff-4752-b81e-20ce3979407d",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/9cccf2fd-7bff-4752-b81e-20ce3979407d",
-          "sourceCategories": [
-            "eight5/data_science"
-          ],
-          "title": "Data Analyst",
-          "company": "Michelin",
-          "firstSeenAt": "2026-12-18T13:29:50.959Z",
-          "postedOn": "2026-12-18",
-          "postedAt": "2026-12-18T11:22:36.000Z",
-          "location": " · Kotugoda, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Mid (3+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4502916763"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/d3672e70-0fd0-444b-9630-e7cdba455994",
-      "title": "Network Engineer",
-      "company": "Interfliqx Technology",
-      "firstSeenAt": "2026-12-18T13:29:50.959Z",
-      "postedOn": "2026-12-18",
-      "postedAt": "2026-12-18T10:03:32.000Z",
-      "location": "",
-      "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://itpro.lk/job/16145/",
-      "id": "itpro:16145",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/d3672e70-0fd0-444b-9630-e7cdba455994",
-          "sourceCategories": [
-            "eight5/devops"
-          ],
-          "title": "Network Engineer",
-          "company": "Interfliqx Technology",
-          "firstSeenAt": "2026-12-18T13:29:50.959Z",
-          "postedOn": "2026-12-18",
-          "postedAt": "2026-12-18T10:03:32.000Z",
-          "location": "",
-          "employmentType": "full-time",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://itpro.lk/job/16145/"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16141/full-stack-data-engineer-at-directfn/",
-      "title": "Full Stack Data Engineer",
-      "company": "DirectFN",
-      "firstSeenAt": "2026-12-18T13:29:50.959Z",
-      "postedOn": "2026-12-18",
-      "postedAt": "2026-12-18T12:36:50+05:30",
-      "location": "Colombo",
-      "employmentType": "full-time",
-      "id": "itpro:16141",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16141/full-stack-data-engineer-at-directfn/",
-          "sourceCategories": [
-            "itpro/ai-and-data"
-          ],
-          "title": "Full Stack Data Engineer",
-          "company": "DirectFN",
-          "firstSeenAt": "2026-12-18T13:29:50.959Z",
-          "postedOn": "2026-12-18",
-          "postedAt": "2026-12-18T12:36:50+05:30",
-          "location": "Colombo",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/e4d056df-b081-4fbf-9797-f80de608cb82",
-      "title": "Data Analyst Assistant - Audit Central Support",
-      "company": "KPMG Executive Search Private Limited",
-      "firstSeenAt": "2026-12-18T13:29:50.959Z",
-      "postedOn": "2026-12-18",
-      "postedAt": "2026-12-18T06:35:55.131Z",
-      "location": " · Sri Lanka",
-      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000343&jc=0001583715&ec=0000000458",
-      "id": "topjobs:1583715",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/e4d056df-b081-4fbf-9797-f80de608cb82",
-          "sourceCategories": [
-            "eight5/data_science"
-          ],
-          "title": "Data Analyst Assistant - Audit Central Support",
-          "company": "KPMG Executive Search Private Limited",
-          "firstSeenAt": "2026-12-18T13:29:50.959Z",
-          "postedOn": "2026-12-18",
-          "postedAt": "2026-12-18T06:35:55.131Z",
-          "location": " · Sri Lanka",
-          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000343&jc=0001583715&ec=0000000458"
         }
       ]
     }
