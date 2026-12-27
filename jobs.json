@@ -1,9 +1,47 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-26T10:07:56.612Z",
+  "updatedAt": "2026-12-27T03:06:37.962Z",
   "lastSuccessfulRefreshAt": "2026-12-26T10:07:56.612Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/e2bda8e4-6237-41ec-af6f-969e1ab21834",
+      "title": "Data Analyst – Corporate Strategy Division",
+      "company": "Amana Takaful PLC",
+      "firstSeenAt": "2026-12-27T03:06:37.962Z",
+      "postedOn": "2026-12-26",
+      "postedAt": "2026-12-26T11:31:32.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Mid (2+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505290396",
+      "id": "eight5:e2bda8e4-6237-41ec-af6f-969e1ab21834",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/e2bda8e4-6237-41ec-af6f-969e1ab21834",
+          "sourceCategories": [
+            "eight5/data_science"
+          ],
+          "title": "Data Analyst – Corporate Strategy Division",
+          "company": "Amana Takaful PLC",
+          "firstSeenAt": "2026-12-27T03:06:37.962Z",
+          "postedOn": "2026-12-26",
+          "postedAt": "2026-12-26T11:31:32.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4505290396"
+        }
+      ]
+    },
     {
       "source": "topjobs",
       "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
@@ -953,122 +991,6 @@
           "firstSeenAt": "2026-12-21T10:09:09.461Z",
           "postedOn": "2026-12-21",
           "location": "Colombo 6"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/7cce76c5-aa70-4850-b115-e4c497002d54",
-      "title": "Software Engineer",
-      "company": "LushWare",
-      "firstSeenAt": "2026-12-21T03:06:47.740Z",
-      "postedOn": "2026-12-20",
-      "postedAt": "2026-12-20T17:41:41.000Z",
-      "location": " · Remote",
-      "employmentType": "part-time",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503617506",
-      "id": "eight5:7cce76c5-aa70-4850-b115-e4c497002d54",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/7cce76c5-aa70-4850-b115-e4c497002d54",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Software Engineer",
-          "company": "LushWare",
-          "firstSeenAt": "2026-12-21T03:06:47.740Z",
-          "postedOn": "2026-12-20",
-          "postedAt": "2026-12-20T17:41:41.000Z",
-          "location": " · Remote",
-          "employmentType": "part-time",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4503617506"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16164/full-stack-developer-systems-engineer-at-macs-technologies/",
-      "title": "Full-Stack Developer & Systems Engineer",
-      "company": "MACS Technologies",
-      "firstSeenAt": "2026-12-21T03:06:47.740Z",
-      "postedOn": "2026-12-20",
-      "postedAt": "2026-12-20T21:24:27+05:30",
-      "location": "Colombo",
-      "employmentType": "full-time",
-      "id": "itpro:16164",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/c06da0e3-bb59-4341-98f0-88debd444923",
-          "sourceCategories": [
-            "eight5/fullstack",
-            "eight5/software_engineering"
-          ],
-          "title": "Full-Stack Developer & Systems Engineer",
-          "company": "MACS Technologies",
-          "firstSeenAt": "2026-12-21T03:06:47.740Z",
-          "postedOn": "2026-12-20",
-          "postedAt": "2026-12-20T15:54:27.000Z",
-          "location": " · Colombo",
-          "employmentType": "full-time",
-          "applyUrl": "https://itpro.lk/job/16164/"
-        },
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16164/full-stack-developer-systems-engineer-at-macs-technologies/",
-          "sourceCategories": [
-            "itpro/software-engineering"
-          ],
-          "title": "Full-Stack Developer & Systems Engineer",
-          "company": "MACS Technologies",
-          "firstSeenAt": "2026-12-21T03:06:47.740Z",
-          "postedOn": "2026-12-20",
-          "postedAt": "2026-12-20T21:24:27+05:30",
-          "location": "Colombo",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "governmentjobs",
-      "listingUrl": "https://governmentjobs.lk/vacancy_details.php?aid=lpylm6A%3D",
-      "title": "Programmer/System Analyst - Sabaragamuwa University of Sri Lanka",
-      "company": "Sabaragamuwa University of Sri Lanka",
-      "firstSeenAt": "2026-12-21T10:09:09.461Z",
-      "postedOn": "2026-12-20",
-      "location": "Sri Lanka",
-      "id": "governmentjobs:lpylm6A",
-      "groups": [
-        "devops_cloud"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "governmentjobs",
-          "listingUrl": "https://governmentjobs.lk/vacancy_details.php?aid=lpylm6A%3D",
-          "sourceCategories": [
-            "governmentjobs/technology"
-          ],
-          "title": "Programmer/System Analyst - Sabaragamuwa University of Sri Lanka",
-          "company": "Sabaragamuwa University of Sri Lanka",
-          "firstSeenAt": "2026-12-21T10:09:09.461Z",
-          "postedOn": "2026-12-20",
-          "location": "Sri Lanka"
         }
       ]
     }
