@@ -1,9 +1,169 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-29T03:05:16.074Z",
+  "updatedAt": "2026-12-29T10:07:49.136Z",
   "lastSuccessfulRefreshAt": "2026-12-26T10:07:56.612Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/78462a2f-b194-4f6b-8b87-b83125b1e658",
+      "title": "AI/ML Engineer",
+      "company": "BrewStackLabs",
+      "firstSeenAt": "2026-12-29T10:07:49.136Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T06:36:11.000Z",
+      "location": " · Remote",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505858088",
+      "id": "eight5:78462a2f-b194-4f6b-8b87-b83125b1e658",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/78462a2f-b194-4f6b-8b87-b83125b1e658",
+          "sourceCategories": [
+            "eight5/ml_ai"
+          ],
+          "title": "AI/ML Engineer",
+          "company": "BrewStackLabs",
+          "firstSeenAt": "2026-12-29T10:07:49.136Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T06:36:11.000Z",
+          "location": " · Remote",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4505858088"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16252/data-analyst-corporate-strategy-division-at-amana-takaful-plc/",
+      "title": "Data Analyst – Corporate Strategy Division",
+      "company": "Amana Takaful PLC",
+      "firstSeenAt": "2026-12-29T10:07:49.136Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T10:48:44+05:30",
+      "location": "Colombo",
+      "employmentType": "full-time",
+      "id": "itpro:16252",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/3af86ae1-ef18-400b-abf3-e0886c430381",
+          "sourceCategories": [
+            "eight5/data_science"
+          ],
+          "title": "Data Analyst – Corporate Strategy Division",
+          "company": "Amana Takaful PLC",
+          "firstSeenAt": "2026-12-29T10:07:49.136Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T05:18:44.000Z",
+          "location": " · Colombo",
+          "employmentType": "full-time",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://itpro.lk/job/16252/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16252/data-analyst-corporate-strategy-division-at-amana-takaful-plc/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "Data Analyst – Corporate Strategy Division",
+          "company": "Amana Takaful PLC",
+          "firstSeenAt": "2026-12-29T10:07:49.136Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T10:48:44+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/3c5d07d8-a3c6-47d9-bccd-dc1a9ad4f344",
+      "title": "Software Engineer | $240-$280/hr Remote",
+      "company": "Remotefolio",
+      "firstSeenAt": "2026-12-29T10:07:49.136Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T05:02:28.000Z",
+      "location": " · Remote",
+      "employmentType": "contractor",
+      "seniority": "Mid (3+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505048688",
+      "id": "eight5:3c5d07d8-a3c6-47d9-bccd-dc1a9ad4f344",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/3c5d07d8-a3c6-47d9-bccd-dc1a9ad4f344",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Software Engineer | $240-$280/hr Remote",
+          "company": "Remotefolio",
+          "firstSeenAt": "2026-12-29T10:07:49.136Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T05:02:28.000Z",
+          "location": " · Remote",
+          "employmentType": "contractor",
+          "seniority": "Mid (3+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4505048688"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/6b885037-2b57-4a49-beec-76019ca1b97f",
+      "title": "Cyber Security Engineer",
+      "company": "NPOWA SOLUTIONS",
+      "firstSeenAt": "2026-12-29T10:07:49.136Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T03:31:28.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4456863642",
+      "id": "eight5:6b885037-2b57-4a49-beec-76019ca1b97f",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/6b885037-2b57-4a49-beec-76019ca1b97f",
+          "sourceCategories": [
+            "eight5/security"
+          ],
+          "title": "Cyber Security Engineer",
+          "company": "NPOWA SOLUTIONS",
+          "firstSeenAt": "2026-12-29T10:07:49.136Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T03:31:28.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4456863642"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/61bd5622-7faa-48e1-a944-cb5c926fc3a9",
@@ -127,36 +287,6 @@
           "employmentType": "full-time",
           "seniority": "Mid (2+ yrs)",
           "applyUrl": "https://www.linkedin.com/jobs/view/4505290396"
-        }
-      ]
-    },
-    {
-      "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-      "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-      "company": "ORYSYS Limited",
-      "firstSeenAt": "2026-12-15T02:32:41.010Z",
-      "postedOn": "2026-12-26",
-      "location": "Colombo 3",
-      "id": "topjobs:1581895",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001581895&ac=DEFZZZ&ec=DEFZZZ&rid=1&pg=applicant%2Fvacancybyfunctionalarea.jsp",
-          "sourceCategories": [
-            "topjobs/software"
-          ],
-          "title": "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
-          "company": "ORYSYS Limited",
-          "firstSeenAt": "2026-12-15T02:32:41.010Z",
-          "postedOn": "2026-12-26",
-          "location": "Colombo 3"
         }
       ]
     },
