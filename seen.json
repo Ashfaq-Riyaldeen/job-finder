@@ -5,49 +5,9 @@
       "firstSeenAt": "2026-12-10T13:24:17.926Z",
       "postedOn": "2026-12-24"
     },
-    "rooster:520245": {
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-23"
-    },
-    "rooster:520246": {
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-23"
-    },
     "topjobs:1581895": {
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
       "postedOn": "2026-12-26"
-    },
-    "eight5:484aaf24-7910-46a3-93c3-4bd339a23c2b": {
-      "firstSeenAt": "2026-12-23T03:06:14.706Z",
-      "postedOn": "2026-12-23"
-    },
-    "itpro:16210": {
-      "firstSeenAt": "2026-12-23T03:06:14.706Z",
-      "postedOn": "2026-12-23"
-    },
-    "eight5:9c062d27-315a-479d-bee7-8b429643103e": {
-      "firstSeenAt": "2026-12-23T10:08:23.059Z",
-      "postedOn": "2026-12-23"
-    },
-    "itpro:16215": {
-      "firstSeenAt": "2026-12-23T10:08:23.059Z",
-      "postedOn": "2026-12-23"
-    },
-    "eight5:a4026db8-7343-410f-bee2-a94a28cc1d09": {
-      "firstSeenAt": "2026-12-24T03:06:04.895Z",
-      "postedOn": "2026-12-23"
-    },
-    "eight5:b7b5958d-ab59-4b50-818a-0b914ca4cf25": {
-      "firstSeenAt": "2026-12-24T03:06:04.895Z",
-      "postedOn": "2026-12-23"
-    },
-    "eight5:753de858-862b-4dad-bde4-b595abf44143": {
-      "firstSeenAt": "2026-12-24T03:06:04.895Z",
-      "postedOn": "2026-12-23"
-    },
-    "itpro:16218": {
-      "firstSeenAt": "2026-12-24T03:06:04.895Z",
-      "postedOn": "2026-12-23"
     },
     "eight5:d62dfb3f-32a1-43b6-ac2e-2a93a096080d": {
       "firstSeenAt": "2026-12-24T10:08:37.763Z",
@@ -99,6 +59,26 @@
     },
     "itpro:16252": {
       "firstSeenAt": "2026-12-29T10:07:49.136Z",
+      "postedOn": "2026-12-29"
+    },
+    "eight5:30e9132b-47a7-4f6e-b493-adde2c6c11e4": {
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29"
+    },
+    "eight5:f3d9ae57-3643-4ab2-9d8b-90e5337389fc": {
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29"
+    },
+    "eight5:01e97176-5079-4a75-8d25-3804df1b35b1": {
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29"
+    },
+    "itpro:16255": {
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29"
+    },
+    "ikman:web-developer-kurunegala": {
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
       "postedOn": "2026-12-29"
     }
   }

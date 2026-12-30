@@ -1,9 +1,166 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-29T10:07:49.136Z",
+  "updatedAt": "2026-12-30T03:05:27.560Z",
   "lastSuccessfulRefreshAt": "2026-12-26T10:07:56.612Z",
   "jobs": [
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16255/aiml-engineer-at-brewstacklabs/",
+      "title": "AI/ML Engineer",
+      "company": "BrewStackLabs",
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T18:51:01+05:30",
+      "location": "Colombo",
+      "employmentType": "full-time",
+      "id": "itpro:16255",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/01e97176-5079-4a75-8d25-3804df1b35b1",
+          "sourceCategories": [
+            "eight5/ml_ai"
+          ],
+          "title": "AI/ML Engineer",
+          "company": "BrewStackLabs",
+          "firstSeenAt": "2026-12-30T03:05:27.560Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T13:21:01.000Z",
+          "location": " · Colombo",
+          "employmentType": "full-time",
+          "applyUrl": "https://itpro.lk/job/16255/"
+        },
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16255/aiml-engineer-at-brewstacklabs/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "AI/ML Engineer",
+          "company": "BrewStackLabs",
+          "firstSeenAt": "2026-12-30T03:05:27.560Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T18:51:01+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/30e9132b-47a7-4f6e-b493-adde2c6c11e4",
+      "title": "Web Developer",
+      "company": "Techzconsult",
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T12:15:42.000Z",
+      "location": " · Sri Lanka",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4506202023",
+      "id": "eight5:30e9132b-47a7-4f6e-b493-adde2c6c11e4",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/30e9132b-47a7-4f6e-b493-adde2c6c11e4",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Web Developer",
+          "company": "Techzconsult",
+          "firstSeenAt": "2026-12-30T03:05:27.560Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T12:15:42.000Z",
+          "location": " · Sri Lanka",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4506202023"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/f3d9ae57-3643-4ab2-9d8b-90e5337389fc",
+      "title": "Mobile Developer - iOS",
+      "company": "DirectFN",
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T11:03:08.013Z",
+      "location": "",
+      "employmentType": "full-time",
+      "seniority": "Mid (3+ yrs)",
+      "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001585854&ec=0000000661",
+      "id": "topjobs:1585854",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/f3d9ae57-3643-4ab2-9d8b-90e5337389fc",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Mobile Developer - iOS",
+          "company": "DirectFN",
+          "firstSeenAt": "2026-12-30T03:05:27.560Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T11:03:08.013Z",
+          "location": "",
+          "employmentType": "full-time",
+          "seniority": "Mid (3+ yrs)",
+          "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001585854&ec=0000000661"
+        }
+      ]
+    },
+    {
+      "source": "ikman",
+      "listingUrl": "https://ikman.lk/en/ad/web-developer-kurunegala",
+      "title": "Web Developer",
+      "company": "Web Devoloper",
+      "firstSeenAt": "2026-12-30T03:05:27.560Z",
+      "postedOn": "2026-12-29",
+      "postedAt": "2026-12-29T15:58:33+05:30",
+      "location": "Kurunegala City",
+      "employmentType": "Full Time",
+      "id": "ikman:web-developer-kurunegala",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "ikman",
+          "listingUrl": "https://ikman.lk/en/ad/web-developer-kurunegala",
+          "sourceCategories": [
+            "ikman/technology"
+          ],
+          "title": "Web Developer",
+          "company": "Web Devoloper",
+          "firstSeenAt": "2026-12-30T03:05:27.560Z",
+          "postedOn": "2026-12-29",
+          "postedAt": "2026-12-29T15:58:33+05:30",
+          "location": "Kurunegala City",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/78462a2f-b194-4f6b-8b87-b83125b1e658",
@@ -404,286 +561,6 @@
           "firstSeenAt": "2026-12-28T10:07:55.683Z",
           "postedOn": "2026-12-24",
           "location": "Sri Lanka"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/b7b5958d-ab59-4b50-818a-0b914ca4cf25",
-      "title": "Databricks Data Engineer",
-      "company": "Bridge BSS Talent",
-      "firstSeenAt": "2026-12-24T03:06:04.895Z",
-      "postedOn": "2026-12-23",
-      "postedAt": "2026-12-23T17:14:42.000Z",
-      "location": " · Remote",
-      "employmentType": "contractor",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4505984221",
-      "id": "eight5:b7b5958d-ab59-4b50-818a-0b914ca4cf25",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/b7b5958d-ab59-4b50-818a-0b914ca4cf25",
-          "sourceCategories": [
-            "eight5/data_science"
-          ],
-          "title": "Databricks Data Engineer",
-          "company": "Bridge BSS Talent",
-          "firstSeenAt": "2026-12-24T03:06:04.895Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T17:14:42.000Z",
-          "location": " · Remote",
-          "employmentType": "contractor",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4505984221"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/a4026db8-7343-410f-bee2-a94a28cc1d09",
-      "title": "Full Stack Developer",
-      "company": "Umbrella Connect U.K. - Highly Trained Virtual Personal Assistants",
-      "firstSeenAt": "2026-12-24T03:06:04.895Z",
-      "postedOn": "2026-12-23",
-      "postedAt": "2026-12-23T16:25:11.000Z",
-      "location": " · Western Province",
-      "employmentType": "full-time",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4505964316",
-      "id": "eight5:a4026db8-7343-410f-bee2-a94a28cc1d09",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/a4026db8-7343-410f-bee2-a94a28cc1d09",
-          "sourceCategories": [
-            "eight5/fullstack",
-            "eight5/software_engineering"
-          ],
-          "title": "Full Stack Developer",
-          "company": "Umbrella Connect U.K. - Highly Trained Virtual Personal Assistants",
-          "firstSeenAt": "2026-12-24T03:06:04.895Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T16:25:11.000Z",
-          "location": " · Western Province",
-          "employmentType": "full-time",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4505964316"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16218/cybersecurity-consultant-application-cloud-security-at-novonex-software-solutions/",
-      "title": "Cybersecurity Consultant (Application & Cloud Security)",
-      "company": "NovoNex Software Solutions",
-      "firstSeenAt": "2026-12-24T03:06:04.895Z",
-      "postedOn": "2026-12-23",
-      "postedAt": "2026-12-23T16:13:30+05:30",
-      "location": "Remote",
-      "employmentType": "contract",
-      "id": "itpro:16218",
-      "groups": [
-        "devops_cloud",
-        "security"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/753de858-862b-4dad-bde4-b595abf44143",
-          "sourceCategories": [
-            "eight5/security"
-          ],
-          "title": "Cybersecurity Consultant (Application & Cloud Security)",
-          "company": "NovoNex Software Solutions",
-          "firstSeenAt": "2026-12-24T03:06:04.895Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T10:43:30.000Z",
-          "location": "",
-          "employmentType": "contractor",
-          "applyUrl": "https://itpro.lk/job/16218/"
-        },
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16218/cybersecurity-consultant-application-cloud-security-at-novonex-software-solutions/",
-          "sourceCategories": [
-            "itpro/devops-cloud"
-          ],
-          "title": "Cybersecurity Consultant (Application & Cloud Security)",
-          "company": "NovoNex Software Solutions",
-          "firstSeenAt": "2026-12-24T03:06:04.895Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T16:13:30+05:30",
-          "location": "Remote",
-          "employmentType": "contract"
-        }
-      ]
-    },
-    {
-      "source": "itpro",
-      "listingUrl": "https://itpro.lk/job/16215/full-stack-web-developer-at-novonex-software-solutions/",
-      "title": "Full-Stack Web Developer",
-      "company": "NovoNex Software Solutions",
-      "firstSeenAt": "2026-12-23T10:08:23.059Z",
-      "postedOn": "2026-12-23",
-      "postedAt": "2026-12-23T11:53:28+05:30",
-      "location": "Remote",
-      "employmentType": "freelance",
-      "id": "itpro:16215",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/9c062d27-315a-479d-bee7-8b429643103e",
-          "sourceCategories": [
-            "eight5/fullstack",
-            "eight5/software_engineering"
-          ],
-          "title": "Full-Stack Web Developer",
-          "company": "NovoNex Software Solutions",
-          "firstSeenAt": "2026-12-23T10:08:23.059Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T06:23:28.000Z",
-          "location": "",
-          "employmentType": "contractor",
-          "applyUrl": "https://itpro.lk/job/16215/"
-        },
-        {
-          "source": "itpro",
-          "listingUrl": "https://itpro.lk/job/16215/full-stack-web-developer-at-novonex-software-solutions/",
-          "sourceCategories": [
-            "itpro/web-development"
-          ],
-          "title": "Full-Stack Web Developer",
-          "company": "NovoNex Software Solutions",
-          "firstSeenAt": "2026-12-23T10:08:23.059Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T11:53:28+05:30",
-          "location": "Remote",
-          "employmentType": "freelance"
-        }
-      ]
-    },
-    {
-      "source": "rooster",
-      "listingUrl": "https://rooster.jobs/jobs/520245",
-      "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
-      "company": "Nextjob",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-23",
-      "postedAt": "2026-12-23T06:00:04+05:30",
-      "location": "Colombo, Sri Lanka",
-      "employmentType": "full-time",
-      "id": "rooster:520245",
-      "groups": [
-        "ai_data",
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "rooster",
-          "listingUrl": "https://rooster.jobs/jobs/520245",
-          "sourceCategories": [
-            "rooster/technology"
-          ],
-          "title": "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
-          "company": "Nextjob",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T06:00:04+05:30",
-          "location": "Colombo, Sri Lanka",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "rooster",
-      "listingUrl": "https://rooster.jobs/jobs/520246",
-      "title": "Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
-      "company": "Nextjob",
-      "firstSeenAt": "2026-12-16T12:15:17.083Z",
-      "postedOn": "2026-12-23",
-      "postedAt": "2026-12-23T05:59:54+05:30",
-      "location": "Colombo, Sri Lanka",
-      "employmentType": "full-time",
-      "id": "rooster:520246",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "rooster",
-          "listingUrl": "https://rooster.jobs/jobs/520246",
-          "sourceCategories": [
-            "rooster/technology"
-          ],
-          "title": "Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
-          "company": "Nextjob",
-          "firstSeenAt": "2026-12-16T12:15:17.083Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-23T05:59:54+05:30",
-          "location": "Colombo, Sri Lanka",
-          "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/484aaf24-7910-46a3-93c3-4bd339a23c2b",
-      "title": "Junior Software Developer",
-      "company": "Kreethya",
-      "firstSeenAt": "2026-12-23T03:06:14.706Z",
-      "postedOn": "2026-12-23",
-      "postedAt": "2026-12-22T20:56:49.000Z",
-      "location": " · Kandy",
-      "employmentType": "full-time",
-      "seniority": "Junior",
-      "applyUrl": "https://itpro.lk/job/16210/",
-      "id": "itpro:16210",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "junior"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/484aaf24-7910-46a3-93c3-4bd339a23c2b",
-          "sourceCategories": [
-            "eight5/software_engineering"
-          ],
-          "title": "Junior Software Developer",
-          "company": "Kreethya",
-          "firstSeenAt": "2026-12-23T03:06:14.706Z",
-          "postedOn": "2026-12-23",
-          "postedAt": "2026-12-22T20:56:49.000Z",
-          "location": " · Kandy",
-          "employmentType": "full-time",
-          "seniority": "Junior",
-          "applyUrl": "https://itpro.lk/job/16210/"
         }
       ]
     }
