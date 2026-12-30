@@ -1,9 +1,233 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-30T03:05:27.560Z",
-  "lastSuccessfulRefreshAt": "2026-12-26T10:07:56.612Z",
+  "updatedAt": "2026-12-30T10:07:15.670Z",
+  "lastSuccessfulRefreshAt": "2026-12-30T10:07:15.670Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/293ea58d-73c1-4d44-a95e-74aab8dacebf",
+      "title": "Software Developer – ERP & Microsoft Power Platform",
+      "company": "Finlays Colombo",
+      "firstSeenAt": "2026-12-30T10:07:15.670Z",
+      "postedOn": "2026-12-30",
+      "postedAt": "2026-12-30T09:37:01.000Z",
+      "location": " · Welisara",
+      "employmentType": "full-time",
+      "seniority": "Mid (2+ yrs)",
+      "applyUrl": "https://itpro.lk/job/16273/",
+      "id": "itpro:16273",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/293ea58d-73c1-4d44-a95e-74aab8dacebf",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Software Developer – ERP & Microsoft Power Platform",
+          "company": "Finlays Colombo",
+          "firstSeenAt": "2026-12-30T10:07:15.670Z",
+          "postedOn": "2026-12-30",
+          "postedAt": "2026-12-30T09:37:01.000Z",
+          "location": " · Welisara",
+          "employmentType": "full-time",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://itpro.lk/job/16273/"
+        }
+      ]
+    },
+    {
+      "source": "itpro",
+      "listingUrl": "https://itpro.lk/job/16270/associate-engineer-engineer-da-ai-at-h-connect-pvt-ltd/",
+      "title": "Associate Engineer/ Engineer - DA & AI",
+      "company": "H Connect (Pvt) Ltd",
+      "firstSeenAt": "2026-12-30T10:07:15.670Z",
+      "postedOn": "2026-12-30",
+      "postedAt": "2026-12-30T14:32:50+05:30",
+      "location": "Colombo",
+      "employmentType": "full-time",
+      "id": "itpro:16270",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "itpro",
+          "listingUrl": "https://itpro.lk/job/16270/associate-engineer-engineer-da-ai-at-h-connect-pvt-ltd/",
+          "sourceCategories": [
+            "itpro/ai-and-data"
+          ],
+          "title": "Associate Engineer/ Engineer - DA & AI",
+          "company": "H Connect (Pvt) Ltd",
+          "firstSeenAt": "2026-12-30T10:07:15.670Z",
+          "postedOn": "2026-12-30",
+          "postedAt": "2026-12-30T14:32:50+05:30",
+          "location": "Colombo",
+          "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/66d0b9bf-e17d-47ce-8ab4-7d8d5d02e21d",
+      "title": "AI-Powered Full Stack Application Developer",
+      "company": "CAREER141",
+      "firstSeenAt": "2026-12-30T10:07:15.670Z",
+      "postedOn": "2026-12-30",
+      "postedAt": "2026-12-30T08:07:17.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior (1+ yr)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4507352495",
+      "id": "eight5:66d0b9bf-e17d-47ce-8ab4-7d8d5d02e21d",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/66d0b9bf-e17d-47ce-8ab4-7d8d5d02e21d",
+          "sourceCategories": [
+            "eight5/fullstack",
+            "eight5/software_engineering"
+          ],
+          "title": "AI-Powered Full Stack Application Developer",
+          "company": "CAREER141",
+          "firstSeenAt": "2026-12-30T10:07:15.670Z",
+          "postedOn": "2026-12-30",
+          "postedAt": "2026-12-30T08:07:17.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior (1+ yr)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4507352495"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/9be69063-fb46-4320-8c9e-b0d684c3afbc",
+      "title": "Engineer - Cyber Security",
+      "company": "LOLC Technologies",
+      "firstSeenAt": "2026-12-30T10:07:15.670Z",
+      "postedOn": "2026-12-30",
+      "postedAt": "2026-12-30T05:21:18.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Mid (2+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4506289569",
+      "id": "eight5:9be69063-fb46-4320-8c9e-b0d684c3afbc",
+      "groups": [
+        "security"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/9be69063-fb46-4320-8c9e-b0d684c3afbc",
+          "sourceCategories": [
+            "eight5/security"
+          ],
+          "title": "Engineer - Cyber Security",
+          "company": "LOLC Technologies",
+          "firstSeenAt": "2026-12-30T10:07:15.670Z",
+          "postedOn": "2026-12-30",
+          "postedAt": "2026-12-30T05:21:18.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Mid (2+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4506289569"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/7738fd30-cdb4-4296-a7e0-8ea30347dcad",
+      "title": "AI Full Stack Developer",
+      "company": "InTalent Asia",
+      "firstSeenAt": "2026-12-30T10:07:15.670Z",
+      "postedOn": "2026-12-30",
+      "postedAt": "2026-12-30T04:39:48.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Mid (3+ yrs)",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4507345267",
+      "id": "eight5:7738fd30-cdb4-4296-a7e0-8ea30347dcad",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/7738fd30-cdb4-4296-a7e0-8ea30347dcad",
+          "sourceCategories": [
+            "eight5/fullstack",
+            "eight5/software_engineering"
+          ],
+          "title": "AI Full Stack Developer",
+          "company": "InTalent Asia",
+          "firstSeenAt": "2026-12-30T10:07:15.670Z",
+          "postedOn": "2026-12-30",
+          "postedAt": "2026-12-30T04:39:48.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Mid (3+ yrs)",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4507345267"
+        }
+      ]
+    },
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/94becbae-5411-468c-9f82-1938cf1a28b5",
+      "title": "Databricks Data Engineer",
+      "company": "Bridge BSS Talent",
+      "firstSeenAt": "2026-12-30T10:07:15.670Z",
+      "postedOn": "2026-12-30",
+      "postedAt": "2026-12-30T03:41:26.000Z",
+      "location": " · Remote",
+      "employmentType": "contractor",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4507323909",
+      "id": "eight5:94becbae-5411-468c-9f82-1938cf1a28b5",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/94becbae-5411-468c-9f82-1938cf1a28b5",
+          "sourceCategories": [
+            "eight5/data_science"
+          ],
+          "title": "Databricks Data Engineer",
+          "company": "Bridge BSS Talent",
+          "firstSeenAt": "2026-12-30T10:07:15.670Z",
+          "postedOn": "2026-12-30",
+          "postedAt": "2026-12-30T03:41:26.000Z",
+          "location": " · Remote",
+          "employmentType": "contractor",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4507323909"
+        }
+      ]
+    },
     {
       "source": "itpro",
       "listingUrl": "https://itpro.lk/job/16255/aiml-engineer-at-brewstacklabs/",
@@ -124,40 +348,6 @@
           "employmentType": "full-time",
           "seniority": "Mid (3+ yrs)",
           "applyUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001585854&ec=0000000661"
-        }
-      ]
-    },
-    {
-      "source": "ikman",
-      "listingUrl": "https://ikman.lk/en/ad/web-developer-kurunegala",
-      "title": "Web Developer",
-      "company": "Web Devoloper",
-      "firstSeenAt": "2026-12-30T03:05:27.560Z",
-      "postedOn": "2026-12-29",
-      "postedAt": "2026-12-29T15:58:33+05:30",
-      "location": "Kurunegala City",
-      "employmentType": "Full Time",
-      "id": "ikman:web-developer-kurunegala",
-      "groups": [
-        "engineering"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "ikman",
-          "listingUrl": "https://ikman.lk/en/ad/web-developer-kurunegala",
-          "sourceCategories": [
-            "ikman/technology"
-          ],
-          "title": "Web Developer",
-          "company": "Web Devoloper",
-          "firstSeenAt": "2026-12-30T03:05:27.560Z",
-          "postedOn": "2026-12-29",
-          "postedAt": "2026-12-29T15:58:33+05:30",
-          "location": "Kurunegala City",
-          "employmentType": "Full Time"
         }
       ]
     },
@@ -318,6 +508,37 @@
           "location": " · Colombo, Western Province",
           "employmentType": "full-time",
           "applyUrl": "https://www.linkedin.com/jobs/view/4456863642"
+        }
+      ]
+    },
+    {
+      "source": "topjobs",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "title": "AI Systems Engineer",
+      "company": "Insync Information Technologies (Pvt) Ltd",
+      "firstSeenAt": "2026-12-30T10:07:15.670Z",
+      "postedOn": "2026-12-29",
+      "location": "Colombo 5",
+      "id": "topjobs:1585927",
+      "groups": [
+        "ai_data",
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "topjobs",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "sourceCategories": [
+            "topjobs/software"
+          ],
+          "title": "AI Systems Engineer",
+          "company": "Insync Information Technologies (Pvt) Ltd",
+          "firstSeenAt": "2026-12-30T10:07:15.670Z",
+          "postedOn": "2026-12-29",
+          "location": "Colombo 5"
         }
       ]
     },
