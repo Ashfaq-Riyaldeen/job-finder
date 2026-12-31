@@ -1,25 +1,9 @@
 {
   "schemaVersion": 3,
   "entries": {
-    "topjobs:1580939": {
-      "firstSeenAt": "2026-12-10T13:24:17.926Z",
-      "postedOn": "2026-12-24"
-    },
     "topjobs:1581895": {
       "firstSeenAt": "2026-12-15T02:32:41.010Z",
       "postedOn": "2026-12-26"
-    },
-    "eight5:d62dfb3f-32a1-43b6-ac2e-2a93a096080d": {
-      "firstSeenAt": "2026-12-24T10:08:37.763Z",
-      "postedOn": "2026-12-24"
-    },
-    "itpro:16221": {
-      "firstSeenAt": "2026-12-24T10:08:37.763Z",
-      "postedOn": "2026-12-24"
-    },
-    "eight5:8d961680-4885-497f-996d-170a010e452d": {
-      "firstSeenAt": "2026-12-25T03:06:35.798Z",
-      "postedOn": "2026-12-24"
     },
     "eight5:e2bda8e4-6237-41ec-af6f-969e1ab21834": {
       "firstSeenAt": "2026-12-27T03:06:37.962Z",
@@ -36,10 +20,6 @@
     "itpro:16239": {
       "firstSeenAt": "2026-12-28T10:07:55.683Z",
       "postedOn": "2026-12-28"
-    },
-    "governmentjobs:lpymlaE": {
-      "firstSeenAt": "2026-12-28T10:07:55.683Z",
-      "postedOn": "2026-12-24"
     },
     "eight5:3c5d07d8-a3c6-47d9-bccd-dc1a9ad4f344": {
       "firstSeenAt": "2026-12-29T10:07:49.136Z",
