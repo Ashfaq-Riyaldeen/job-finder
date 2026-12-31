@@ -1,9 +1,47 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-31T03:06:01.236Z",
+  "updatedAt": "2026-12-31T10:07:28.177Z",
   "lastSuccessfulRefreshAt": "2026-12-30T10:07:15.670Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/aab4d394-0d6c-4bd7-9492-444ef0afafb0",
+      "title": "Associate System Engineer",
+      "company": "JIT Resourcing & Consultancy Services",
+      "firstSeenAt": "2026-12-31T10:07:28.177Z",
+      "postedOn": "2026-12-31",
+      "postedAt": "2026-12-31T04:28:30.000Z",
+      "location": " · Colombo, Western Province",
+      "employmentType": "full-time",
+      "seniority": "Junior",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4506588668",
+      "id": "eight5:aab4d394-0d6c-4bd7-9492-444ef0afafb0",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "associate"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/aab4d394-0d6c-4bd7-9492-444ef0afafb0",
+          "sourceCategories": [
+            "eight5/devops"
+          ],
+          "title": "Associate System Engineer",
+          "company": "JIT Resourcing & Consultancy Services",
+          "firstSeenAt": "2026-12-31T10:07:28.177Z",
+          "postedOn": "2026-12-31",
+          "postedAt": "2026-12-31T04:28:30.000Z",
+          "location": " · Colombo, Western Province",
+          "employmentType": "full-time",
+          "seniority": "Junior",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4506588668"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/293ea58d-73c1-4d44-a95e-74aab8dacebf",
@@ -513,7 +551,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "AI Systems Engineer",
       "company": "Insync Information Technologies (Pvt) Ltd",
       "firstSeenAt": "2026-12-30T10:07:15.670Z",
@@ -530,7 +568,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=12&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
