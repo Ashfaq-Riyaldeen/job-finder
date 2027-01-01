@@ -1,9 +1,45 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2026-12-31T10:07:28.177Z",
-  "lastSuccessfulRefreshAt": "2026-12-30T10:07:15.670Z",
+  "updatedAt": "2027-01-01T03:05:55.574Z",
+  "lastSuccessfulRefreshAt": "2027-01-01T03:05:55.574Z",
   "jobs": [
+    {
+      "source": "eight5",
+      "listingUrl": "https://eight5.lk/jobs/040fbf91-4bc9-46cb-a715-945274be8bb5",
+      "title": "Software Engineer",
+      "company": "LeadHint",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "postedAt": "2026-12-31T10:35:39.000Z",
+      "location": " · kandy, Central Province",
+      "employmentType": "full-time",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4506583008",
+      "id": "eight5:040fbf91-4bc9-46cb-a715-945274be8bb5",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "eight5",
+          "listingUrl": "https://eight5.lk/jobs/040fbf91-4bc9-46cb-a715-945274be8bb5",
+          "sourceCategories": [
+            "eight5/software_engineering"
+          ],
+          "title": "Software Engineer",
+          "company": "LeadHint",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "postedAt": "2026-12-31T10:35:39.000Z",
+          "location": " · kandy, Central Province",
+          "employmentType": "full-time",
+          "applyUrl": "https://www.linkedin.com/jobs/view/4506583008"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/aab4d394-0d6c-4bd7-9492-444ef0afafb0",
@@ -39,6 +75,1030 @@
           "employmentType": "full-time",
           "seniority": "Junior",
           "applyUrl": "https://www.linkedin.com/jobs/view/4506588668"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/devops-engineer/9009",
+      "title": "DevOps Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Panadura",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9009",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/devops-engineer/9009",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "DevOps Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Panadura",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9022",
+      "title": "Junior Backend Developer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Badulla",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9022",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9022",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Backend Developer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Badulla",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-machine-learning-engineer/9063",
+      "title": "Junior Machine Learning Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Matara",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9063",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-machine-learning-engineer/9063",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Machine Learning Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Matara",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/frontend-developer/9111",
+      "title": "Frontend Developer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9111",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/frontend-developer/9111",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Frontend Developer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-cloud-engineer/9121",
+      "title": "Junior Cloud Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9121",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-cloud-engineer/9121",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Cloud Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-network-administrator/9130",
+      "title": "Junior Network Administrator",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9130",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-network-administrator/9130",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Network Administrator",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-network-engineer/9146",
+      "title": "Junior Network Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Kurunegala",
+      "employmentType": "Full Time / Contract",
+      "id": "hotjobs:9146",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-network-engineer/9146",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Network Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Kurunegala",
+          "employmentType": "Full Time / Contract"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-data-analyst/9155",
+      "title": "Junior Data Analyst",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9155",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-data-analyst/9155",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Data Analyst",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/data-analyst/9185",
+      "title": "Data Analyst",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Kandy",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9185",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/data-analyst/9185",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Data Analyst",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Kandy",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/network-engineer/9190",
+      "title": "Network Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9190",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/network-engineer/9190",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Network Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/system-administrator/9192",
+      "title": "System Administrator",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9192",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/system-administrator/9192",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "System Administrator",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/software-engineer/9231",
+      "title": "Software Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9231",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/software-engineer/9231",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Software Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-site-reliability-engineer/9250",
+      "title": "Junior Site Reliability Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9250",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-site-reliability-engineer/9250",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Site Reliability Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-system-administrator/9265",
+      "title": "Junior System Administrator",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9265",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-system-administrator/9265",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior System Administrator",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/system-administrator/9266",
+      "title": "System Administrator",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Trincomalee",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9266",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/system-administrator/9266",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "System Administrator",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Trincomalee",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-data-engineer/9282",
+      "title": "Junior Data Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9282",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-data-engineer/9282",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Data Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/system-administrator/9291",
+      "title": "System Administrator",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Anuradhapura",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9291",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/system-administrator/9291",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "System Administrator",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Anuradhapura",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-devops-engineer/9292",
+      "title": "Junior DevOps Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9292",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-devops-engineer/9292",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior DevOps Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-site-reliability-engineer/9293",
+      "title": "Junior Site Reliability Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Battaramulla",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9293",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-site-reliability-engineer/9293",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Site Reliability Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Battaramulla",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/cloud-engineer/9316",
+      "title": "Cloud Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9316",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/cloud-engineer/9316",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Cloud Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-frontend-developer/9326",
+      "title": "Junior Frontend Developer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9326",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-frontend-developer/9326",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Frontend Developer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/data-engineer/9351",
+      "title": "Data Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9351",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/data-engineer/9351",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Data Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9362",
+      "title": "Junior Backend Developer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Galle",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9362",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9362",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Backend Developer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Galle",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-software-engineer/9365",
+      "title": "Junior Software Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Galle",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9365",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-software-engineer/9365",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Software Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Galle",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-devops-engineer/9366",
+      "title": "Junior DevOps Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Nugegoda",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9366",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-devops-engineer/9366",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior DevOps Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Nugegoda",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/devops-engineer/9368",
+      "title": "DevOps Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Gampaha",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9368",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/devops-engineer/9368",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "DevOps Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Gampaha",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/devops-engineer/9371",
+      "title": "DevOps Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Full Time / Contract",
+      "id": "hotjobs:9371",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/devops-engineer/9371",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "DevOps Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Full Time / Contract"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9373",
+      "title": "Junior Backend Developer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Gampaha",
+      "employmentType": "Full Time / Contract",
+      "id": "hotjobs:9373",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9373",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Backend Developer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Gampaha",
+          "employmentType": "Full Time / Contract"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/backend-developer/9385",
+      "title": "Backend Developer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Full Time / Contract",
+      "id": "hotjobs:9385",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/backend-developer/9385",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Backend Developer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Full Time / Contract"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9428",
+      "title": "Junior Backend Developer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Kurunegala",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9428",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "junior"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/junior-backend-developer/9428",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Junior Backend Developer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Kurunegala",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/cloud-engineer/9433",
+      "title": "Cloud Engineer",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Part Time / Permanent",
+      "id": "hotjobs:9433",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/cloud-engineer/9433",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Cloud Engineer",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Part Time / Permanent"
+        }
+      ]
+    },
+    {
+      "source": "hotjobs",
+      "listingUrl": "https://hotjobs.lk/jobs/data-analyst/9476",
+      "title": "Data Analyst",
+      "company": "Leading Company in 19",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-31",
+      "location": "Colombo",
+      "employmentType": "Full Time / Contract",
+      "id": "hotjobs:9476",
+      "groups": [
+        "ai_data"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "hotjobs",
+          "listingUrl": "https://hotjobs.lk/jobs/data-analyst/9476",
+          "sourceCategories": [
+            "hotjobs/technology"
+          ],
+          "title": "Data Analyst",
+          "company": "Leading Company in 19",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-31",
+          "location": "Colombo",
+          "employmentType": "Full Time / Contract"
         }
       ]
     },
@@ -263,6 +1323,198 @@
           "location": " · Remote",
           "employmentType": "contractor",
           "applyUrl": "https://www.linkedin.com/jobs/view/4507323909"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47115",
+      "title": "BACK END DEVELOPER",
+      "company": "Upview Technologies Inc.",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:47115",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47115",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "BACK END DEVELOPER",
+          "company": "Upview Technologies Inc.",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47123",
+      "title": "SOFTWARE ENGINEER",
+      "company": "Upview Technologies Inc.",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:47123",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47123",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "SOFTWARE ENGINEER",
+          "company": "Upview Technologies Inc.",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47127",
+      "title": "DEVOPS ENGINEER",
+      "company": "Variosystems",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:47127",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47127",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "DEVOPS ENGINEER",
+          "company": "Variosystems",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47133",
+      "title": "SOFTWARE ENGINEER",
+      "company": "Lion Brewery (Ceylon) PLC",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-30",
+      "location": "Gampaha, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:47133",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47133",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "SOFTWARE ENGINEER",
+          "company": "Lion Brewery (Ceylon) PLC",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-30",
+          "location": "Gampaha, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47139",
+      "title": "FULL?STACK DEVELOPER",
+      "company": "Axonect",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:47139",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47139",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "FULL?STACK DEVELOPER",
+          "company": "Axonect",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
+        }
+      ]
+    },
+    {
+      "source": "jobnest",
+      "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47146",
+      "title": "NETWORK SPECIALIST",
+      "company": "ABC Trade & Investments (Pvt) Ltd",
+      "firstSeenAt": "2027-01-01T03:05:55.574Z",
+      "postedOn": "2026-12-30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "Full Time",
+      "id": "jobnest:47146",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "jobnest",
+          "listingUrl": "https://www.jobnest.lk/vacancy.php?vacancy_id=47146",
+          "sourceCategories": [
+            "jobnest/technology"
+          ],
+          "title": "NETWORK SPECIALIST",
+          "company": "ABC Trade & Investments (Pvt) Ltd",
+          "firstSeenAt": "2027-01-01T03:05:55.574Z",
+          "postedOn": "2026-12-30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "Full Time"
         }
       ]
     },
@@ -551,7 +1803,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "AI Systems Engineer",
       "company": "Insync Information Technologies (Pvt) Ltd",
       "firstSeenAt": "2026-12-30T10:07:15.670Z",
@@ -568,7 +1820,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=20&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
