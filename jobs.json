@@ -1,9 +1,43 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2027-01-01T03:05:55.574Z",
-  "lastSuccessfulRefreshAt": "2027-01-01T03:05:55.574Z",
+  "updatedAt": "2027-01-01T10:07:48.440Z",
+  "lastSuccessfulRefreshAt": "2027-01-01T10:07:48.440Z",
   "jobs": [
+    {
+      "source": "rooster",
+      "listingUrl": "https://rooster.jobs/jobs/520261",
+      "title": "Site Reliability Engineer(BFSI)",
+      "company": "Surge Global",
+      "firstSeenAt": "2027-01-01T10:07:48.440Z",
+      "postedOn": "2027-01-01",
+      "postedAt": "2027-01-01T07:42:58+05:30",
+      "location": "Colombo, Sri Lanka",
+      "employmentType": "full-time",
+      "id": "rooster:520261",
+      "groups": [
+        "devops_cloud"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "rooster",
+          "listingUrl": "https://rooster.jobs/jobs/520261",
+          "sourceCategories": [
+            "rooster/technology"
+          ],
+          "title": "Site Reliability Engineer(BFSI)",
+          "company": "Surge Global",
+          "firstSeenAt": "2027-01-01T10:07:48.440Z",
+          "postedOn": "2027-01-01",
+          "postedAt": "2027-01-01T07:42:58+05:30",
+          "location": "Colombo, Sri Lanka",
+          "employmentType": "full-time"
+        }
+      ]
+    },
     {
       "source": "eight5",
       "listingUrl": "https://eight5.lk/jobs/040fbf91-4bc9-46cb-a715-945274be8bb5",
@@ -1803,7 +1837,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=24&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "AI Systems Engineer",
       "company": "Insync Information Technologies (Pvt) Ltd",
       "firstSeenAt": "2026-12-30T10:07:15.670Z",
@@ -1820,7 +1854,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=24&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
