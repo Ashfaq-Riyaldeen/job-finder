@@ -1,188 +1,188 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-  "outcome": "partial",
-  "message": "Some sources refreshed. Previous eligible results retained for others.",
+  "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+  "outcome": "success",
+  "message": "All active sources refreshed.",
   "streams": {
     "rooster/technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "eight5/software_engineering": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "eight5/fullstack": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "eight5/devops": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "eight5/cloud": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "eight5/ml_ai": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "eight5/data_science": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "eight5/security": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "itpro/software-engineering": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "itpro/web-development": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "itpro/information-technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "itpro/devops-cloud": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "itpro/ai-and-data": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "topjobs/software": {
-      "outcome": "partial",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-01T10:07:48.440Z",
-      "message": "Previous eligible results retained; expired records removed."
+      "outcome": "success",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
+      "message": "Complete refresh."
     },
     "ikman/technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "hotjobs/technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "jobeka/technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "dreamjobs/technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "governmentjobs/technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "jobnest/technology": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "workday/sysco": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "greenhouse/infuse": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "lever/freebalance.com": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "lever/rws": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "lever/weloglobal": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "lever/dijital-team-pty-ltd": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "smartrecruiters/Q4US": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "smartrecruiters/IFS1": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "smartrecruiters/Navitas": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     },
     "smartrecruiters/BoschGroup": {
       "outcome": "success",
-      "lastAttemptAt": "2027-01-02T03:05:31.918Z",
-      "lastSuccessfulRefreshAt": "2027-01-02T03:05:31.918Z",
+      "lastAttemptAt": "2027-01-02T10:08:21.190Z",
+      "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
       "message": "Complete refresh."
     }
   },
@@ -236,10 +236,10 @@
   },
   "refreshRun": {
     "trigger": "vercel",
-    "startedAt": "2027-01-02T02:47:32.867Z",
-    "runId": "53237857853",
-    "targetAt": "2027-01-02T03:30:00.000Z",
-    "executionId": "schx_1DFF8QR51BBNMNCJMW3BPBNE0R",
-    "completedAt": "2027-01-02T03:05:31.918Z"
+    "startedAt": "2027-01-02T09:49:52.018Z",
+    "runId": "53280640399",
+    "targetAt": "2027-01-02T10:30:00.000Z",
+    "executionId": "schx_2N7KE2CP5CMKZXR77H3HDRBAXF",
+    "completedAt": "2027-01-02T10:08:21.190Z"
   }
 }

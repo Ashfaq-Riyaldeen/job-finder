@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2027-01-02T03:05:31.918Z",
-  "lastSuccessfulRefreshAt": "2027-01-01T10:07:48.440Z",
+  "updatedAt": "2027-01-02T10:08:21.190Z",
+  "lastSuccessfulRefreshAt": "2027-01-02T10:08:21.190Z",
   "jobs": [
     {
       "source": "rooster",
@@ -1869,7 +1869,7 @@
     },
     {
       "source": "topjobs",
-      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=24&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+      "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
       "title": "AI Systems Engineer",
       "company": "Insync Information Technologies (Pvt) Ltd",
       "firstSeenAt": "2026-12-30T10:07:15.670Z",
@@ -1886,7 +1886,7 @@
       "sourceRecords": [
         {
           "source": "topjobs",
-          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=24&pg=applicant%2Fvacancybyfunctionalarea.jsp",
+          "listingUrl": "https://www.topjobs.lk/employer/JobAdvertismentServlet?jc=0001585927&ac=DEFZZZ&ec=DEFZZZ&rid=21&pg=applicant%2Fvacancybyfunctionalarea.jsp",
           "sourceCategories": [
             "topjobs/software"
           ],
