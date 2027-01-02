@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "source": "multiple",
-  "updatedAt": "2027-01-01T10:07:48.440Z",
+  "updatedAt": "2027-01-02T03:05:31.918Z",
   "lastSuccessfulRefreshAt": "2027-01-01T10:07:48.440Z",
   "jobs": [
     {
@@ -35,6 +35,38 @@
           "postedAt": "2027-01-01T07:42:58+05:30",
           "location": "Colombo, Sri Lanka",
           "employmentType": "full-time"
+        }
+      ]
+    },
+    {
+      "source": "workday",
+      "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Software-Engineer_R278813",
+      "title": "Software Engineer",
+      "company": "Sysco LABS",
+      "firstSeenAt": "2027-01-02T03:05:31.918Z",
+      "postedOn": "2027-01-01",
+      "location": "Sysco LABS - Sri Lanka",
+      "employmentType": "Full time",
+      "id": "workday:sysco:R278813",
+      "groups": [
+        "engineering"
+      ],
+      "levels": [
+        "regular"
+      ],
+      "sourceRecords": [
+        {
+          "source": "workday",
+          "listingUrl": "https://wd5.myworkdaysite.com/recruiting/sysco/syscocareers/job/Sysco-LABS-----Sri-Lanka/Software-Engineer_R278813",
+          "sourceCategories": [
+            "workday/sysco"
+          ],
+          "title": "Software Engineer",
+          "company": "Sysco LABS",
+          "firstSeenAt": "2027-01-02T03:05:31.918Z",
+          "postedOn": "2027-01-01",
+          "location": "Sysco LABS - Sri Lanka",
+          "employmentType": "Full time"
         }
       ]
     },
@@ -1951,44 +1983,6 @@
           "postedAt": "2026-12-28T09:53:59+05:30",
           "location": "Colombo",
           "employmentType": "full-time"
-        }
-      ]
-    },
-    {
-      "source": "eight5",
-      "listingUrl": "https://eight5.lk/jobs/e2bda8e4-6237-41ec-af6f-969e1ab21834",
-      "title": "Data Analyst – Corporate Strategy Division",
-      "company": "Amana Takaful PLC",
-      "firstSeenAt": "2026-12-27T03:06:37.962Z",
-      "postedOn": "2026-12-26",
-      "postedAt": "2026-12-26T11:31:32.000Z",
-      "location": " · Colombo, Western Province",
-      "employmentType": "full-time",
-      "seniority": "Mid (2+ yrs)",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4505290396",
-      "id": "eight5:e2bda8e4-6237-41ec-af6f-969e1ab21834",
-      "groups": [
-        "ai_data"
-      ],
-      "levels": [
-        "regular"
-      ],
-      "sourceRecords": [
-        {
-          "source": "eight5",
-          "listingUrl": "https://eight5.lk/jobs/e2bda8e4-6237-41ec-af6f-969e1ab21834",
-          "sourceCategories": [
-            "eight5/data_science"
-          ],
-          "title": "Data Analyst – Corporate Strategy Division",
-          "company": "Amana Takaful PLC",
-          "firstSeenAt": "2026-12-27T03:06:37.962Z",
-          "postedOn": "2026-12-26",
-          "postedAt": "2026-12-26T11:31:32.000Z",
-          "location": " · Colombo, Western Province",
-          "employmentType": "full-time",
-          "seniority": "Mid (2+ yrs)",
-          "applyUrl": "https://www.linkedin.com/jobs/view/4505290396"
         }
       ]
     }
